@@ -1,0 +1,106 @@
+# Sentences split by "|"; a trailing number list tags anchor facts, e.g. ~1,2
+import json,random,re,glob,html
+def T(id,title,scr,facts,A,B,C,ledger,qs,strand):
+    lv={}
+    for l,src in zip('ABC',(A,B,C)):
+        n=0; lv[l]=[]
+        for para in src.strip().split('\n'):
+            p=[]
+            for s in para.split('|'):
+                n+=1; text,_,f=s.strip().partition('~')
+                p.append({'id':f's{n}','text':text.strip(),'facts':[f'F{x}' for x in f.split(',') if x]})
+            lv[l].append(p)
+    out=[]
+    for i,(ty,stem,right,wrong,f,clues) in enumerate(qs,1):
+        opts=[{'text':right,'correct':True}]+[{'text':a,'trap':b} for a,b in wrong]
+        random.Random(f'{id}{i}').shuffle(opts)
+        for k,o in zip('ABCD',opts): o['key']=k
+        ev={}
+        for l in 'ABC':
+            hit=[s for p in lv[l] for s in p if {f'F{x}' for x in f}&set(s['facts'])]
+            ev[l]={'spans':[{'sentence':s['id'],'from':0,'to':-1} for s in hit],
+                   'clues':[c for c in clues if any(c in s['text'] for s in hit)]}
+        out.append({'id':f'{id}-q{i:02}','passage':id,'type':ty,'strands':[strand],'stem':stem,'options':opts,'evidence':ev,'levelsAvailable':list('ABC')})
+    return {'id':id,'title':title,'genre':'narrative','scripture':[scr],'headings':None,'week':1,'reviewed':None,
+      'anchorFacts':{f'F{i}':x for i,x in enumerate(facts,1)},'levels':lv,'ledger':ledger,'questions':out}
+
+J=T('w01-jericho-01','Seven Days at Jericho','Joshua 6:1-20',
+['Jericho was shut up tight','God told Joshua he had given him the city','Seven priests with ram’s horn trumpets went before the ark','For six days they marched round once a day','The people were told to keep silent','On the seventh day they marched round seven times','Rahab and her household were to be spared','The people shouted and the wall fell flat'],
+'''The gates of Jericho were shut tight. ~1|No one went out, and no one came in. ~1|But the Lord spoke to Joshua. ~2|"I have given Jericho into your hand," he said. ~2
+Seven priests took trumpets made from rams' horns. ~3|They walked in front of the ark of the Lord. ~3|Soldiers marched too.|Joshua told the people not to shout or say a word until he told them. ~5
+On the first day they marched around the city once. ~4|Then they went back to camp. ~4|They did this for six days. ~4
+On the seventh day they got up at dawn.|This time they marched around seven times. ~6|The priests blew their trumpets.|Joshua cried, "Shout! The Lord has given you the city!" ~2
+He told them to keep Rahab safe, with everyone in her house. ~7
+The people gave a great shout. ~8|And the wall fell down flat! ~8''',
+'''If you had stood outside Jericho that week, you would have seen great gates shut fast. ~1|Because of the Israelites, nobody went out and nobody came in. ~1
+Then the Lord said to Joshua, "See, I have given Jericho into your hand." ~2|The plan that followed was a strange one.
+Seven priests were to carry seven trumpets of rams' horns in front of the ark. ~3|Armed men marched ahead of them, and a rear guard followed behind.|As for the people, Joshua gave a firm order: no shouting, not one word, until he said so. ~5
+On the first day they circled the city once, with the horns blowing, and returned to camp for the night. ~4|They did the same on the second day, and on every day up to the sixth. ~4|Imagine how hard it must have been to stay quiet!
+On the seventh day they rose at daybreak and went round the city seven times. ~6|On the seventh time, as the priests blew the trumpets, Joshua called out, "Shout, for the Lord has given you the city!" ~2|Rahab, who had hidden his messengers, was to be spared with all who were in her house. ~7
+So the people shouted with a great shout, and the wall fell down flat. ~8|Every man went straight up into the city.''',
+'''A locked gate can say a great deal without speaking, and the gates of Jericho, barred against the Israelites so that no one could leave or enter, said, "You shall not pass." ~1
+But the Lord had already said something else to Joshua: "See, I have given Jericho into your hand, with its king and its mighty warriors." ~2|Notice that he spoke as though the matter were settled before a single foot had moved.
+What followed was surely one of the oddest battle plans ever heard.|Seven priests, each bearing a trumpet made from a ram's horn, were to walk before the ark of the Lord. ~3|Armed men led the way, a rear guard came after, and the horns sounded as they went.|The people, however, were commanded to hold their tongues: they must not shout, or let their voices be heard, until the day Joshua told them to. ~5
+So round the city they went, just once, and then back to the camp to sleep. ~4|The next morning they did it again, and so it continued for six days, while the walls stood as solid as ever. ~4|Perhaps some wondered what good all this walking could do.
+The seventh day began at dawn and did not follow the pattern, for now they marched around the city seven times. ~6|At the seventh circuit the priests blew, and Joshua at last released the silence: "Shout! For the Lord has given you the city." ~2
+He reminded them that Rahab and all who were with her in her house must live, because she had hidden the messengers. ~7|He warned them, too, to take nothing that had been set apart, and said that the silver, gold, bronze and iron belonged in the Lord's treasury.
+Then the people shouted, the trumpets sounded, and the great wall, which had seemed so certain of itself, fell down flat. ~8|Up went the Israelites, every man straight ahead, into the city.''',
+['Narrator: remarks to the reader and about locked gates, odd plans and certain walls.','Hedged: "it must have been hard", "perhaps some wondered". The text reports no feelings here.','"Great gates" and "solid as ever" are sensory detail.'],
+[('R','What was Jericho like when the story begins?','Nobody could get in or out',[('Its gates stood wide open','opposite'),('Its wall had already fallen','not-in-text'),('Its people went out to fight','not-in-text')],[1],['shut','barred']),
+('R','Who walked in front of the ark?','Priests carrying horns',[('Rahab and her family','true-but-irrelevant'),('The king of Jericho','not-in-text'),('Children playing drums','not-in-text')],[3],['priests','Priests']),
+('R','How often did they circle the city on the first day?','One time',[('Six times','word-match'),('Seven times','true-but-irrelevant'),('Ten times','not-in-text')],[4],['once']),
+('R','Which woman was to be kept safe?','Rahab',[('Ruth','not-in-text'),('Sarah','not-in-text'),('Miriam','not-in-text')],[7],['Rahab']),
+('LI','Why was the camp’s march so quiet before the last day?','Joshua had ordered the people not to shout',[('The priests had lost their horns','not-in-text'),('The people were fast asleep','word-match'),('The king had ordered silence','not-in-text')],[5],['shout','quiet','word']),
+('LI','What did Joshua mean by "has given you the city"?','Victory was certain because of God',[('The king had handed over a gift','word-match'),('The people had bought Jericho','not-in-text'),('The soldiers could now go home','opposite')],[2],['given'])],'TD1')
+
+D=T('w01-goliath-02','David Steps Forward','1 Samuel 17:32-40',
+['David offered to fight','Saul said David was only a youth','David kept his father’s sheep','He rescued lambs from a lion and a bear','David trusted the Lord to save him','Saul dressed him in his armour','David could not move well and took it off','He chose five smooth stones and took his sling'],
+'''David spoke to King Saul.|"No one should be afraid," he said. ~1|"I will go and fight this Philistine." ~1
+"You are not able to," said Saul. ~2|"You are only a youth. He has been a fighter since he was young." ~2
+"I look after my father's sheep," said David. ~3|"A lion came, and so did a bear. They took lambs. ~4|I went after them and rescued the lambs. ~4|The Lord saved me then, and he will save me now." ~5
+Saul said, "Go, and the Lord be with you."
+He dressed David in his own armour. ~6|He put a bronze helmet on his head. ~6|David tried to walk.|But he was unused to it all. ~7|So he took it off. ~7
+He picked up his staff.|He chose five smooth stones from the stream. ~8|With his sling in his hand, he went to meet the giant. ~8''',
+'''While an army trembled, a shepherd spoke up.|"Let no one lose heart because of this Philistine," David told the king. "Your servant will go and fight him." ~1
+Saul shook his head.|"You are not able to go against him," he said. "You are just a youth, and he has been a warrior since his youth." ~2
+But David was not put off.|"Your servant has been keeping his father's sheep," he replied. ~3|"When a lion or a bear came and carried off a lamb, I went after it, struck it and rescued the lamb from its mouth. ~4|The Lord who saved me from the paw of the lion and the bear will save me from this Philistine." ~5
+"Go," said Saul at last, "and the Lord be with you."
+Then the king dressed David in his own tunic, set a bronze helmet on his head and put a coat of armour on him. ~6|David fastened on a sword and tried to walk, but he was unused to such things. ~7|"I cannot go in these," he said, and he took them off. ~7
+Instead he took his staff in his hand, chose five smooth stones from the stream and dropped them into his shepherd's bag. ~8|Then, sling in hand and quite unafraid, he walked toward the Philistine. ~8''',
+'''Help sometimes arrives looking nothing like help.|In a camp full of grown soldiers, it was a young shepherd who told the king, "Let no one's heart fail; your servant will go and fight this Philistine." ~1
+Saul's answer was sensible, as answers go.|"You are not able," he said, "for you are only a youth, while he has been a man of war from his youth." ~2
+David did not argue about his age.|Instead he told the king what had happened out in the lonely places, where he kept his father's sheep. ~3|Whenever a lion or a bear seized a lamb from the flock, he had gone after it, struck it down and rescued the lamb from its jaws; and if the beast turned on him, he caught it by the hair and killed it. ~4|"The Lord who delivered me from the paw of the lion and the bear," he said, "will deliver me from the hand of this Philistine." ~5|You will notice that he spoke less of his own strength than of the Lord's faithfulness.
+"Go," said Saul, "and the Lord be with you."
+The king then did what seemed wise and clothed David in his own royal tunic, a bronze helmet and a coat of armour. ~6|David strapped the sword over it all and attempted to walk, but the whole outfit was unfamiliar, and he was unused to moving inside it. ~7|So he took it off, saying that he could not go in things he had never tested. ~7
+What he carried instead was almost laughably simple: his staff, his sling, and five smooth stones that he picked from the stream and placed in his shepherd's pouch. ~8|And so, unarmoured and unafraid, he went fearlessly out to meet the giant. ~8''',
+['Narrator: opening remarks and comments on Saul’s answer and David’s words.','"Trembled", "lonely places", "unafraid" and "fearlessly" are description or inference, not stated in these verses.','Speech is closely paraphrased from the passage.'],
+[('R','What job did David do for his father?','He looked after sheep',[('He made bronze helmets','not-in-text'),('He led the king’s army','not-in-text'),('He hunted for lions','word-match')],[3],['sheep']),
+('R','What did David pick up from the stream?','Smooth stones',[('A sharp sword','true-but-irrelevant'),('A lost lamb','word-match'),('A bronze helmet','true-but-irrelevant')],[8],['stones']),
+('LI','In this story, what does "rescued" mean?','Saved from danger',[('Chased far away','one-fact'),('Counted again','not-in-text'),('Left behind','opposite')],[4],['rescued']),
+('LI','David was "unused" to the armour. What does that mean?','He was not accustomed to it',[('He had worn it very often','opposite'),('He had never been given it','not-in-text'),('He could find no use for stones','word-match')],[7],['unused']),
+('LI','Saul said David was "not able". What did he think?','David could not win the fight',[('David would not obey him','not-in-text'),('David was ready to fight','opposite'),('David could not keep sheep','word-match')],[2],['not able'])],'V5.1')
+
+for f,t in (('w01-d2',J),('w01-d4',D)): json.dump([t],open(f'content/{f}.json','w'),ensure_ascii=False,indent=1)
+
+errors=[]; page=['<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Week 1 review</title><body style="font:18px/1.6 system-ui;max-width:44rem;margin:auto">']
+traps={'word-match','one-fact','opposite','true-but-irrelevant','wrong-tone','not-in-text','too-extreme'}
+for f in sorted(glob.glob('content/w01-*.json')):
+    for t in json.load(open(f)):
+        for l,(lo,hi) in {'A':(110,180),'B':(190,300),'C':(280,450)}.items():
+            S=[s for p in t['levels'][l] for s in p]; n=sum(len(s['text'].split()) for s in S)
+            print(t['id'],l,n)
+            if not lo<=n<=hi: errors.append(f"{t['id']} {l}: {n} words")
+            for k in t['anchorFacts']:
+                if not any(k in s['facts'] for s in S): errors.append(f"{t['id']} {l}: missing {k}")
+            page.append(f"<h2>{html.escape(t['title'])} ({l})</h2><p>"+' '.join(f"<sup>{s['id'][1:]}</sup>{html.escape(s['text'])}" for s in S)+'</p>')
+        if not t['ledger']: errors.append(t['id']+': no ledger')
+        page.append('<ul>'+''.join(f'<li>{html.escape(x)}</li>' for x in t['ledger'])+'</ul><p>Checked against Scripture by: ________ on ______</p>')
+        for q in t['questions']:
+            o=q['options']
+            if len(o)!=4 or sum(bool(x.get('correct')) for x in o)!=1 or any(not x.get('correct') and x.get('trap') not in traps for x in o): errors.append(q['id']+': bad options')
+            for l in q['levelsAvailable']:
+                ids={s['id'] for p in t['levels'][l] for s in p}; sp=q['evidence'].get(l,{}).get('spans')
+                if not sp or any(x['sentence'] not in ids for x in sp): errors.append(f"{q['id']} {l}: no evidence")
+open('review-week1.html','w').write(''.join(page))
+print('\n'.join(errors) or 'Validator passed')
+raise SystemExit(bool(errors))

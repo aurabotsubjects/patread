@@ -1069,6 +1069,16 @@
       "facts": [
        "F9"
       ]
+     },
+     {
+      "id": "s15",
+      "text": "The Bible tells us what he wore and what he carried.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Think how big he must have looked!",
+      "facts": []
      }
     ]
    ],
@@ -1164,6 +1174,21 @@
       "facts": [
        "F9"
       ]
+     },
+     {
+      "id": "s14",
+      "text": "Notice how very much of it was solid metal.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Imagine the weight he carried as he walked out between the two armies, and how the sun might have flashed on all that bronze.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "The soldiers of Israel could see that this was no ordinary fighter.",
+      "facts": []
      }
     ]
    ],
@@ -1267,11 +1292,22 @@
        "F4",
        "F7"
       ]
+     },
+     {
+      "id": "s15",
+      "text": "It is worth pausing over these numbers.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "The writer could simply have called him big and hurried on, but instead he gives heights and weights, so that we feel the size of the problem before anyone tries to solve it.",
+      "facts": []
      }
     ]
    ]
   },
   "ledger": [
+   "Narrator and hedged additions: closing remarks about his size, the metal, sunlight on bronze and why the numbers are given.",
    "Explanations added for readers: champion, bronze, javelin, greaves, scale armour, loom.",
    "Unit conversions are approximate.",
    "Opinion or inference: \"enormous strength\", \"a blade would struggle\", and the final sentence in C.",

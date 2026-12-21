@@ -110,7 +110,9 @@ He carried a bronze javelin on his back. [F6]
 A javelin is a throwing spear.
 His big spear had a shaft like a weaver's rod. [F7]
 Its iron point weighed about seven kilograms. [F8]
-Another man walked in front, carrying his shield. [F9]''',
+Another man walked in front, carrying his shield. [F9]
+The Bible tells us what he wore and what he carried.
+Think how big he must have looked!''',
 'B':'''The Bible describes Goliath carefully. [F1]
 He was a champion, or chosen fighter, who came out of the Philistine camp, and his home was Gath. [F1]
 His height was six cubits and a span, which is about three metres. [F2]
@@ -125,7 +127,10 @@ He also carried dangerous weapons.
 A bronze javelin was slung on his back. [F6]
 His spear had a shaft like a weaver's rod, the long wooden beam on a loom. [F7]
 The point of the spear was made of iron and weighed six hundred shekels, or about seven kilograms. [F8]
-Finally, a shield-bearer went ahead of him. [F9]''',
+Finally, a shield-bearer went ahead of him. [F9]
+Notice how very much of it was solid metal.
+Imagine the weight he carried as he walked out between the two armies, and how the sun might have flashed on all that bronze.
+The soldiers of Israel could see that this was no ordinary fighter.''',
 'C':'''When the Bible introduces Goliath, it does something unusual: it stops the story and takes a long, slow look at him, from the top of his head to the tip of his spear.
 He was the champion of the Philistines, the warrior who came out to fight on their behalf, and he was from the city of Gath. [F1]
 His height is recorded as six cubits and a span, which is approximately three metres, far above an ordinary soldier. [F2]
@@ -142,8 +147,10 @@ In addition, he had a great spear whose shaft resembled a weaver's rod, the stou
 Its point was not bronze but iron, and that point by itself weighed six hundred shekels, about seven kilograms. [F8]
 Last of all, a shield-bearer walked in front of him, so that any attacker would have to get past a shield before even reaching the man. [F9]
 
-Taken together, these details show why the soldiers of Israel saw no ordinary opponent. [F4,F7]''',
-'ledger':['Explanations added for readers: champion, bronze, javelin, greaves, scale armour, loom.','Unit conversions are approximate.','Opinion or inference: "enormous strength", "a blade would struggle", and the final sentence in C.','Variant: some ancient manuscripts give a smaller height.'],
+Taken together, these details show why the soldiers of Israel saw no ordinary opponent. [F4,F7]
+It is worth pausing over these numbers.
+The writer could simply have called him big and hurried on, but instead he gives heights and weights, so that we feel the size of the problem before anyone tries to solve it.''',
+'ledger':['Narrator and hedged additions: closing remarks about his size, the metal, sunlight on bronze and why the numbers are given.','Explanations added for readers: champion, bronze, javelin, greaves, scale armour, loom.','Unit conversions are approximate.','Opinion or inference: "enormous strength", "a blade would struggle", and the final sentence in C.','Variant: some ancient manuscripts give a smaller height.'],
 'q':[['R','Which part of Goliath’s gear was made of iron?','The point of his spear',[('The helmet on his head','word-match'),('The guards on his legs','true-but-irrelevant'),('The coat made of scales','not-in-text')],['F8'],['iron']],
 ['R','What did Goliath carry on his back?','A javelin',[('A shield','true-but-irrelevant'),('A sword','not-in-text'),('A loom','word-match')],['F6'],['back']],
 ['LI','What does the word "champion" mean in this text?','A fighter who battles for his side',[('A man who has won a race','not-in-text'),('A man who carries a shield','word-match'),('A king who leads an army','not-in-text')],['F1'],['champion']],

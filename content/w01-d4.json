@@ -1,0 +1,787 @@
+[
+ {
+  "id": "w01-goliath-02",
+  "title": "David Steps Forward",
+  "genre": "narrative",
+  "scripture": [
+   "1 Samuel 17:32-40"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "David offered to fight",
+   "F2": "Saul said David was only a youth",
+   "F3": "David kept his father’s sheep",
+   "F4": "He rescued lambs from a lion and a bear",
+   "F5": "David trusted the Lord to save him",
+   "F6": "Saul dressed him in his armour",
+   "F7": "David could not move well and took it off",
+   "F8": "He chose five smooth stones and took his sling"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "David spoke to King Saul.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"No one should be afraid,\" he said.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"I will go and fight this Philistine.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"You are not able to,\" said Saul.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"You are only a youth. He has been a fighter since he was young.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"I look after my father's sheep,\" said David.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"A lion came, and so did a bear. They took lambs.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "I went after them and rescued the lambs.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The Lord saved me then, and he will save me now.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Saul said, \"Go, and the Lord be with you.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "He dressed David in his own armour.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He put a bronze helmet on his head.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "David tried to walk.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "But he was unused to it all.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "So he took it off.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "He picked up his staff.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "He chose five smooth stones from the stream.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "With his sling in his hand, he went to meet the giant.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "While an army trembled, a shepherd spoke up.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"Let no one lose heart because of this Philistine,\" David told the king. \"Your servant will go and fight him.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Saul shook his head.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "\"You are not able to go against him,\" he said. \"You are just a youth, and he has been a warrior since his youth.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "But David was not put off.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"Your servant has been keeping his father's sheep,\" he replied.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"When a lion or a bear came and carried off a lamb, I went after it, struck it and rescued the lamb from its mouth.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The Lord who saved me from the paw of the lion and the bear will save me from this Philistine.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"Go,\" said Saul at last, \"and the Lord be with you.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Then the king dressed David in his own tunic, set a bronze helmet on his head and put a coat of armour on him.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "David fastened on a sword and tried to walk, but he was unused to such things.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"I cannot go in these,\" he said, and he took them off.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Instead he took his staff in his hand, chose five smooth stones from the stream and dropped them into his shepherd's bag.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Then, sling in hand and quite unafraid, he walked toward the Philistine.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Help sometimes arrives looking nothing like help.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "In a camp full of grown soldiers, it was a young shepherd who told the king, \"Let no one's heart fail; your servant will go and fight this Philistine.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Saul's answer was sensible, as answers go.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "\"You are not able,\" he said, \"for you are only a youth, while he has been a man of war from his youth.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "David did not argue about his age.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Instead he told the king what had happened out in the lonely places, where he kept his father's sheep.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Whenever a lion or a bear seized a lamb from the flock, he had gone after it, struck it down and rescued the lamb from its jaws; and if the beast turned on him, he caught it by the hair and killed it.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"The Lord who delivered me from the paw of the lion and the bear,\" he said, \"will deliver me from the hand of this Philistine.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "You will notice that he spoke less of his own strength than of the Lord's faithfulness.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Go,\" said Saul, \"and the Lord be with you.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The king then did what seemed wise and clothed David in his own royal tunic, a bronze helmet and a coat of armour.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "David strapped the sword over it all and attempted to walk, but the whole outfit was unfamiliar, and he was unused to moving inside it.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "So he took it off, saying that he could not go in things he had never tested.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "What he carried instead was almost laughably simple: his staff, his sling, and five smooth stones that he picked from the stream and placed in his shepherd's pouch.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "And so, unarmoured and unafraid, he went fearlessly out to meet the giant.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: opening remarks and comments on Saul’s answer and David’s words.",
+   "\"Trembled\", \"lonely places\", \"unafraid\" and \"fearlessly\" are description or inference, not stated in these verses.",
+   "Speech is closely paraphrased from the passage."
+  ],
+  "questions": [
+   {
+    "id": "w01-goliath-02-q01",
+    "passage": "w01-goliath-02",
+    "type": "R",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "What job did David do for his father?",
+    "options": [
+     {
+      "text": "He made bronze helmets",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He looked after sheep",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He led the king’s army",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He hunted for lions",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sheep"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sheep"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sheep"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-02-q02",
+    "passage": "w01-goliath-02",
+    "type": "R",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "What did David pick up from the stream?",
+    "options": [
+     {
+      "text": "A lost lamb",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "A bronze helmet",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "Smooth stones",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "A sharp sword",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stones"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stones"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stones"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-02-q03",
+    "passage": "w01-goliath-02",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "In this story, what does \"rescued\" mean?",
+    "options": [
+     {
+      "text": "Counted again",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Left behind",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Chased far away",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Saved from danger",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rescued"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rescued"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rescued"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-02-q04",
+    "passage": "w01-goliath-02",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "David was \"unused\" to the armour. What does that mean?",
+    "options": [
+     {
+      "text": "He had worn it very often",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He had never been given it",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was not accustomed to it",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He could find no use for stones",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "unused"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "unused"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "unused"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-02-q05",
+    "passage": "w01-goliath-02",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "Saul said David was \"not able\". What did he think?",
+    "options": [
+     {
+      "text": "David would not obey him",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "David could not win the fight",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "David was ready to fight",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "David could not keep sheep",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not able"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not able"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not able"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

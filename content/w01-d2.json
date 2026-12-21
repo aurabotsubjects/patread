@@ -1,0 +1,894 @@
+[
+ {
+  "id": "w01-jericho-01",
+  "title": "Seven Days at Jericho",
+  "genre": "narrative",
+  "scripture": [
+   "Joshua 6:1-20"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Jericho was shut up tight",
+   "F2": "God told Joshua he had given him the city",
+   "F3": "Seven priests with ram’s horn trumpets went before the ark",
+   "F4": "For six days they marched round once a day",
+   "F5": "The people were told to keep silent",
+   "F6": "On the seventh day they marched round seven times",
+   "F7": "Rahab and her household were to be spared",
+   "F8": "The people shouted and the wall fell flat"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The gates of Jericho were shut tight.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "No one went out, and no one came in.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "But the Lord spoke to Joshua.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"I have given Jericho into your hand,\" he said.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Seven priests took trumpets made from rams' horns.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They walked in front of the ark of the Lord.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Soldiers marched too.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Joshua told the people not to shout or say a word until he told them.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "On the first day they marched around the city once.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Then they went back to camp.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They did this for six days.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "On the seventh day they got up at dawn.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "This time they marched around seven times.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The priests blew their trumpets.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Joshua cried, \"Shout! The Lord has given you the city!\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "He told them to keep Rahab safe, with everyone in her house.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "The people gave a great shout.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "And the wall fell down flat!",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "If you had stood outside Jericho that week, you would have seen great gates shut fast.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Because of the Israelites, nobody went out and nobody came in.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Then the Lord said to Joshua, \"See, I have given Jericho into your hand.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The plan that followed was a strange one.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Seven priests were to carry seven trumpets of rams' horns in front of the ark.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Armed men marched ahead of them, and a rear guard followed behind.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "As for the people, Joshua gave a firm order: no shouting, not one word, until he said so.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "On the first day they circled the city once, with the horns blowing, and returned to camp for the night.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They did the same on the second day, and on every day up to the sixth.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Imagine how hard it must have been to stay quiet!",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "On the seventh day they rose at daybreak and went round the city seven times.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "On the seventh time, as the priests blew the trumpets, Joshua called out, \"Shout, for the Lord has given you the city!\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Rahab, who had hidden his messengers, was to be spared with all who were in her house.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "So the people shouted with a great shout, and the wall fell down flat.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Every man went straight up into the city.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A locked gate can say a great deal without speaking, and the gates of Jericho, barred against the Israelites so that no one could leave or enter, said, \"You shall not pass.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "But the Lord had already said something else to Joshua: \"See, I have given Jericho into your hand, with its king and its mighty warriors.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Notice that he spoke as though the matter were settled before a single foot had moved.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "What followed was surely one of the oddest battle plans ever heard.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "Seven priests, each bearing a trumpet made from a ram's horn, were to walk before the ark of the Lord.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Armed men led the way, a rear guard came after, and the horns sounded as they went.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "The people, however, were commanded to hold their tongues: they must not shout, or let their voices be heard, until the day Joshua told them to.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "So round the city they went, just once, and then back to the camp to sleep.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The next morning they did it again, and so it continued for six days, while the walls stood as solid as ever.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Perhaps some wondered what good all this walking could do.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The seventh day began at dawn and did not follow the pattern, for now they marched around the city seven times.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "At the seventh circuit the priests blew, and Joshua at last released the silence: \"Shout! For the Lord has given you the city.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "He reminded them that Rahab and all who were with her in her house must live, because she had hidden the messengers.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He warned them, too, to take nothing that had been set apart, and said that the silver, gold, bronze and iron belonged in the Lord's treasury.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Then the people shouted, the trumpets sounded, and the great wall, which had seemed so certain of itself, fell down flat.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Up went the Israelites, every man straight ahead, into the city.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: remarks to the reader and about locked gates, odd plans and certain walls.",
+   "Hedged: \"it must have been hard\", \"perhaps some wondered\". The text reports no feelings here.",
+   "\"Great gates\" and \"solid as ever\" are sensory detail."
+  ],
+  "questions": [
+   {
+    "id": "w01-jericho-01-q01",
+    "passage": "w01-jericho-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What was Jericho like when the story begins?",
+    "options": [
+     {
+      "text": "Nobody could get in or out",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Its wall had already fallen",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Its gates stood wide open",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Its people went out to fight",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "shut"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "shut"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "barred"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-jericho-01-q02",
+    "passage": "w01-jericho-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Who walked in front of the ark?",
+    "options": [
+     {
+      "text": "Children playing drums",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Priests carrying horns",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Rahab and her family",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "The king of Jericho",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "priests"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "priests"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "priests"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-jericho-01-q03",
+    "passage": "w01-jericho-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How often did they circle the city on the first day?",
+    "options": [
+     {
+      "text": "Six times",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Ten times",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "One time",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Seven times",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "once"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "once"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "once"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-jericho-01-q04",
+    "passage": "w01-jericho-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Which woman was to be kept safe?",
+    "options": [
+     {
+      "text": "Sarah",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Ruth",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Miriam",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Rahab",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Rahab"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Rahab"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Rahab"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-jericho-01-q05",
+    "passage": "w01-jericho-01",
+    "type": "LI",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Why was the camp’s march so quiet before the last day?",
+    "options": [
+     {
+      "text": "The people were fast asleep",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Joshua had ordered the people not to shout",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The king had ordered silence",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The priests had lost their horns",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "shout",
+       "word"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "shout",
+       "word"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "shout"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-jericho-01-q06",
+    "passage": "w01-jericho-01",
+    "type": "LI",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did Joshua mean by \"has given you the city\"?",
+    "options": [
+     {
+      "text": "The soldiers could now go home",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The people had bought Jericho",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Victory was certain because of God",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The king had handed over a gift",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "given"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "given"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "given"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
