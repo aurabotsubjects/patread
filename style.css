@@ -1,11 +1,10 @@
-@font-face{font-family:Outfit;font-weight:800;src:url(assets/fonts/outfit-800.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Lexend;src:url(assets/fonts/lexend-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Lexend;src:url(assets/fonts/lexend-700.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:Lexend;src:url(assets/fonts/lexend-ext-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-024F}
-@font-face{font-family:Lexend;src:url(assets/fonts/lexend-ext-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:"Space Mono";src:url(assets/fonts/spacemono-regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(assets/fonts/spacemono-bold.ttf) format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(assets/fonts/spacemono-italic.ttf) format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(assets/fonts/spacemono-bolditalic.ttf) format("truetype");font-weight:700;font-style:italic;font-display:swap}
 :root{--ink:#14101f;--night:#1c1312;--orange:#ff7a2f;--red:#a8261b;--teal:#0fa3a3;--emerald:#1f8f5f;--crimson:#d62839;--ochre:#f2a900;--magenta:#c2188c;--parchment:#fff6ee}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--night) linear-gradient(105deg,#d9481c,#7c1d14 22%,#1c1312 58%) fixed;color:var(--parchment);font:400 1.15rem/1.5 Lexend,system-ui,sans-serif}
+body{margin:0;min-height:100vh;background:var(--night) linear-gradient(105deg,#d9481c,#7c1d14 22%,#1c1312 58%) fixed;color:var(--parchment);font:400 1.15rem/1.5 "Space Mono",ui-monospace,monospace}
 a{color:inherit}
 :focus-visible{outline:4px solid var(--teal);outline-offset:4px}
 #app:focus{outline:none}
@@ -15,7 +14,7 @@ button{font:inherit;padding:.5rem 1rem;border:3px solid var(--parchment);border-
 button[aria-pressed=true]{background:var(--parchment);color:var(--ink)}
 main{max-width:76rem;margin:auto;padding:0 4vw 4rem}
 .hero{text-align:left;padding:3rem 0;background-size:cover;background-position:center}
-h1{font:800 clamp(2.8rem,8vw,6.5rem)/1 Outfit,system-ui,sans-serif;margin:0 0 1rem;color:var(--orange);text-transform:uppercase;max-width:12ch}
+h1{font:700 clamp(2.2rem,7vw,5.5rem)/1 "Space Mono",ui-monospace,monospace;margin:0 0 1rem;color:var(--orange);text-transform:uppercase;max-width:12ch}
 .word{display:inline-block;white-space:nowrap}
 .word span{display:inline-block;animation:spring .7s cubic-bezier(.2,1.8,.4,1) both,float 4s ease-in-out infinite;animation-delay:calc(var(--i)*45ms),calc(1s + var(--i)*120ms)}
 .lanterns{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr));gap:2.5rem 1.25rem}
@@ -24,7 +23,7 @@ h1{font:800 clamp(2.8rem,8vw,6.5rem)/1 Outfit,system-ui,sans-serif;margin:0 0 1r
 a.card:hover,a.card:focus-visible{transform:translateY(-6px) rotateX(var(--rx,0)) rotateY(var(--ry,0));box-shadow:0 1rem 2.5rem #ff5a1f99}
 a.card:active{transform:scale(1.04,.95)}
 .lamp{display:grid;place-items:center;width:5.5rem;height:6.5rem;margin-bottom:.5rem;border:4px solid var(--ink);border-radius:45%;background:var(--art,repeating-linear-gradient(90deg,#0000 0 14px,#14101f33 14px 17px)) center/cover,var(--c);box-shadow:0 0 2rem var(--c);transform-origin:50% -1rem;animation:sway 5s ease-in-out infinite alternate;animation-delay:calc(var(--d)*-.6s)}
-.lamp b{font:800 2rem Outfit,system-ui,sans-serif;color:var(--ink);background:var(--parchment);border-radius:50%;width:3.25rem;line-height:3.25rem}
+.lamp b{font:700 2rem "Space Mono",ui-monospace,monospace;color:var(--ink);background:var(--parchment);border-radius:50%;width:3.25rem;line-height:3.25rem}
 .card em{margin-top:auto;font-style:normal;font-weight:700}
 .locked{background:#241a19;border-color:#6b514a;color:#d8c9c4}
 .locked .lamp{box-shadow:none;filter:grayscale(.85);animation:none}
@@ -37,7 +36,7 @@ a.card:active{transform:scale(1.04,.95)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.word span{animation:fade .8s both!important}.lamp{animation:none!important}a.card:hover,a.card:focus-visible,a.card:active{transform:none}}
 .banner{position:relative;padding:1rem 0}
 .banner img{display:block;width:100%;height:auto;border-radius:1rem}
-@media (min-width:800px){.banner>div{position:absolute;top:8%;left:4%;right:20%}.banner h1{max-width:none;font-size:min(4.6vw,3.6rem)}.banner p{margin:0;color:#fff}}
+@media (min-width:800px){.banner>div{position:absolute;top:8%;left:4%;right:20%}.banner h1{max-width:none;font-size:min(3.8vw,3rem)}.banner p{margin:0;color:#fff}}
 .player{font-size:var(--size)}.player button,.paper button{font-size:1rem}
 .big{text-align:center;padding:3rem 0}.big h1{max-width:none}
 .split{display:grid;gap:1rem;align-items:start}@media (min-width:900px){.split{grid-template-columns:3fr 2fr}.question{position:sticky;top:1rem}}
