@@ -1,4 +1,4 @@
-import { art, weeks, pics } from './config.js';
+import { art, weeks, pics, scenes } from './config.js';
 import { lesson, printPack, plan } from './lesson.js';
 import { host, join } from './quiz.js';
 const app = document.getElementById('app');
@@ -27,8 +27,9 @@ function home() {
   return `<section class="hero banner"><div>${title('Ten lanterns to light')}
     <p>Bible adventures for Years 5 and 6. Choose a lit lantern to begin.</p></div>${banner}</section>
   <ol class="lanterns">${weeks.map((name, n) => {
-    const style = `--c:${colours[n % 5]};--d:${n}` + (art.weeks[n] ? `;--art:url('${art.weeks[n]}')` : '');
-    const inner = `<span class="lamp"><b>${n + 1}</b></span><strong>Week ${n + 1}</strong>
+    const style = `--c:${colours[n % 5]};--d:${n}`;
+    const top = art.weeks[n] ? `<span class="poster"><img src="${art.weeks[n]}" alt="" width="800" height="1200" loading="lazy"><b>${n + 1}</b></span>` : `<span class="lamp"><b>${n + 1}</b></span>`;
+    const inner = `${top}<strong>Week ${n + 1}</strong>
       <span>${name}</span>${n ? '<em>Locked</em>' : '<em>Open now</em>'}`;
     return `<li style="${style}">${n ? `<div class="card locked">${inner}</div>` : `<a class="card" href="#/week/1">${inner}</a>`}</li>`;
   }).join('')}</ol>`;
@@ -39,6 +40,11 @@ const DAYLIST = [['d1', 'Mon', 'Show what you can do'], ['d2', 'Tue', 'Find what
 function week() {
   return `<section class="hero2"><div class="txt"><small>Lantern Readers</small>${title('Week 1')}<p>${weeks[0]}</p></div>
     <img class="heroart" src="${pics['pip-happy']}" alt="Pip the owl laughing">${fl('01', '48%', '12%', '4rem')}${fl('02', '60%', '55%', '2.4rem')}${fl('04', '88%', '8%', '3.2rem')}${fl('14', '40%', '70%', '2rem')}</section>
+  <h2 class="sec">This week’s stories</h2>
+  <div class="stories">
+    <figure><img src="${scenes.goliath}" width="800" height="1200" alt="David stands with his sling while Goliath towers behind him."><figcaption>David and Goliath</figcaption></figure>
+    <figure><img src="${scenes.jericho}" width="800" height="1200" alt="Priests blow rams’ horns beside the walls of Jericho."><figcaption>The Fall of Jericho</figcaption></figure>
+  </div>
   <h2 class="sec">This week’s lessons</h2>
   <ol class="days">${DAYLIST.map(([d, w, t]) => `<li><a href="#/lesson/${d}"><b>${w}</b>${t}</a></li>`).join('')}
     <li><a class="quiz" href="#/quiz"><b>Quiz 1</b>Run the Friday quiz</a></li></ol>
