@@ -1,7 +1,7 @@
 import { art, weeks } from './config.js';
 const app = document.getElementById('app');
 const calm = document.getElementById('calm');
-const colours = ['#d62839','#f2a900','#0fa3a3','#1f8f5f','#c2188c'];
+const colours = ['#ff7a2f','#e8402a','#ffb23f','#c22f1f','#ff9457'];
 const still = () => document.body.classList.contains('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function setCalm(on) {
