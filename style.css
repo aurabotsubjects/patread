@@ -64,3 +64,5 @@ body:has(.player){background:var(--night) url(art/slide-calm.webp) center/cover 
 .lamp b{font-size:1.4rem;width:2.4rem;line-height:2.4rem}.locked .lamp{filter:grayscale(.85)}
 .question li.right{padding-right:3.5rem;background:#bfe8d3 url(art/stamp.webp) right .5rem center/2.5rem no-repeat}
 @media (min-width:800px){.big{aspect-ratio:3/2;max-height:80vh;width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:8% 12%;color:var(--ink);background:url(art/frame.webp) center/100% 100%}.big h1{color:var(--red)}}
+
+figure{margin:1rem auto;max-width:13rem;text-align:center}figure svg{width:100%;height:auto}figcaption{font-size:.8em}

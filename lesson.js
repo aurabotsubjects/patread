@@ -1,5 +1,12 @@
 import { loadTexts } from './content.js';
 import { pics } from './config.js';
+const DAYS = {
+  d1: { file: 'w01-d1', head: 'Show what you can do', sub: 'Week 1, Monday. We are showing what we can already do as readers.', how: '<p>Read the story. Answer 5 questions. Check the proof.<br>Then do it again with a report.</p><p><b>I can</b> read a text carefully.<br><b>I can</b> answer questions and show where I found my answer.</p>', read: 'Read aloud once, then give silent reading time. Students read their own level on paper. Do not explain the text, as this is a baseline.' },
+  d2: { file: 'w01-d2', head: 'Find what the text says', sub: 'Week 1, Tuesday. We are learning to find information that the text states directly.', how: '<p>Underline the key words in the question. Scan the text. Compare close options.</p><p><b>I can</b> find the words that match the question.<br><b>I can</b> check close options and name the line that proves my answer.</p>', read: 'Read aloud once. Model underlining the question’s key words, then scanning. Show the word-match trap on purpose: an option can echo the question and still be wrong.' },
+  d3: { file: 'w01-d3', head: 'Facts from headings and captions', sub: 'Week 1, Wednesday. We are learning to use text features to find facts quickly.', how: '<p>Use the headings to choose where to look. Use the caption and diagram to find a fact.</p><p><b>I can</b> use headings to decide where to look.<br><b>I can</b> use a caption and a diagram to find a fact.</p>', read: 'Read the headings aloud first and ask where the answer to a question would be. Point to the diagram and read its caption before reading the text.' },
+  d4: { file: 'w01-d4', head: 'Word parts', sub: 'Week 1, Thursday. We are learning to work out words by looking at their parts.', how: '<p>Split a word into prefix, root and suffix. Check your guess against the sentence.</p><p><b>I can</b> split a word into its parts.<br><b>I can</b> use the sentence to check my guess.</p>', read: 'Read aloud once. Pause at each word-part question: split the word on the board, then read the sentence to check the meaning.' }
+};
+let day = 'd1';
 const img = (name, cls = 'pip') => `<img class="${cls}" src="${pics[name]}" alt="">`;
 let texts, level = 'A', at = 0, step = 0, evidence = true, notes = false, size = 1.6;
 const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' };
@@ -21,24 +28,24 @@ function passage(t, lv, q, shown = 0) {
     if (marks.length) x = x.replace(new RegExp(`\\b(${marks.map(m => m[0]).join('|')})\\b`, 'gi'),
       w => `<span class="${marks.find(m => m[0].toLowerCase() === w.toLowerCase())[1]}">${w}</span>`);
     return `<sup>${s.id.slice(1)}</sup>${hit ? `<mark>${x}</mark>` : x}`;
-  }).join(' ') + '</p>').join('');
+  }).join(' ') + '</p>').join('') + (t.diagram ? `<figure>${t.diagram}<figcaption>${t.caption}</figcaption></figure>` : '');
 }
 
 function body(s) {
-  if (s.kind === 'title') return `<div class="big">${img('pip')}${img('strand-demands', 'badge')}<h1>Show what you can do</h1><p>Week 1, Monday. We are showing what we can already do as readers.</p></div>`;
-  if (s.kind === 'how') return `<div class="big"><h2>How today works</h2><p>Read the story. Answer 5 questions. Check the proof.<br>Then do it again with a report.</p><p><b>I can</b> read a text carefully.<br><b>I can</b> answer questions and show where I found my answer.</p></div>`;
+  if (s.kind === 'title') return `<div class="big">${img('pip')}${img('strand-demands', 'badge')}<h1>${DAYS[day].head}</h1><p>${DAYS[day].sub}</p></div>`;
+  if (s.kind === 'how') return `<div class="big"><h2>How today works</h2>${DAYS[day].how}</div>`;
   if (s.kind === 'end') return `<div class="big">${img('pip-happy')}<h2>Well read!</h2><p>Which question made you think hardest? Show your partner the line that helped.</p><p><a href="#/week/1">Back to Week 1</a></p></div>`;
   const tabs = `<nav class="tabs">${Object.keys(NAMES).map(l => `<button data-level="${l}" aria-pressed="${l === level}">${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]}</button>`).join('')}</nav>`;
   const text = `<article class="reading">${tabs}<h2>${s.t.title}</h2><small>${s.t.scripture.join('; ')}</small>${passage(s.t, level, s.q, step)}</article>`;
   if (s.kind === 'read') return text;
   const q = s.q;
   const options = step < 1 ? '' : '<ul>' + q.options.map(o => `<li class="${step >= 3 ? (o.correct ? 'right' : 'wrong') : ''}">${o.key}. ${o.text}${step >= 3 && o.correct ? ' ✔' : ''}${step >= 5 && !o.correct ? `<em>${TRAPS[o.trap]}</em>` : ''}</li>`).join('') + '</ul>';
-  return `<div class="split">${text}<aside class="question"><small>Question ${s.n} of 5</small><h2>${q.stem}</h2>${options}${step === 2 ? `<p>${img('pip-think', 'pip small')}<b>Talk:</b> Which answer, and which sentence proves it?</p>` : ''}</aside></div>`;
+  return `<div class="split">${text}<aside class="question"><small>Question ${s.n} of ${s.t.questions.length}</small><h2>${q.stem}</h2>${options}${step === 2 ? `<p>${img('pip-think', 'pip small')}<b>Talk:</b> Which answer, and which sentence proves it?</p>` : ''}</aside></div>`;
 }
 
 function note(s) {
-  if (s.kind === 'read') return 'Read aloud once, then give silent reading time. Students choose nothing yet: they read their own level on paper. Do not explain the text, as this is a baseline.';
-  if (s.kind !== 'q') return 'Baseline day: students answer on paper before you reveal anything.';
+  if (s.kind === 'read') return DAYS[day].read;
+  if (s.kind !== 'q') return day === 'd1' ? 'Baseline day: students answer on paper before you reveal anything.' : 'Pairs answer first; then reveal.';
   const right = s.q.options.find(o => o.correct);
   return `${TYPES[s.q.type]}. Answer: ${right.key}. ${right.text}. Proof (Level ${level}): sentence ${s.q.evidence[level].spans.map(x => x.sentence.slice(1)).join(', ')}.`;
 }
@@ -62,8 +69,9 @@ function act(key) {
   else if ('ABC'.includes(key)) level = key;
 }
 
-export async function lesson(root) {
-  texts ??= await loadTexts('w01-d1');
+export async function lesson(root, d = 'd1') {
+  day = DAYS[d] ? d : 'd1';
+  texts = await loadTexts(DAYS[day].file);
   at = step = 0;
   draw(root);
   const press = k => { if (k) { act(k); draw(root); } };
@@ -78,9 +86,9 @@ export async function lesson(root) {
 }
 
 export async function printPack(root) {
-  texts ??= await loadTexts('w01-d1');
+  texts = (await Promise.all(Object.values(DAYS).map(d => loadTexts(d.file)))).flat();
   root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back</a> Print: ${['A', 'B', 'C'].map(l => `<button data-print="${l}">Level ${NAMES[l]}</button>`).join(' ')}</p>` +
-    ['A', 'B', 'C'].map(l => `<div class="set" data-set="${l}">` + texts.map(t => `<section><h4>${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]} · Week 1, Monday</h4><h2>${t.title}</h2><small>${t.scripture.join('; ')}</small>${passage(t, l)}</section>
+    ['A', 'B', 'C'].map(l => `<div class="set" data-set="${l}">` + texts.map(t => `<section><h4>${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]} · Week 1</h4><h2>${t.title}</h2><small>${t.scripture.join('; ')}</small>${passage(t, l)}</section>
       <section><h4>${NAMES[l]} · Name: ____________</h4><h2>Questions: ${t.title}</h2>${t.questions.map((q, i) => `<div><p><b>${i + 1}. ${q.stem}</b><br>${q.options.map(o => `○ ${o.key}. ${o.text}`).join('<br>')}</p><p>Proof sentence: ______</p></div>`).join('')}</section>`).join('') + '</div>').join('') + '</div>';
   const click = e => {
     const b = e.target.closest('[data-print]');
@@ -93,7 +101,7 @@ export async function printPack(root) {
 }
 
 export async function plan(root) {
-  texts ??= await loadTexts('w01-d1');
+  texts = await loadTexts('w01-d1');
   const rows = [['Curriculum link', 'English Phase 2, Years 5 and 6. TD1: reads year-level texts with implied and competing information.'],
     ['Learning intention', 'We are showing what we can already do as readers.'],
     ['Success criteria', 'I can read a text carefully. I can answer questions. I can show where I found my answer.'],

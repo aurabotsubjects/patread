@@ -35,14 +35,14 @@ function home() {
 
 function week() {
   return `<section class="hero">${title('Week 1')}<p>${weeks[0]}</p></section>
-  <div class="panel"><img class="pip" src="${pics.pip}" alt=""><h2>Monday: show what you can do</h2><p><a class="go" href="#/lesson">Start the slides</a> <a class="go" href="#/print">Print readings</a> <a class="go" href="#/plan">Lesson plan and guide</a></p>
-  <p>Tuesday to Friday are coming next.</p><p><a href="#/">Back to all weeks</a></p></div>`;
+  <div class="panel"><img class="pip" src="${pics.pip}" alt=""><h2>This week’s lessons</h2><p><a class="go" href="#/lesson/d1">Mon: Show what you can do</a> <a class="go" href="#/lesson/d2">Tue: Find what the text says</a> <a class="go" href="#/lesson/d3">Wed: Headings and captions</a> <a class="go" href="#/lesson/d4">Thu: Word parts</a></p><p>Fri: proof-line habit and Quiz 1 are coming next.</p><p><a class="go" href="#/print">Print the week’s readings</a> <a class="go" href="#/plan">Monday lesson plan and guide</a></p><p><a href="#/">Back to all weeks</a></p></div>`;
 }
 
 let leave;
 async function route() {
   leave?.(); leave = null;
-  const view = { '#/lesson': lesson, '#/print': printPack, '#/plan': plan }[location.hash];
+  const m = location.hash.match(/^#\/lesson(?:\/(d[1-4]))?$/);
+  const view = m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan }[location.hash];
   if (view) leave = await view(app);
   else app.innerHTML = location.hash === '#/week/1' ? week() : home();
   scrollTo(0, 0);
