@@ -1,0 +1,1751 @@
+[
+ {
+  "id": "w01-goliath-01",
+  "title": "The Giant in the Valley",
+  "genre": "narrative",
+  "scripture": [
+   "1 Samuel 17:1-11",
+   "1 Samuel 17:16"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The Philistines gathered for war at Sokoh",
+   "F2": "The two armies stood on two hills with the Valley of Elah between",
+   "F3": "Goliath was a champion from Gath",
+   "F4": "He was six cubits and a span tall",
+   "F5": "He wore heavy bronze armour",
+   "F6": "His spear was huge and a shield-bearer went ahead",
+   "F7": "He challenged Israel to send one man",
+   "F8": "The losing side would serve the winners",
+   "F9": "Saul and Israel were dismayed and terrified",
+   "F10": "He came every morning and evening for forty days"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The Philistines were ready for war.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "They gathered near a town called Sokoh and set up camp at Ephes Dammim.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "King Saul and the men of Israel got ready to fight them.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "One army stood on one hill.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The other army stood on another hill.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Between them lay the Valley of Elah.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Then out came a giant!",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "His name was Goliath, and he was a champion from Gath.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He was six cubits and a span tall.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "That is about three metres!",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "He wore a bronze helmet, heavy bronze armour and bronze guards on his legs.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "A bronze javelin hung on his back.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "His spear was as thick as a weaver's rod, with a heavy iron point.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "A man carried his shield in front of him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "\"Choose a man to fight me!\" he shouted.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"If he kills me, we will serve you.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "If I kill him, you will serve us.\"",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"I dare you today!\" he roared.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "King Saul and all his men were very upset and very afraid.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "Every morning and every evening, for forty days, Goliath came back.",
+      "facts": [
+       "F10"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Listen, for this is how the trouble began.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The Philistines gathered their army for war at Sokoh, in the land of Judah, and pitched their camp at Ephes Dammim, between Sokoh and Azekah.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "King Saul called the men of Israel together, and they made their battle line in the Valley of Elah.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The Philistines held one hill and Israel held another, with the valley lying between them like a great green ditch that nobody cared to cross.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "And then a champion walked out of the Philistine camp.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His name was Goliath, and he came from Gath.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He stood six cubits and a span, which is about three metres, so you would have had to tip your head right back to see his face.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "On his head was a bronze helmet.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He wore a coat of bronze scales that weighed about as much as a grown man, and bronze guards covered his legs.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "A bronze javelin was slung across his back.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The shaft of his spear was like a weaver's rod, its iron point was terribly heavy, and his shield-bearer marched ahead of him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "\"Why do you line up for battle?\" he bellowed.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Choose one man and send him down to me!",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "If he can kill me, we will be your servants.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "But if I kill him, you will serve us.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "This day I defy the armies of Israel!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "When Saul and all Israel heard it, they were dismayed and terrified.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "Nor was it over by supper time.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "Every morning and every evening, for forty long days, the giant came out and took his stand.",
+      "facts": [
+       "F10"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Now you may think you have had a bad week, but I doubt whether you have ever had forty mornings in a row that began with a giant.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "It started when the Philistines mustered their forces for war at Sokoh, which belonged to Judah, and made camp at Ephes Dammim, between Sokoh and Azekah.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Saul and the Israelites answered by gathering in the Valley of Elah and drawing up their battle line to meet them.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Picture two hills glaring at one another, the Philistines bristling on the one and Israel waiting on the other, and between them a valley which suddenly seemed very wide and very empty.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "It did not stay empty.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Out of the Philistine camp strode their champion, Goliath of Gath.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "His height was six cubits and a span, something like three metres, so that the tallest soldier in Israel would have felt like a small boy beside him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "He seemed less like a man than a walking wall of metal: a bronze helmet on his head, a coat of bronze scale armour weighing about fifty-eight kilograms, bronze guards upon his legs and a bronze javelin slung on his back.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "His spear shaft was like a weaver's rod, its iron point alone weighed about seven kilograms, and ahead of him went a man whose whole business was to carry his shield.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "He planted himself there and shouted across to the ranks of Israel.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "\"Why do you come out and line up for battle?\" he cried.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Am I not a Philistine, and are you not Saul's servants?",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Choose a man and let him come down to me.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "If he is able to fight me and strike me dead, we will be your subjects; but if I overcome him and kill him, you shall be ours and serve us.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "I defy the armies of Israel this very day!",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Give me a man, and let us fight each other!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Courage is a curious thing, and it can leak away very quickly.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "When Saul and all the Israelites heard those words, they were dismayed and terrified.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "And the worst of it was that he did not go away.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "Morning and evening, for forty days, the Philistine came forward and took his stand, and there he waited.",
+      "facts": [
+       "F10"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: direct address to the reader and the opening remarks about a bad week and courage (B, C).",
+   "Comparisons added for colour: green ditch, tipping your head back, glaring hills, small boy, wall of metal. \"Green\" is scene detail, not in the text.",
+   "Unit conversions are approximate: about 3 m, 58 kg, 7 kg. \"As much as a grown man\" is a comparison.",
+   "Variant: some ancient manuscripts give four cubits and a span (about 2 m).",
+   "Speech is closely paraphrased. NIV wording is not copied on purpose; check this against your copy."
+  ],
+  "questions": [
+   {
+    "id": "w01-goliath-01-q01",
+    "passage": "w01-goliath-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Which town was Goliath from?",
+    "options": [
+     {
+      "text": "Elah",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Gath",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Azekah",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Sokoh",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Gath"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Gath"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Gath"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-01-q02",
+    "passage": "w01-goliath-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What lay between the two armies?",
+    "options": [
+     {
+      "text": "A third hill",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "A river",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "A valley",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "A town wall",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Valley"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "valley"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "valley"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-01-q03",
+    "passage": "w01-goliath-01",
+    "type": "LI",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Why does the writer compare the spear to a weaver's rod?",
+    "options": [
+     {
+      "text": "To show how thick it was",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "To show how light it was",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "To show Goliath made cloth",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "To show it was very old",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "weaver"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "weaver"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "weaver"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-01-q04",
+    "passage": "w01-goliath-01",
+    "type": "LI",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Why did Goliath shout \"Choose a man\"?",
+    "options": [
+     {
+      "text": "He wanted to make peace",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He wanted to meet King Saul",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He wanted one soldier to fight him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He wanted a new servant",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Choose"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Choose"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Choose"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-01-q05",
+    "passage": "w01-goliath-01",
+    "type": "I&I",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What is the main idea of this story?",
+    "options": [
+     {
+      "text": "Israel won a great battle",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Two armies camped on hills",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "A giant wore bronze armour",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "A giant’s challenge filled Israel with fear",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Goliath",
+       "afraid",
+       "forty"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "giant",
+       "terrified",
+       "dismayed",
+       "forty"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified",
+       "dismayed",
+       "forty"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w01-armour-01",
+  "title": "Goliath’s Armour: What the Bible Says",
+  "genre": "report",
+  "scripture": [
+   "1 Samuel 17:4-7"
+  ],
+  "headings": [
+   "The man",
+   "Armour",
+   "Weapons and shield"
+  ],
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Goliath was a Philistine champion from Gath",
+   "F2": "He was about three metres tall",
+   "F3": "His helmet was bronze",
+   "F4": "His scale armour weighed about 58 kg",
+   "F5": "Bronze guards protected his legs",
+   "F6": "He carried a bronze javelin on his back",
+   "F7": "His spear shaft was like a weaver’s rod",
+   "F8": "The iron spear point weighed about 7 kg",
+   "F9": "A shield-bearer went ahead of him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Goliath was the champion of the Philistines.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "A champion was their best fighter.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He came from Gath.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He was about three metres tall.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He wore a helmet made of bronze.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Bronze is a strong metal.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "His coat was covered in bronze scales.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "It weighed about 58 kilograms.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He had bronze guards on his legs.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "He carried a bronze javelin on his back.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "A javelin is a throwing spear.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "His big spear had a shaft like a weaver's rod.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Its iron point weighed about seven kilograms.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Another man walked in front, carrying his shield.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The Bible describes Goliath carefully.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He was a champion, or chosen fighter, who came out of the Philistine camp, and his home was Gath.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "His height was six cubits and a span, which is about three metres.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Goliath was well protected.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "A bronze helmet covered his head.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "On his body he wore a coat of scale armour, made of many small pieces of bronze that overlapped like the scales of a fish.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "This coat alone weighed five thousand shekels, or about 58 kilograms.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Guards of bronze, called greaves, protected his legs.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "He also carried dangerous weapons.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "A bronze javelin was slung on his back.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "His spear had a shaft like a weaver's rod, the long wooden beam on a loom.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The point of the spear was made of iron and weighed six hundred shekels, or about seven kilograms.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Finally, a shield-bearer went ahead of him.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "When the Bible introduces Goliath, it does something unusual: it stops the story and takes a long, slow look at him, from the top of his head to the tip of his spear.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He was the champion of the Philistines, the warrior who came out to fight on their behalf, and he was from the city of Gath.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "His height is recorded as six cubits and a span, which is approximately three metres, far above an ordinary soldier.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "His protection was almost entirely bronze, a tough metal made mainly from copper.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "He wore a bronze helmet upon his head.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His body was covered by a coat of scale armour, in which small metal plates overlapped so that a blade would struggle to find a way between them.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The coat weighed five thousand shekels, roughly 58 kilograms, which means that simply wearing it required enormous strength.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Bronze greaves shielded his legs.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "His weapons were equally formidable.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Slung across his back was a bronze javelin, a lighter spear designed for throwing.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "In addition, he had a great spear whose shaft resembled a weaver's rod, the stout beam of a loom.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Its point was not bronze but iron, and that point by itself weighed six hundred shekels, about seven kilograms.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Last of all, a shield-bearer walked in front of him, so that any attacker would have to get past a shield before even reaching the man.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Taken together, these details show why the soldiers of Israel saw no ordinary opponent.",
+      "facts": [
+       "F4",
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Explanations added for readers: champion, bronze, javelin, greaves, scale armour, loom.",
+   "Unit conversions are approximate.",
+   "Opinion or inference: \"enormous strength\", \"a blade would struggle\", and the final sentence in C.",
+   "Variant: some ancient manuscripts give a smaller height."
+  ],
+  "questions": [
+   {
+    "id": "w01-armour-01-q01",
+    "passage": "w01-armour-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Which part of Goliath’s gear was made of iron?",
+    "options": [
+     {
+      "text": "The coat made of scales",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The helmet on his head",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "The guards on his legs",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "The point of his spear",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "iron"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "iron"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "iron"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-armour-01-q02",
+    "passage": "w01-armour-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did Goliath carry on his back?",
+    "options": [
+     {
+      "text": "A shield",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "A javelin",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A loom",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "A sword",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "back"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "back"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "back"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-armour-01-q03",
+    "passage": "w01-armour-01",
+    "type": "LI",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What does the word \"champion\" mean in this text?",
+    "options": [
+     {
+      "text": "A man who carries a shield",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "A king who leads an army",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "A man who has won a race",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "A fighter who battles for his side",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "champion"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "champion"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "champion"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-armour-01-q04",
+    "passage": "w01-armour-01",
+    "type": "LI",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What can you tell from the weight of the coat?",
+    "options": [
+     {
+      "text": "Goliath was very quick",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The coat was made of cloth",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The shield-bearer wore it",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Goliath was very strong",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "58"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "58"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "58"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-armour-01-q05",
+    "passage": "w01-armour-01",
+    "type": "CI",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Why would Goliath be hard to attack?",
+    "options": [
+     {
+      "text": "He had only a helmet for cover",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "He had both armour and a shield in front",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He stayed hidden inside his camp",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He had no weapons to slow him",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bronze",
+       "shield"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bronze",
+       "shield"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bronze",
+       "shield"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
