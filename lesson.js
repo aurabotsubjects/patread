@@ -33,7 +33,7 @@ function passage(t, lv, q, shown = 0) {
 }
 
 function body(s) {
-  if (s.kind === 'title') return `<div class="big">${img('pip')}${img('strand-demands', 'badge')}<h1>${DAYS[day].head}</h1><p>${DAYS[day].sub}</p></div>`;
+  if (s.kind === 'title') return `<div class="big titlecard"><div class="txt"><small>${DAYS[day].sub.split('.')[0]}</small><h1>${DAYS[day].head}</h1><p>${DAYS[day].sub.split('. ').slice(1).join('. ')}</p></div>${img('pip', 'heroart')}<img class="fl" src="art/sprite-01.webp" alt="" style="--x:54%;--y:3%;--s:3.6rem"><img class="fl" src="art/sprite-02.webp" alt="" style="--x:58%;--y:60%;--s:2.4rem"><img class="fl" src="art/sprite-04.webp" alt="" style="--x:90%;--y:6%;--s:3rem"></div>`;
   if (s.kind === 'how') return `<div class="big"><h2>How today works</h2>${DAYS[day].how}</div>`;
   if (s.kind === 'end') return `<div class="big">${img('pip-happy')}<h2>Well read!</h2><p>Which question made you think hardest? Show your partner the line that helped.</p><p><a href="#/week/1">Back to Week 1</a></p>${day === 'd5' ? '<p><a class="go" href="#/quiz">Start Quiz 1</a></p>' : ''}</div>`;
   const tabs = `<nav class="tabs">${Object.keys(NAMES).map(l => `<button data-level="${l}" aria-pressed="${l === level}">${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]}</button>`).join('')}</nav>`;

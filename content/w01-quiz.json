@@ -804,5 +804,2958 @@
     ]
    }
   ]
+ },
+ {
+  "id": "w01-quiz-moses",
+  "title": "The Basket in the Reeds",
+  "genre": "recount",
+  "scripture": [
+   "Exodus 2:1-10"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The mother hid the baby for three months",
+   "F2": "She made a basket covered with tar",
+   "F3": "She put it among the reeds at the river’s edge",
+   "F4": "His sister watched to see what would happen",
+   "F5": "The king’s daughter found the basket and pitied the baby",
+   "F6": "The sister fetched the baby’s own mother to nurse him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A baby boy was born to a Hebrew mother.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "She hid him at home for three months.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Then she could hide him no longer.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "So she made a basket out of reeds.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "She covered it with tar so that no water could get in.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "It was a brave and clever plan.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "She laid the baby in the basket.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "She set it among the reeds at the edge of the river.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The baby’s sister stood a little way off.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "She wanted to see what would happen.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Soon the king’s daughter came down to wash in the river.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "She saw the basket and opened it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The baby was crying.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "She felt sorry for him.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The baby’s sister ran up.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "“Shall I find a nurse for the baby?” she asked.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The princess said yes.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The girl fetched the baby’s own mother!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "The mother was paid to look after her own baby.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "A baby boy was born to a Hebrew mother, and she hid him at home for three months.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "When she could hide him no longer, she did something clever.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "She made a basket out of reeds and covered it with tar, so that no water could seep in.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "It was a small boat for the smallest of passengers.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "She laid the baby gently in the basket and set it among the reeds at the edge of the river.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His sister stood a little way off, watching to see what would happen.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "It must have been the longest wait of her life.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Before long, the king’s daughter came down to the river to wash.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "She noticed the basket among the reeds and sent a servant to bring it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "When she opened it, the baby was crying, and her heart filled with pity.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The baby’s sister ran up at once.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "“Shall I find a Hebrew woman to nurse the baby for you?” she asked.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "“Yes, go,” said the princess.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "So the girl hurried off and fetched the baby’s own mother.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "“Take this child and nurse him for me,” the princess said, “and I will pay you.”",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some plans look like desperate gambles and turn out to be acts of great cunning.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "A Hebrew mother had given birth to a baby boy, and for three months she kept him hidden at home.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "When she could hide him no longer, she wove a basket out of reeds and covered it with tar and pitch, which would keep the water out.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "It was a small boat for the smallest of passengers.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "She laid her baby gently inside and set the basket among the reeds at the edge of the river.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His sister stood a little way off, watching to see what would happen.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Perhaps she hardly dared to breathe.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "The river flowed on, as slow and wide as ever.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "A basket rocking in the reeds must have looked a very small thing beside so wide a river.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Before long, the king’s daughter came down to the river to wash, with her maids walking beside her.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Her eye caught the basket among the reeds, and she sent a servant to bring it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "When she opened it, the baby was crying, and she took pity on him.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "In that moment, everything the mother had hoped for hung on one stranger’s kindness.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The baby’s sister saw her chance and ran forward.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "“Shall I go and find one of the Hebrew women to nurse the baby for you?” she asked.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "“Yes, go,” said the princess.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "So the girl hurried off and fetched the one woman who cared about that baby more than anyone: his own mother.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "“Take this child and nurse him for me,” the princess told her, “and I will pay you.”",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "The baby was safe, and the plan had worked better than anyone could have hoped.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator and hedged: “a brave and clever plan”, “the longest wait of her life”, “Perhaps she hardly dared to breathe”, “everything the mother had hoped for hung on one stranger’s kindness”. The text reports none of these.",
+   "Sensory: “tar and pitch, which would keep the water out” explains the tar; “her maids walking beside her” follows 2:5.",
+   "Names are left out on purpose; the passage ends before the naming of Moses (2:10)."
+  ],
+  "questions": [
+   {
+    "id": "w01-quiz-moses-q01",
+    "passage": "w01-quiz-moses",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How long did the mother hide the baby at home?",
+    "options": [
+     {
+      "text": "A whole year",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "One month",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Three days",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Three months",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three months"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three months"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three months"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-moses-q02",
+    "passage": "w01-quiz-moses",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What did the mother make to keep the baby safe?",
+    "options": [
+     {
+      "text": "A cradle of wood",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "A house of reeds",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "A basket covered with tar",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "A boat with a sail",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "basket",
+       "tar"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "basket",
+       "tar"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "basket",
+       "tar"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-moses-q03",
+    "passage": "w01-quiz-moses",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the baby’s sister stand a little way off?",
+    "options": [
+     {
+      "text": "She had been told to go away",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "She was afraid of the river",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "She wanted to see what would happen to him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "She did not care about the baby",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "what would happen"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "what would happen"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "what would happen"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-moses-q04",
+    "passage": "w01-quiz-moses",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How did the king’s daughter feel when she saw the crying baby?",
+    "options": [
+     {
+      "text": "Bored by him",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Afraid of him",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Angry with him",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Sorry for him",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sorry"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pity"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pity"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-moses-q05",
+    "passage": "w01-quiz-moses",
+    "type": "I&I",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What is the main idea of this passage?",
+    "options": [
+     {
+      "text": "A princess went to the river to wash",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "A basket was made of reeds",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "A mother’s careful plan kept her baby safe",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "A girl was good at running",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w01-quiz-lot",
+  "title": "Abram Rescues Lot",
+  "genre": "report",
+  "scripture": [
+   "Genesis 14:1-16"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Four kings beat five kings and took people and goods, including Lot, Abram’s nephew",
+   "F2": "A man who escaped told Abram near the oaks of Mamre",
+   "F3": "Abram called out 318 trained men born in his household",
+   "F4": "They chased the kings as far as Dan",
+   "F5": "Abram divided his men in the night and attacked",
+   "F6": "He brought back Lot, the goods, the women and the people"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Long ago, four kings went to war against five kings.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The four kings won.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "They took people and goods from the city of Sodom.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Among the people was Lot.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Lot was the nephew of Abram.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "A man who got away went to tell Abram.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Abram was living near the oaks of Mamre.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Abram gathered 318 trained men.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They had all been born in his household.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "It was a small army for such a task.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "They chased the kings as far as a place called Dan.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "In the night, Abram split his men into groups.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Then they attacked.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Abram brought back everything that had been taken.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He brought back Lot and all his things.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He brought back the women and the other people too.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Long ago, four kings went to war against five kings, and the four kings won.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "They carried off people and goods from the city of Sodom.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Among the people they took was Lot, the nephew of Abram.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Sodom’s people lost their goods in a single day.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "One man escaped and brought the news to Abram, who was living near the oaks of Mamre.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The news must have come as a shock.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "When Abram heard it, he called out his trained men.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "There were 318 of them, and every one had been born in his household.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "It was a small army to send after four kings.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Abram’s men chased the kings all the way to a place called Dan.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "There, in the night, Abram divided his men into groups and attacked.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The chase had been long, and the night must have been dark and quiet.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "When it was over, Abram brought everything back.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He brought back Lot, and Lot’s goods, and the women and the other people who had been taken.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "No one and nothing was left behind.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The whole report shows how far Abram was willing to go for his family.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Bad news travels fast, and this news reached Abram quickly.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Long ago, four kings had gone to war against five kings, and the four kings had won.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "They carried off people and goods from the city of Sodom, and among the people they took was Lot, the nephew of Abram.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "It was a bitter loss, for Sodom’s people lost their goods and their freedom in a single day.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "One man escaped and brought word to Abram, who was living near the oaks of Mamre.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The news must have come as a shock, and Abram must have felt the weight of it at once.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Abram did not send a message or wait for help.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "He called out his trained men, 318 of them, every one born in his own household.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "It was a small army to send after four kings, and Abram must have known it.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Abram’s men chased the kings all the way to a place called Dan.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "There, in the night, Abram divided his men into groups and attacked.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "After a long chase, the darkness would have been quiet and close.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "The chase had gone on for mile after mile, and the men must have been weary by the time they reached Dan.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "When it was over, Abram brought everything back.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He brought back Lot, and Lot’s goods, and the women and the other people who had been taken.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "In the end, none of those who had been taken was left behind.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "It is a plain report, but it is full of purpose.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "Read as a report, the facts are simple: a man learned that his nephew was in trouble, and he went to get him back.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "The numbers show the size of the task, but they cannot show the courage it took.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator and hedged: “a small army for such a task”, “the night must have been dark and quiet”, “Abram must have known it”, “the courage it took”. The text gives none of these.",
+   "Restraint: the fighting is told in one word, “attacked”, and the pursuit north of Damascus (14:15) is left out.",
+   "“Abram did not send a message or wait for help” is narrator comment on 14:14, where he acts at once."
+  ],
+  "questions": [
+   {
+    "id": "w01-quiz-lot-q01",
+    "passage": "w01-quiz-lot",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Who was Lot?",
+    "options": [
+     {
+      "text": "The king of Sodom",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "A man from Dan",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "Abram’s nephew",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Abram’s brother",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nephew"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nephew"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nephew"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-lot-q02",
+    "passage": "w01-quiz-lot",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How many trained men went with Abram?",
+    "options": [
+     {
+      "text": "318",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Eighteen",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "Four",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Five",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "318"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "318"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "318"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-lot-q03",
+    "passage": "w01-quiz-lot",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Abram take his trained men with him?",
+    "options": [
+     {
+      "text": "To visit the place called Dan",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "To win the kings’ treasure",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To rescue Lot and the others who were taken",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To make himself a king",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lot"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lot"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lot"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-lot-q04",
+    "passage": "w01-quiz-lot",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does the word “attacked” tell us Abram’s men did?",
+    "options": [
+     {
+      "text": "They went home",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They fought the army that held the captives",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They shared out the goods",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "They hid from the army",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "attacked"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "attacked"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "attacked"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-lot-q05",
+    "passage": "w01-quiz-lot",
+    "type": "I&I",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What is the main idea of this report?",
+    "options": [
+     {
+      "text": "Four kings fought five kings",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Abram went to great lengths to rescue his family",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Dan was a long way off",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "Sodom was a city",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w01-quiz-amalek",
+  "title": "Hands Held High",
+  "genre": "narrative",
+  "scripture": [
+   "Exodus 17:8-13"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Amalek came to fight Israel at Rephidim",
+   "F2": "Moses told Joshua to choose men and fight",
+   "F3": "Moses, Aaron and Hur went to the top of the hill",
+   "F4": "When Moses held up his hand Israel won, and when he lowered it Amalek won",
+   "F5": "Moses’s hands grew heavy, so Aaron and Hur held them up on each side",
+   "F6": "His hands stayed steady until sunset and Joshua won"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A fierce people called Amalek came to fight Israel.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The two armies met at a place called Rephidim.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Moses said to Joshua, “Choose men and go out to fight.”",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "It was a hard day for Israel.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Moses went up to the top of the hill.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Aaron and Hur went up with him.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Moses watched the battle from there.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "When Moses held up his hand, Israel began to win.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "When he let it down, Amalek began to win.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Soon Moses’s hands grew heavy.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Aaron and Hur found a stone for him to sit on.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "They stood on each side and held up his hands.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "His hands stayed steady until the sun went down.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "That day Joshua won the battle.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "A fierce people called Amalek came to fight against Israel, and the two armies met at a place called Rephidim.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "It was a hard battle, and the outcome was far from certain.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "Moses said to Joshua, “Choose men for us, and go out to fight Amalek.”",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Joshua chose his men and went out to fight.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "“Tomorrow,” he added, “I will stand on the top of the hill.”",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "It was a day that would be remembered.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "So Joshua fought, and Moses, Aaron and Hur went up to the top of the hill.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "From there, Moses could see the whole battle below.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Something strange happened on that hill.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "When Moses held up his hand, Israel began to win.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "When he let it down, Amalek began to win.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "But a man’s arms grow tired, and soon Moses’s hands grew heavy.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Aaron and Hur found a stone and put it under him, and he sat down.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Then they stood one on each side and held up his hands.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "It was heavy, patient work, and it went on for hours.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "His hands stayed steady until the sun went down, and that day Joshua beat Amalek.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The three men on the hill were part of the battle too.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some battles are won on the battlefield, and some, it seems, are won on a hill.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "A fierce people called Amalek had come to fight against Israel, and the two armies met at a place called Rephidim.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "It was a hard battle, and the outcome was far from certain.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Moses said to Joshua, “Choose men for us, and go out to fight Amalek.”",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Joshua chose his men and went out to fight.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "“Tomorrow,” he added, “I will stand on the top of the hill.”",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "So Joshua led the fighting below, while Moses, Aaron and Hur climbed to the top of the hill.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "From there, Moses could look down on the whole battle, the dust and the movement of the two armies.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Imagine the noise of the plain, the shouts and the dust.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "It was not a battle anyone could have wanted.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "What happened next is the strangest part of the story.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "When Moses held up his hand, Israel began to win.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "When he let it down, Amalek began to win.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Again and again it went the same way, and the Bible does not tell us whether anyone on the plain knew why.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "But a man’s arms grow tired, and soon Moses’s hands grew heavy.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Aaron and Hur found a stone and put it under him, and he sat down.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Then they stood one on each side and held up his hands.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "It must have been hard, quiet work, with nothing to do but hold on.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "Perhaps they did not say much; they simply stayed there, one on each side.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "So his hands stayed steady until the sun went down, and that day Joshua beat Amalek.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "Evening came, and the work was done.",
+      "facts": []
+     },
+     {
+      "id": "s22",
+      "text": "The battle had been won by the fighting men, and by the three on the hill.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator and hedged: “It was a hard day for Israel”, “a day that would be remembered”, “It must have been hard, quiet work”, “the Bible does not tell us whether anyone on the plain knew why”.",
+   "Sensory: “the dust and the movement of the two armies” is atmosphere only.",
+   "Moses’s staff (17:9) is left out to keep the passage short; the text does not make it a plot point here.",
+   "Restraint: the fighting is not described, as in Exodus; 17:13 is told as “Joshua beat Amalek”."
+  ],
+  "questions": [
+   {
+    "id": "w01-quiz-amalek-q01",
+    "passage": "w01-quiz-amalek",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Who went up the hill with Moses?",
+    "options": [
+     {
+      "text": "Joshua and Caleb",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Aaron and Hur",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "His two sons",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The whole army",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Aaron",
+       "Hur"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Aaron",
+       "Hur"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Aaron",
+       "Hur"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-amalek-q02",
+    "passage": "w01-quiz-amalek",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What happened when Moses held up his hand?",
+    "options": [
+     {
+      "text": "The sun began to set",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Aaron fell asleep",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Amalek began to win",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Israel began to win",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held up"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held up"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-amalek-q03",
+    "passage": "w01-quiz-amalek",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Aaron and Hur hold up Moses’s hands?",
+    "options": [
+     {
+      "text": "They wanted to stop the battle",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "His hands had grown tired and heavy",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The sun was too bright for him",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He had dropped his stone",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heavy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heavy"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heavy"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-amalek-q04",
+    "passage": "w01-quiz-amalek",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does “steady” tell us about Moses’s hands until the sun went down?",
+    "options": [
+     {
+      "text": "They were empty",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "They did not move",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They shook",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They were cold",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "steady"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "steady"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "steady"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-amalek-q05",
+    "passage": "w01-quiz-amalek",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Israel win the battle that day?",
+    "options": [
+     {
+      "text": "Moses’s hands stayed raised until sunset",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Hur led the army",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "Joshua had more men",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Amalek ran away at once",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hand"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hand"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hand"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
  }
 ]

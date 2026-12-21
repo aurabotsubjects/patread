@@ -66,3 +66,36 @@ body:has(.player){background:var(--night) url(art/slide-calm.webp) center/cover 
 @media (min-width:800px){.big{aspect-ratio:3/2;max-height:80vh;width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:8% 12%;color:var(--ink);background:url(art/frame.webp) center/100% 100%}.big h1{color:var(--red)}}
 
 figure{margin:1rem auto;max-width:13rem;text-align:center}figure svg{width:100%;height:auto}figcaption{font-size:.8em}
+
+/* ---- epic pass: big art, dark scenes, clean high-contrast reading panels ---- */
+body{background:#120b0a}
+h1{letter-spacing:-.03em;line-height:.95;text-shadow:0 .06em 0 #5a120c,0 0 2.5rem #ff5a1f77}
+.hero2,.big.titlecard{position:relative;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;align-items:end;min-height:27rem;margin:1rem 0 2rem;border:3px solid var(--orange);border-radius:1.5rem;color:#fff;text-align:left;padding:0;
+  background:linear-gradient(90deg,#120b0af2 22%,#120b0a55 68%,#120b0a10),url(art/slide-tense.webp) center/cover;box-shadow:0 0 4rem #ff5a1f55}
+.hero2 .txt,.titlecard .txt{align-self:center;padding:3rem;position:relative;z-index:2}
+.hero2 small,.titlecard small{display:inline-block;padding:.3rem .9rem;border:2px solid var(--orange);border-radius:2rem;color:var(--orange);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.9rem}
+.hero2 h1,.titlecard h1{color:#fff;max-width:none;font-size:clamp(3rem,8.5vw,7.5rem);margin:.8rem 0}
+.titlecard h1{font-size:clamp(2.6rem,6.5vw,5.8rem);color:#fff}
+.hero2 p,.titlecard p{color:#ffe9d6;font-size:1.35rem;max-width:30ch;text-shadow:0 2px 6px #000}
+.heroart{justify-self:end;align-self:end;height:112%;max-height:36rem;width:auto;margin-bottom:-2rem;filter:drop-shadow(0 0 2.5rem #ff7a2f) drop-shadow(0 .5rem 0 #0008);animation:hover 5s ease-in-out infinite alternate;position:relative;z-index:1}
+.titlecard .heroart{height:105%;max-height:38rem}
+.fl{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:auto;pointer-events:none;filter:drop-shadow(0 0 1rem #ff9a3f);animation:drift 6s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateY(-.6rem) rotate(-8deg)}to{transform:translateY(.8rem) rotate(10deg)}}
+@keyframes hover{to{transform:translateY(-.8rem)}}
+.sec{color:#fff;text-transform:uppercase;font-size:clamp(1.6rem,3.5vw,2.6rem);letter-spacing:-.02em;margin:2rem 0 1rem}
+.days{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1.2rem}
+.days a{display:block;height:100%;padding:1.4rem;background:linear-gradient(160deg,#3a1a14,#1c1312);border:3px solid var(--orange);border-radius:1.2rem;color:#fff;text-decoration:none;font-weight:700;font-size:1.25rem;line-height:1.25;transition:transform .2s,box-shadow .2s}
+.days a b{display:block;font-size:3.4rem;line-height:1;margin-bottom:.4rem;color:var(--orange);text-transform:uppercase;text-shadow:0 0 1.5rem #ff5a1f88}
+.days a:hover,.days a:focus-visible{transform:translateY(-8px) rotate(-1deg);box-shadow:0 1.2rem 2.5rem #ff5a1faa;background:linear-gradient(160deg,#a8261b,#3a1a14)}
+.days a.quiz{background:linear-gradient(160deg,#d62839,#5a120c);border-color:#ffb23f}
+.actions{margin-top:2rem}.actions a:not(.go){color:#ffd9b8;font-weight:700}
+.reading,.question,.note{background:#fffaf4;color:#14101f;border:4px solid #14101f;border-radius:1.2rem;box-shadow:.55rem .55rem 0 var(--orange)}
+.reading p{line-height:1.8}.reading h2{font-size:1.9em;text-transform:uppercase;letter-spacing:-.02em;color:#7c1d14}
+.question h2{font-size:1.55em;color:#14101f}.question li{background:#fff;font-weight:700}
+.tabs button{border-color:#14101f;color:#14101f;font-weight:700}.tabs button[aria-pressed=true]{background:#14101f;color:#fff}
+.controls button{background:#120b0acc;color:#fff;border-color:#ffb23f}.controls button:hover{background:var(--orange);color:#14101f}.controls span{color:#fff;font-weight:700}
+.card{background:linear-gradient(160deg,#3a1a14,#1c1312)}.big:not(.titlecard) h1{color:#fff}
+@media (max-width:799px){.hero2,.big.titlecard{grid-template-columns:1fr}.heroart{height:14rem;justify-self:center;margin:0}}
+@media (min-width:800px){.big.titlecard{aspect-ratio:auto;max-height:none;min-height:30rem;padding:0;background:linear-gradient(90deg,#120b0af2 22%,#120b0a55 68%,#120b0a10),url(art/slide-tense.webp) center/cover;color:#fff}.big.titlecard h1{color:#fff}}
+@media (prefers-reduced-motion:reduce){.fl,.heroart{animation:none!important}}
+.controls span{background:#120b0acc;padding:.35rem .9rem;border-radius:2rem}

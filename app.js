@@ -1,5 +1,6 @@
 import { art, weeks, pics } from './config.js';
 import { lesson, printPack, plan } from './lesson.js';
+import { host, join } from './quiz.js';
 const app = document.getElementById('app');
 const calm = document.getElementById('calm');
 const colours = ['#ff7a2f','#e8402a','#ffb23f','#c22f1f','#ff9457'];
@@ -33,16 +34,23 @@ function home() {
   }).join('')}</ol>`;
 }
 
+const fl = (n, x, y, sz) => `<img class="fl" src="art/sprite-${n}.webp" alt="" style="--x:${x};--y:${y};--s:${sz}">`;
+const DAYLIST = [['d1', 'Mon', 'Show what you can do'], ['d2', 'Tue', 'Find what the text says'], ['d3', 'Wed', 'Headings and captions'], ['d4', 'Thu', 'Word parts'], ['d5', 'Fri', 'Prove it, then Quiz 1']];
 function week() {
-  return `<section class="hero">${title('Week 1')}<p>${weeks[0]}</p></section>
-  <div class="panel"><img class="pip" src="${pics.pip}" alt=""><h2>This week’s lessons</h2><p><a class="go" href="#/lesson/d1">Mon: Show what you can do</a> <a class="go" href="#/lesson/d2">Tue: Find what the text says</a> <a class="go" href="#/lesson/d3">Wed: Headings and captions</a> <a class="go" href="#/lesson/d4">Thu: Word parts</a></p><p>Fri: proof-line habit and Quiz 1 are coming next.</p><p><a class="go" href="#/print">Print the week’s readings</a> <a class="go" href="#/plan">Monday lesson plan and guide</a></p><p><a href="#/">Back to all weeks</a></p></div>`;
+  return `<section class="hero2"><div class="txt"><small>Lantern Readers</small>${title('Week 1')}<p>${weeks[0]}</p></div>
+    <img class="heroart" src="${pics['pip-happy']}" alt="Pip the owl laughing">${fl('01', '48%', '12%', '4rem')}${fl('02', '60%', '55%', '2.4rem')}${fl('04', '88%', '8%', '3.2rem')}${fl('14', '40%', '70%', '2rem')}</section>
+  <h2 class="sec">This week’s lessons</h2>
+  <ol class="days">${DAYLIST.map(([d, w, t]) => `<li><a href="#/lesson/${d}"><b>${w}</b>${t}</a></li>`).join('')}
+    <li><a class="quiz" href="#/quiz"><b>Quiz 1</b>Run the Friday quiz</a></li></ol>
+  <p class="actions"><a class="go" href="#/print">Print the week’s readings</a> <a class="go" href="#/plan">Monday lesson plan and guide</a> <a href="#/">Back to all weeks</a></p>`;
 }
 
 let leave;
 async function route() {
   leave?.(); leave = null;
-  const m = location.hash.match(/^#\/lesson(?:\/(d[1-4]))?$/);
-  const view = m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan }[location.hash];
+  const m = location.hash.match(/^#\/lesson(?:\/(d[1-5]))?$/);
+  const j = location.hash.match(/^#\/join\/(\w+)$/);
+  const view = j ? r => join(r, j[1]) : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan, '#/quiz': host }[location.hash];
   if (view) leave = await view(app);
   else app.innerHTML = location.hash === '#/week/1' ? week() : home();
   scrollTo(0, 0);
