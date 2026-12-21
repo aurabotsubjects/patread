@@ -1,0 +1,661 @@
+[
+ {
+  "id": "w01-goliath-03",
+  "title": "The Five Smooth Stones",
+  "genre": "recount",
+  "scripture": [
+   "1 Samuel 17:40-51"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "David chose five smooth stones from the brook",
+   "F2": "He put them in his shepherd’s bag",
+   "F3": "He went out with a sling in his hand",
+   "F4": "Goliath scorned David because he was young",
+   "F5": "David said the battle belongs to the Lord",
+   "F6": "A stone struck Goliath on the forehead and he fell"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The brook was full of round, smooth stones.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "David knelt down and chose five of them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He put them in his shepherd’s bag.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He held his sling in his hand.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Then he walked out to meet Goliath.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Both armies were watching.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Goliath looked at David and laughed.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "David was only a boy, and Goliath looked down on him.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "“Am I a dog, that you come at me with sticks?” he roared.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "But David was not afraid.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "“The battle belongs to the Lord,” he said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "David ran towards the giant.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He put a stone in his sling and swung it round.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The stone hit Goliath on the forehead.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The giant fell down on his face.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "It all happened very fast.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "When the Philistines saw it, they ran away.",
+      "facts": []
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "David went down to the brook in the valley.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "There he knelt and chose five smooth stones from the water, and he put them in his shepherd’s bag.",
+      "facts": [
+       "F1",
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "His sling was already in his hand.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Then, with two armies watching from the hills, he walked out to meet the giant.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Goliath saw him coming and could hardly believe it.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He looked David up and down, and he scorned him, because David was only a boy.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "“Am I a dog, that you come at me with sticks?” he roared.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He even called down curses on David in the name of his own gods.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "David did not slow down, and his answer was calm.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "“You come to me with a sword and a spear,” he said, “but I come to you in the name of the Lord. The battle belongs to him.”",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Then David ran towards the giant.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He took a stone from his bag, fitted it to his sling and swung it round.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The stone flew and struck Goliath on the forehead.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The giant fell flat on his face on the ground.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "When the Philistines saw that their champion had fallen, they turned and ran.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The brook ran through the bottom of the valley, and its bed was full of smooth, round stones.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "David knelt there and chose five of them, and he slipped them into his shepherd’s bag.",
+      "facts": [
+       "F1",
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "His sling was in his hand, a plain shepherd’s weapon beside a giant’s armour.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Then he walked out into the open valley, with two armies watching from the hills.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Goliath looked at the boy coming towards him and could hardly believe what he saw.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "David was young, and the Bible says that Goliath scorned him for it.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "“Am I a dog, that you come at me with sticks?” he roared.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He even called down curses on David in the name of his own gods.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "It is the sort of moment that seems to last far longer than it does.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Nobody on either hill said a word.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "David’s answer was steady, and it was not really about himself at all.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "“You come to me with a sword and a spear,” he said, “but I come to you in the name of the Lord. The battle belongs to him.”",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Goliath moved in to attack, and David ran to meet him.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He reached into his bag for a stone, fitted it to his sling and swung it round.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The stone flew.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "It struck Goliath on the forehead, and the giant fell flat on his face on the ground.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "It is worth remembering how large the giant was, and how small the stone.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "For a moment nothing moved in the valley.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "Then the Philistines saw that their champion was down, and they turned and ran.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "A shepherd boy had ended forty days of fear in the time it takes to swing a sling.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Sensory: “the brook was full of round, smooth stones”, “nothing moved in the valley” are atmosphere.",
+   "Narrator: “it is worth remembering how large the giant was”, “ended forty days of fear” comment on the story.",
+   "Restraint: the cutting off of Goliath’s head (17:51) is left out at all levels; the Philistines fleeing is kept.",
+   "Words from 17:43 and 17:45 are retold closely."
+  ],
+  "questions": [
+   {
+    "id": "w01-goliath-03-q01",
+    "passage": "w01-goliath-03",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How many stones did David choose?",
+    "options": [
+     {
+      "text": "Three",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Five",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "One",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Seven",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "five"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "five"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "five"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-03-q02",
+    "passage": "w01-goliath-03",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Goliath scorn David?",
+    "options": [
+     {
+      "text": "David was a shepherd",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "David was afraid",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "David had no stones",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "David was only a boy",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "boy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "boy"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "boy",
+       "young"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-goliath-03-q03",
+    "passage": "w01-goliath-03",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What did David mean by “The battle belongs to the Lord”?",
+    "options": [
+     {
+      "text": "He thought it was only a game",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "He wanted to stay out of the fight",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "God, not his own strength, would win",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He would not use his sling",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "battle"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "battle"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "battle"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

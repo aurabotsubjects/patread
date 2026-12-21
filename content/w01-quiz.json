@@ -1,0 +1,808 @@
+[
+ {
+  "id": "w01-quiz-rahab",
+  "title": "Rahab Hides the Spies",
+  "genre": "narrative",
+  "scripture": [
+   "Joshua 2:1-21"
+  ],
+  "headings": null,
+  "week": 1,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Joshua sent two spies to Jericho",
+   "F2": "They stayed in the house of Rahab",
+   "F3": "The king’s men came looking for them",
+   "F4": "Rahab hid the spies on her roof under flax",
+   "F5": "She told the king’s men the spies had left at dark",
+   "F6": "Her house was built into the city wall, so she let them down by a rope",
+   "F7": "She asked to have her family spared, and they said to tie a red cord in the window"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Joshua sent two spies to look at the city of Jericho.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "They came to the house of a woman named Rahab.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Her house was built into the city wall.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "It was nearly night.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The king of Jericho heard about the spies.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His men knocked on Rahab’s door.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "“Bring out the men,” they said.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Rahab had hidden the spies on her roof, under stalks of flax.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "“They left at dark,” she said. “Hurry, and you may catch them.”",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The king’s men ran off.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "That night Rahab let the spies down from her window on a rope.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "“Please spare my family when you come back,” she said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "“Tie a red cord in your window,” they said.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Joshua sent two spies to look over the city of Jericho in secret.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "They came to the house of a woman named Rahab, which was built right into the city wall.",
+      "facts": [
+       "F2",
+       "F6"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "It was almost evening, and the city was busy and watchful.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Soon the king of Jericho heard that strangers had come.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "His men hurried to Rahab’s door.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The two men were safe for the moment.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "“Bring out the men who came to you,” they ordered.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Rahab had already hidden the spies on her roof, under stalks of flax.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "“They left at dark, when the gate was closing,” she said. “Hurry, and you may catch them.”",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Her voice sounded sure, and the men believed her.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The king’s men ran off to chase them.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Rahab’s heart must have been pounding as she spoke.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "The night was dark and still.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "The spies lay on the roof and did not make a sound.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "That night, Rahab let the spies down through her window on a rope.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "“Please spare my family when you come back,” she said, “because I have helped you.”",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "“Tie a red cord in your window,” they promised, “and no one in the house will be harmed.”",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It was a dangerous night to be a stranger in Jericho.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Joshua had sent two spies to look over the city in secret, and they found shelter in the house of a woman named Rahab.",
+      "facts": [
+       "F1",
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Her house was built right into the city wall.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Few places in the land were better guarded than that city, with its high walls and its shut gates.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "No wonder the king wanted strangers found.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Before long, word reached the king of Jericho that strangers had arrived, and his men were hammering at her door.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "“Bring out the men who came to you,” they ordered.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Imagine standing in her doorway with the king’s men staring at you, and answering without a flicker of fear.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Rahab had already taken the spies up to her roof and covered them with stalks of flax.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "“They left at dark, when the gate was about to close,” she told the king’s men calmly. “Hurry, and you may catch them.”",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The king’s men took her word and ran off after them, while the spies lay quietly above her head.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Perhaps she listened to their footsteps fade.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Her plan had worked, though it had been a close thing.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "When the street was empty, Rahab went up to the roof.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Above the rooftop, the night air was cool and the city lay dark below them.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Everything now depended on the promise made in that window.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "That night she let the spies down through her window on a rope, since her house stood on the wall.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "“Please spare my family when you come back,” she said, “because I have been kind to you.”",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "“Tie this red cord in your window,” they promised, “and no one in your house will be harmed.”",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator and hedged: “a dangerous night to be a stranger”, “Perhaps she listened to their footsteps fade”, “calmly”. The text reports none of these.",
+   "Sensory: “hammering at her door” retells “knocked”; “lay quietly above her head” is implied by the hiding.",
+   "Retold from Joshua 2:3-6, 15-18; the scarlet cord is called a red cord."
+  ],
+  "questions": [
+   {
+    "id": "w01-quiz-rahab-q01",
+    "passage": "w01-quiz-rahab",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Where did the spies stay in Jericho?",
+    "options": [
+     {
+      "text": "In Rahab’s house",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "In the king’s house",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Beside the city gate",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "In their own tents",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Rahab"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Rahab"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Rahab"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-rahab-q02",
+    "passage": "w01-quiz-rahab",
+    "type": "R",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Where did Rahab hide the spies?",
+    "options": [
+     {
+      "text": "Inside the city gate",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Under her bed",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "In a cellar",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "On her roof under flax",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "flax"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "flax"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "flax"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-rahab-q03",
+    "passage": "w01-quiz-rahab",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Rahab tell the king’s men that the spies had gone?",
+    "options": [
+     {
+      "text": "She wanted to protect the spies",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "She did not know where they were",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "She wanted the king’s men to rest",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "She was afraid of the spies",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dark"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dark"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dark"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-rahab-q04",
+    "passage": "w01-quiz-rahab",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why could Rahab let the spies down through her window?",
+    "options": [
+     {
+      "text": "The wall had already fallen",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Her house was very tall",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The window was large",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Her house was built into the city wall",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wall"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wall"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wall"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w01-quiz-rahab-q05",
+    "passage": "w01-quiz-rahab",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Rahab ask the spies to spare her family?",
+    "options": [
+     {
+      "text": "She was one of the spies",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "She wanted to be paid",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "She had helped them and hoped for kindness in return",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The king had told her to ask",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "family"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "family"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "family",
+       "kind"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
