@@ -119,3 +119,5 @@ h1{letter-spacing:-.03em;line-height:.95;text-shadow:0 .06em 0 #5a120c,0 0 2.5re
 .paper .lineart{float:right;width:5cm;height:auto;margin:0 0 .5rem 1rem}
 @media (max-width:599px){.paper .lineart{width:38%}}
 @media print{.paper h4{margin:0 0 .3rem}.paper section h2{margin:.2rem 0}.paper section h3{margin:.5rem 0 0}.paper section p{margin:.55em 0}}
+
+.roster img{width:2.5rem;height:2.5rem;object-fit:contain}.roster input,.roster select,.paper textarea{font:inherit;font-size:1rem}.paper section{overflow-x:auto}.paper button{border-color:var(--ink)}

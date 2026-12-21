@@ -1,6 +1,7 @@
 import { art, weeks, pics, scenes } from './config.js';
 import { lesson, printPack, plan } from './lesson.js';
 import { host, join } from './quiz.js';
+import { classPage } from './class.js';
 const app = document.getElementById('app');
 const calm = document.getElementById('calm');
 const colours = ['#ff7a2f','#e8402a','#ffb23f','#c22f1f','#ff9457'];
@@ -54,9 +55,10 @@ function week() {
 let leave;
 async function route() {
   leave?.(); leave = null;
+  document.getElementById('class').hidden = location.hash.startsWith('#/join');
   const m = location.hash.match(/^#\/lesson(?:\/(d[1-5]))?$/);
   const j = location.hash.match(/^#\/join\/(\w+)$/);
-  const view = j ? r => join(r, j[1]) : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan, '#/quiz': host }[location.hash];
+  const view = j ? r => join(r, j[1]) : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan, '#/quiz': host, '#/class': classPage }[location.hash];
   if (view) leave = await view(app);
   else app.innerHTML = location.hash === '#/week/1' ? week() : home();
   scrollTo(0, 0);

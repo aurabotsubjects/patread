@@ -1,14 +1,13 @@
 import { loadTexts } from './content.js';
 const PEER = 'https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js', QR = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js';
+import * as store from './store.js';
 const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' }, ID = 'lantern-w01-';
 const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const enc = o => btoa(unescape(encodeURIComponent(JSON.stringify(o))));
 const dec = c => JSON.parse(decodeURIComponent(escape(atob(c.trim()))));
-const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
-// Marks one student's answers. Saved under lr:w01:<name> (teacher's browser only).
+// Marks one student's answers.
 function mark(bank, name, level, answers) {
   const qs = bank.flatMap(t => t.questions), byType = {};
   let score = 0;
@@ -22,44 +21,59 @@ function mark(bank, name, level, answers) {
 }
 
 export async function host(root) {
+  const route = () => dispatchEvent(new HashChangeEvent('hashchange'));
   const bank = await loadTexts('w01-quiz'), code = Math.random().toString(36).slice(2, 8).toUpperCase();
-  const roster = get('lr:roster', []), joined = {}, results = get('lr:results', {});
+  await store.init();
+  const roster = store.students().map(s => ({ name: s.displayName, level: s.level })), joined = {};
+  const total = bank.flatMap(t => t.questions).length;
+  let session;
   let peer, wake;
-  const save = r => { results[r.studentName] = r; put('lr:results', results); };
   root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back</a></p><h2>Quiz 1: ${bank.flatMap(t => t.questions).length} questions</h2>
-  <p>Roster, one first name per line, then a level: <code>Aroha B</code>.</p><textarea id="r" rows="6" cols="30">${roster.map(s => s.name + ' ' + s.level).join('\n')}</textarea>
+  <p>${roster.length} students on the roster. <a href="#/class">Edit the class and data folder</a></p><p id="folder" role="status"></p>
   <p><button id="go" type="button">Start quiz</button></p><div id="live"></div>
   <h3>Result codes (offline students)</h3><textarea id="imp" rows="2" cols="40" placeholder="Paste a result code"></textarea> <button id="add" type="button">Import code</button>
   <p><button id="dl" type="button">Download all results (JSON)</button></p><div id="out"></div></div>`;
   const q = s => root.querySelector(s);
   const draw = () => {
-    q('#out').innerHTML = '<ul>' + Object.values(results).map(r => `<li>${esc(r.studentName)} (${r.level}): ${r.score}/${r.outOf}</li>`).join('') + '</ul>';
+    q('#folder').innerHTML = store.dir ? `Saving to the folder <b>${esc(store.dir.name)}</b>. ${esc(store.problem)}` : store.canPickFolder ? '<b>No data folder is connected.</b> <button id="open" type="button">Connect folder</button>' : 'This browser cannot save to a folder. Save a backup from the Class page afterwards.';
+    const open = q('#open'); if (open) open.onclick = async () => { try { await store.connect(); session ? draw() : route(); } catch (e) { if (e.name !== 'AbortError') alert(e.message); } };
+    q('#out').innerHTML = '<ul>' + Object.values(store.data.results.w01 || {}).map(r => `<li>${esc(r.studentName)} (${r.level}): ${r.score}/${r.outOf}</li>`).join('') + '</ul>';
     const live = q('#live'); if (!live || !peer) return;
     live.innerHTML = `<p>Join code <b>${code}</b></p><div id="qr" style="max-width:14rem"></div><p>Joined: ${Object.keys(joined).length} of ${roster.length}. Keep this tab open.</p><ul>${roster.map(s => { const j = joined[s.name]; return `<li>${esc(s.name)}: ${j ? `<progress max="${j.total}" value="${j.n}"></progress> ${j.n}/${j.total}` : 'not joined'}</li>`; }).join('')}</ul>`;
     const qr = qrcode(0, 'M'); qr.addData(`${location.origin}${location.pathname}#/join/${code}`); qr.make(); q('#qr').innerHTML = qr.createSvgTag(4);
   };
   q('#go').onclick = async () => {
-    roster.splice(0, roster.length, ...q('#r').value.split('\n').map(l => l.trim()).filter(Boolean).map(l => { const m = l.match(/^(.*?)\s+([ABC])$/i); return { name: (m ? m[1] : l).trim(), level: m ? m[2].toUpperCase() : 'B' }; }));
-    put('lr:roster', roster);
+    if (!roster.length) return alert('Add your students on the Class page first.');
+    if (store.canPickFolder && !store.dir && !confirm('No data folder is connected, so results will stay in this browser until you connect one. Start anyway?')) return;
+    q('#go').disabled = true;
     await Promise.all([load(PEER), load(QR)]); wake = await navigator.wakeLock?.request('screen').catch(() => null);
+    const started = new Date().toISOString();
+    session = { sessionId: 'w01-quiz-' + started.slice(0, 19).replaceAll(':', '-'), week: 1, startedAt: started, finishedAt: null, joined: [] };
+    store.saveSession(session);
     peer = new Peer(ID + code);
     peer.on('connection', c => {
       c.on('open', () => c.send({ t: 'roster', names: roster }));
-      c.on('data', m => {
+      c.on('data', async m => {
         if (m.t === 'pick') joined[m.name] = { n: 0, total: bank.flatMap(t => t.questions).length, answers: {}, level: m.level, c };
-        const j = joined[m.name || c.meta]; if (m.t === 'pick') c.meta = m.name;
+        const j = joined[m.name || c.meta]; if (m.t === 'pick') { c.meta = m.name; if (!session.joined.includes(m.name)) { session.joined.push(m.name); store.saveSession(session); } }
         const s = joined[c.meta]; if (!s) return;
         if (m.t === 'ans') { s.answers[m.q] = m.key; s.n = Object.keys(s.answers).length; }
-        if (m.t === 'done') { save(mark(bank, c.meta, s.level, s.answers)); c.send({ t: 'saved' }); }
+        if (m.t === 'done') { if (await store.saveResult(mark(bank, c.meta, s.level, s.answers))) c.send({ t: 'saved' }); }
         draw();
       });
     });
     draw();
   };
-  q('#add').onclick = () => { try { const d = dec(q('#imp').value); save(mark(bank, d.n, d.l, d.a)); q('#imp').value = ''; draw(); } catch { alert('That code did not work. Copy the whole code again.'); } };
-  q('#dl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.values(results), null, 1)], { type: 'application/json' })); a.download = 'w01-quiz-results.json'; a.click(); };
+  q('#add').onclick = async () => {
+    let d; try { d = dec(q('#imp').value); } catch { return alert('That code did not work. Copy the whole code again.'); }
+    if (!store.byName(d.n)) return alert(`No student called “${d.n}” is on the roster. Add them on the Class page, then paste the code again.`);
+    const ok = await store.saveResult(mark(bank, d.n, d.l, d.a));
+    if (ok) q('#imp').value = ''; else alert('The result is held in this browser but is not in your data folder yet. Connect the folder.');
+    draw();
+  };
+  q('#dl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.values(store.data.results.w01 || {}), null, 1)], { type: 'application/json' })); a.download = 'w01-quiz-results.json'; a.click(); };
   draw();
-  return () => { peer?.destroy(); wake?.release?.(); };
+  return () => { if (session) store.saveSession({ ...session, finishedAt: new Date().toISOString() }); peer?.destroy(); wake?.release?.(); };
 }
 
 export async function join(root, code) {
@@ -73,8 +87,8 @@ export async function join(root, code) {
     root.querySelector('#fin').onclick = () => {
       const left = total - Object.keys(answers).length;
       if (left && !confirm(`${left} questions have no answer. Finish anyway?`)) return;
-      const end = () => root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>Your answers are in. Tell your teacher you are done.</p><p>If your teacher asks for a code, copy this:</p><textarea readonly rows="3" cols="30">${enc({ n: name, l: level, a: answers })}</textarea></div>`;
-      if (conn?.open) { conn.send({ t: 'done' }); setTimeout(end, 4000); conn.on('data', m => m.t === 'saved' && end()); } else end();
+      let ended; const end = ok => ended ||= root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>${ok === true ? 'Your answers are saved. Tell your teacher you are done.' : '<b>Show your teacher this code before you close the page.</b>'}</p><p>Your result code:</p><textarea readonly rows="3" cols="30">${enc({ n: name, l: level, a: answers })}</textarea></div>`;
+      if (conn?.open) { conn.send({ t: 'done' }); setTimeout(end, 6000); conn.on('data', m => m.t === 'saved' && end(true)); } else end();
     };
   };
   root.onclick = e => {
