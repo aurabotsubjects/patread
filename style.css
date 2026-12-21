@@ -35,3 +35,6 @@ a.card:active{transform:scale(1.04,.95)}
 @keyframes fade{from{opacity:0}}
 .calm *{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.word span{animation:fade .8s both!important}.lamp{animation:none!important}a.card:hover,a.card:focus-visible,a.card:active{transform:none}}
+.banner{position:relative;padding:1rem 0}
+.banner img{display:block;width:100%;height:auto;border-radius:1rem}
+@media (min-width:800px){.banner>div{position:absolute;top:8%;left:4%;right:20%}.banner h1{max-width:none;font-size:min(4.6vw,3.6rem)}.banner p{margin:0;color:#fff}}

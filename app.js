@@ -21,9 +21,9 @@ function title(text) {
 }
 
 function home() {
-  const banner = art.homeBanner ? ` style="background-image:url('${art.homeBanner}')"` : '';
-  return `<section class="hero"${banner}>${title('Ten lanterns to light')}
-    <p>Bible adventures for Years 5 and 6. Choose a lit lantern to begin.</p></section>
+  const banner = art.homeBanner ? `<img src="${art.homeBanner}" width="1672" height="941" alt="A young traveller on a hill road watches ten glowing lanterns rise into a sunset sky.">` : '';
+  return `<section class="hero banner"><div>${title('Ten lanterns to light')}
+    <p>Bible adventures for Years 5 and 6. Choose a lit lantern to begin.</p></div>${banner}</section>
   <ol class="lanterns">${weeks.map((name, n) => {
     const style = `--c:${colours[n % 5]};--d:${n}` + (art.weeks[n] ? `;--art:url('${art.weeks[n]}')` : '');
     const inner = `<span class="lamp"><b>${n + 1}</b></span><strong>Week ${n + 1}</strong>
