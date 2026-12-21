@@ -55,3 +55,6 @@ mark{color:inherit;background:linear-gradient(#f2a90066,#f2a90066) no-repeat lef
 .go{display:inline-block;margin:.3rem;padding:.7rem 1.2rem;background:var(--orange);border-radius:2rem;font-weight:700;text-decoration:none}
 .paper section{margin-bottom:2rem}.paper table{border-collapse:collapse}.paper th,.paper td{border:1px solid #555;padding:.4rem;text-align:left;vertical-align:top}
 @media print{body{background:#fff;color:#000;font-size:12pt}header,.noprint,.skip{display:none!important}main{padding:0;max-width:none}.paper{background:#fff;padding:0}.paper section{break-after:page}.paper section div{break-inside:avoid}}
+.brand{display:flex;align-items:center;gap:.6rem}.brand img{width:3rem;height:auto}
+.pip{height:11rem;width:auto;vertical-align:middle}.pip.small{height:5rem;margin-right:.6rem}.badge{height:8rem;width:auto;vertical-align:middle}
+.level{height:1.6em;width:auto;vertical-align:middle;margin-right:.3em}

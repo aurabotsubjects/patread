@@ -1,4 +1,4 @@
-import { art, weeks } from './config.js';
+import { art, weeks, pics } from './config.js';
 import { lesson, printPack, plan } from './lesson.js';
 const app = document.getElementById('app');
 const calm = document.getElementById('calm');
@@ -35,7 +35,7 @@ function home() {
 
 function week() {
   return `<section class="hero">${title('Week 1')}<p>${weeks[0]}</p></section>
-  <div class="panel"><h2>Monday: show what you can do</h2><p><a class="go" href="#/lesson">Start the slides</a> <a class="go" href="#/print">Print readings</a> <a class="go" href="#/plan">Lesson plan and guide</a></p>
+  <div class="panel"><img class="pip" src="${pics.pip}" alt=""><h2>Monday: show what you can do</h2><p><a class="go" href="#/lesson">Start the slides</a> <a class="go" href="#/print">Print readings</a> <a class="go" href="#/plan">Lesson plan and guide</a></p>
   <p>Tuesday to Friday are coming next.</p><p><a href="#/">Back to all weeks</a></p></div>`;
 }
 

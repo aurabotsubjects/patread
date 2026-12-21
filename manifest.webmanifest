@@ -1,1 +1,1 @@
-{"name":"Lantern Readers","short_name":"Lanterns","start_url":"./","display":"standalone","background_color":"#1c1312","theme_color":"#1c1312"}
+{"name":"Lantern Readers","short_name":"Lanterns","start_url":"./","icons":[{"src":"art/icon-180.png","sizes":"180x180","type":"image/png"}],"display":"standalone","background_color":"#1c1312","theme_color":"#1c1312"}
