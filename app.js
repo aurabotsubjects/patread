@@ -1,4 +1,5 @@
 import { art, weeks } from './config.js';
+import { lesson, printPack, plan } from './lesson.js';
 const app = document.getElementById('app');
 const calm = document.getElementById('calm');
 const colours = ['#ff7a2f','#e8402a','#ffb23f','#c22f1f','#ff9457'];
@@ -34,11 +35,16 @@ function home() {
 
 function week() {
   return `<section class="hero">${title('Week 1')}<p>${weeks[0]}</p></section>
-  <div class="panel"><p>This week’s stories and five lessons are still to be added.</p><p><a href="#/">Back to all weeks</a></p></div>`;
+  <div class="panel"><h2>Monday: show what you can do</h2><p><a class="go" href="#/lesson">Start the slides</a> <a class="go" href="#/print">Print readings</a> <a class="go" href="#/plan">Lesson plan and guide</a></p>
+  <p>Tuesday to Friday are coming next.</p><p><a href="#/">Back to all weeks</a></p></div>`;
 }
 
-function route() {
-  app.innerHTML = location.hash === '#/week/1' ? week() : home();
+let leave;
+async function route() {
+  leave?.(); leave = null;
+  const view = { '#/lesson': lesson, '#/print': printPack, '#/plan': plan }[location.hash];
+  if (view) leave = await view(app);
+  else app.innerHTML = location.hash === '#/week/1' ? week() : home();
   scrollTo(0, 0);
 }
 addEventListener('hashchange', () => { route(); app.focus(); });

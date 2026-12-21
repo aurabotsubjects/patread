@@ -38,3 +38,20 @@ a.card:active{transform:scale(1.04,.95)}
 .banner{position:relative;padding:1rem 0}
 .banner img{display:block;width:100%;height:auto;border-radius:1rem}
 @media (min-width:800px){.banner>div{position:absolute;top:8%;left:4%;right:20%}.banner h1{max-width:none;font-size:min(4.6vw,3.6rem)}.banner p{margin:0;color:#fff}}
+.player{font-size:var(--size)}.player button,.paper button{font-size:1rem}
+.big{text-align:center;padding:3rem 0}.big h1{max-width:none}
+.split{display:grid;gap:1rem;align-items:start}@media (min-width:900px){.split{grid-template-columns:3fr 2fr}.question{position:sticky;top:1rem}}
+.reading,.question,.note,.paper{background:var(--parchment);color:var(--ink);border-radius:1rem;padding:1.25rem}
+.reading h2,.question h2{line-height:1.25;margin:.5rem 0}
+sup{font-size:.55em;margin-right:.2em;color:#6b514a}
+.tabs,.controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:1rem}.controls{justify-content:center;margin-top:1rem}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+mark{color:inherit;background:linear-gradient(#f2a90066,#f2a90066) no-repeat left/100% 100%;text-decoration:underline solid #8a5f00;animation:sweep .5s ease-out}
+.clue{text-decoration:underline dotted #067070 .2em;text-shadow:0 0 .5em #0fa3a3}
+.trap{text-decoration:underline wavy #c2188c}
+.question ul{list-style:none;padding:0}.question li{border:2px solid var(--ink);border-radius:.6rem;padding:.4rem .7rem;margin:.4rem 0}
+.question li.right{background:#bfe8d3;border-width:4px}.question li.wrong{border-style:dashed}.question li em{display:block;font-size:.7em;color:#8c0f63}
+@keyframes sweep{from{background-size:0 100%}}
+.go{display:inline-block;margin:.3rem;padding:.7rem 1.2rem;background:var(--orange);border-radius:2rem;font-weight:700;text-decoration:none}
+.paper section{margin-bottom:2rem}.paper table{border-collapse:collapse}.paper th,.paper td{border:1px solid #555;padding:.4rem;text-align:left;vertical-align:top}
+@media print{body{background:#fff;color:#000;font-size:12pt}header,.noprint,.skip{display:none!important}main{padding:0;max-width:none}.paper{background:#fff;padding:0}.paper section{break-after:page}.paper section div{break-inside:avoid}}
