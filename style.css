@@ -121,3 +121,13 @@ h1{letter-spacing:-.03em;line-height:.95;text-shadow:0 .06em 0 #5a120c,0 0 2.5re
 @media print{.paper h4{margin:0 0 .3rem}.paper section h2{margin:.2rem 0}.paper section h3{margin:.5rem 0 0}.paper section p{margin:.55em 0}}
 
 .roster img{width:2.5rem;height:2.5rem;object-fit:contain}.roster input,.roster select,.paper textarea{font:inherit;font-size:1rem}.paper section{overflow-x:auto}.paper button{border-color:var(--ink)}
+
+.st{white-space:nowrap}.st.secure,.st.confirmed{font-weight:700;color:#14684a}.st.developing{color:#7a5500}.st.none{color:#6b514a}
+.heat{overflow-x:auto}.heat td{text-align:center;border:1px solid #555;min-width:2.2rem}.heat td.secure,.heat td.confirmed{background:#bfe8d3}.heat td.developing{background:#f8e3a6}.heat td.building{background:#fbe9da}.heat td.na{background:#d9d2cc}
+.heat th{font-size:.7rem;padding:.2rem}.heat th button{font-size:.9rem;border-color:var(--ink);padding:.2rem .7rem}.heat th button[aria-pressed=true]{background:var(--ink);color:#fff}
+.stmt{break-inside:avoid;border-bottom:1px solid #bbb}.stamp{height:2.6rem;width:auto;vertical-align:middle;animation:slam .35s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes slam{from{opacity:0;transform:scale(2.6) rotate(-14deg)}}
+.missed{border:3px solid var(--ink);border-radius:.8rem;padding:.5rem 1rem;margin:1rem 0;font-size:1.15em}.proofline{margin:.2rem 0}
+@media print{.heat,.noprint{display:none!important}.paper .student{break-after:auto}}
+@media (prefers-reduced-motion:reduce){.stamp{animation:none}}
+.stamp{margin:0 .6rem}

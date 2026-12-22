@@ -2,6 +2,7 @@ import { art, weeks, pics, scenes } from './config.js';
 import { lesson, printPack, plan } from './lesson.js';
 import { host, join } from './quiz.js';
 import { classPage } from './class.js';
+import { results, map } from './results.js';
 const app = document.getElementById('app');
 const calm = document.getElementById('calm');
 const colours = ['#ff7a2f','#e8402a','#ffb23f','#c22f1f','#ff9457'];
@@ -49,7 +50,7 @@ function week() {
   <h2 class="sec">This week’s lessons</h2>
   <ol class="days">${DAYLIST.map(([d, w, t]) => `<li><a href="#/lesson/${d}"><b>${w}</b>${t}</a></li>`).join('')}
     <li><a class="quiz" href="#/quiz"><b>Quiz 1</b>Run the Friday quiz</a></li></ol>
-  <p class="actions"><a class="go" href="#/print">Print the week’s readings</a> <a class="go" href="#/plan">Monday lesson plan and guide</a> <a href="#/">Back to all weeks</a></p>`;
+  <p class="actions"><a class="go" href="#/print">Print the week’s readings</a> <a class="go" href="#/plan">Monday lesson plan and guide</a> <a class="go" href="#/results">Quiz results</a> <a class="go" href="#/map">Curriculum map</a> <a href="#/">Back to all weeks</a></p>`;
 }
 
 let leave;
@@ -58,7 +59,7 @@ async function route() {
   document.getElementById('class').hidden = location.hash.startsWith('#/join');
   const m = location.hash.match(/^#\/lesson(?:\/(d[1-5]))?$/);
   const j = location.hash.match(/^#\/join\/(\w+)$/);
-  const view = j ? r => join(r, j[1]) : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan, '#/quiz': host, '#/class': classPage }[location.hash];
+  const view = j ? r => join(r, j[1]) : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan, '#/quiz': host, '#/class': classPage, '#/results': results, '#/map': map }[location.hash];
   if (view) leave = await view(app);
   else app.innerHTML = location.hash === '#/week/1' ? week() : home();
   scrollTo(0, 0);

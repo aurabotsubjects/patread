@@ -1,10 +1,11 @@
 // Teacher's data: kept in this browser as a cache and written to a folder the teacher chooses.
 // Nothing here is ever sent anywhere.
+import { snapshot } from './curriculum.js';
 export const canPickFolder = 'showDirectoryPicker' in window;
 const KEY = 'lr:data';
 const now = () => new Date().toISOString();
 const newId = () => 'stu_' + crypto.randomUUID().slice(0, 8);
-const blank = () => ({ app: { version: 1, createdAt: now(), className: '', year: new Date().getFullYear(), term: 1 }, students: [], results: {} });
+const blank = () => ({ app: { version: 1, createdAt: now(), className: '', year: new Date().getFullYear(), term: 1 }, students: [], results: {}, overrides: {} });
 const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
 
 export let data, dir = null, saved = null, problem = '';
@@ -35,6 +36,7 @@ export function init() {
       for (const r of Object.values(read('lr:results') || {})) keep(r);
       cache();
     }
+    data.overrides ??= {};
     if (canPickFolder) saved = await idb('readonly', s => s.get('dir')).catch(() => null) || null;
   })();
 }
@@ -92,7 +94,7 @@ function write(files) {
 }
 
 const rosterFiles = () => [['app.json', data.app], ['roster.json', data.students],
-  ...data.students.map(s => [`students/${s.id}/profile.json`, s])];
+  ...data.students.flatMap(s => [[`students/${s.id}/profile.json`, s], [`students/${s.id}/curriculum.json`, snapshot(data, s)]])];
 const resultFiles = () => Object.entries(data.results).flatMap(([w, all]) => Object.entries(all).map(([id, r]) => [`results/${w}/${id}.json`, r]));
 
 export function saveRoster() { cache(); return write(rosterFiles()); }
@@ -103,8 +105,17 @@ export async function saveResult(result) {
   if (!r) return false;
   const cached = cache();
   if (!canPickFolder) return cached;
-  return write([[`results/w${String(r.week).padStart(2, '0')}/${r.studentId}.json`, r]]);
+  return write([[`results/w${String(r.week).padStart(2, '0')}/${r.studentId}.json`, r], curriculumFile(r.studentId)]);
 }
+const curriculumFile = id => [`students/${id}/curriculum.json`, snapshot(data, data.students.find(s => s.id === id))];
+
+// note = text to confirm a statement, or null to clear the teacher's confirmation.
+export function setOverride(studentId, statementId, note) {
+  ((data.overrides ??= {})[studentId] ??= {})[statementId] = { note, cleared: note === null, at: now() };
+  cache();
+  return write([curriculumFile(studentId)]);
+}
+export function setThreshold(key, value) { data.app.thresholds = { ...data.app.thresholds, [key]: value }; cache(); return write([['app.json', data.app]]); }
 export const saveSession = s => write([[`sessions/${s.sessionId}.json`, s]]);
 
 // Newest copy of each student and result wins, so nothing is lost when folder and cache differ.
@@ -117,6 +128,10 @@ export function merge(other) {
       ids[s.id] = mine.id;
       if (s.updatedAt > mine.updatedAt) Object.assign(mine, s, { id: mine.id });
     }
+  }
+  for (const [id, byStatement] of Object.entries(other.overrides || {})) for (const [sid, o] of Object.entries(byStatement)) {
+    const mine = ((data.overrides ??= {})[ids[id] || id] ??= {});
+    if (!mine[sid] || o.at > mine[sid].at) mine[sid] = o;
   }
   for (const [week, all] of Object.entries(other.results || {})) for (const [id, r] of Object.entries(all)) {
     const sid = ids[id] || id, mine = (data.results[week] ??= {})[sid];
@@ -131,7 +146,10 @@ async function readJson(at, name) {
 }
 
 async function readFolder(handle) {
-  const found = { app: await readJson(handle, 'app.json'), students: await readJson(handle, 'roster.json') || [], results: {} };
+  const found = { app: await readJson(handle, 'app.json'), students: await readJson(handle, 'roster.json') || [], results: {}, overrides: {} };
+  for (const st of found.students) {
+    try { const c = await readJson(await (await handle.getDirectoryHandle('students')).getDirectoryHandle(st.id), 'curriculum.json'); const o = {}; for (const [k, v] of Object.entries(c || {})) { const n = (v.evidence || []).find(x => x.teacherNote); if (v.source === 'teacher' && n) o[k] = { note: n.teacherNote, at: n.at }; } found.overrides[st.id] = o; } catch (e) { if (!missing(e)) throw e; }
+  }
   let results;
   try { results = await handle.getDirectoryHandle('results'); } catch (e) { if (!missing(e)) throw e; return found; }
   for await (const [week, sub] of results.entries()) {
