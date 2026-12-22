@@ -1,6 +1,7 @@
 import { loadTexts } from './content.js';
 const PEER = 'https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js', QR = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js';
 import * as store from './store.js';
+import * as fx from './fx.js';
 const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' }, ID = 'lantern-w01-';
 const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -39,7 +40,7 @@ export async function host(root) {
     const open = q('#open'); if (open) open.onclick = async () => { try { await store.connect(); session ? draw() : route(); } catch (e) { if (e.name !== 'AbortError') alert(e.message); } };
     q('#out').innerHTML = '<ul>' + Object.values(store.data.results.w01 || {}).map(r => `<li>${esc(r.studentName)} (${r.level}): ${r.score}/${r.outOf}</li>`).join('') + '</ul>';
     const live = q('#live'); if (!live || !peer) return;
-    live.innerHTML = `<p>Join code <b>${code}</b></p><div id="qr" style="max-width:14rem"></div><p>Joined: ${Object.keys(joined).length} of ${roster.length}. Keep this tab open.</p><ul>${roster.map(s => { const j = joined[s.name]; return `<li>${esc(s.name)}: ${j ? `<progress max="${j.total}" value="${j.n}"></progress> ${j.n}/${j.total}` : 'not joined'}</li>`; }).join('')}</ul>`;
+    live.innerHTML = `<p>Join code <b>${code}</b></p><div id="qr" style="max-width:14rem"></div><p>Joined: ${Object.keys(joined).length} of ${roster.length}. Keep this tab open.</p><ul>${roster.map(s => { const j = joined[s.name]; return `<li class="${j ? 'pop' : ''}">${esc(s.name)}: ${j ? `<progress max="${j.total}" value="${j.n}"></progress> ${j.n}/${j.total}` : 'not joined'}</li>`; }).join('')}</ul>`;
     const qr = qrcode(0, 'M'); qr.addData(`${location.origin}${location.pathname}#/join/${code}`); qr.make(); q('#qr').innerHTML = qr.createSvgTag(4);
   };
   q('#go').onclick = async () => {
@@ -80,14 +81,14 @@ export async function join(root, code) {
   const bank = await loadTexts('w01-quiz'); let conn, names = [], name = '', level = 'B';
   const answers = {}, total = bank.flatMap(t => t.questions).length;
   root.innerHTML = '<div class="paper"><h2>Quiz 1</h2><p>Connecting to your teacher…</p></div>';
-  const form = () => root.innerHTML = `<div class="paper"><h2>Who are you?</h2>${names.length ? names.map(s => `<p><button data-n="${esc(s.name)}" data-l="${s.level}" type="button">${esc(s.name)}</button></p>`).join('') : `<p>Could not reach the teacher’s computer. You can still do the quiz. At the end you will get a code to give your teacher.</p><p>Name: <input id="nm"> Level: ${['A', 'B', 'C'].map(l => `<button data-l2="${l}" type="button">${NAMES[l]}</button>`).join(' ')}</p>`}</div>`;
+  const form = () => root.innerHTML = `<div class="paper"><h2>Who are you?</h2>${names.length ? names.map(s => `<p><button data-n="${esc(s.name)}" data-l="${s.level}" type="button">${esc(s.name)}</button></p>`).join('') : `<p>Could not reach the teacher’s computer. You can still do the quiz. At the end you will get a code to give your teacher.</p><p><label>Name: <input id="nm" autocomplete="off"></label> Level: ${['A', 'B', 'C'].map(l => `<button data-l2="${l}" type="button">${NAMES[l]}</button>`).join(' ')}</p>`}</div>`;
   const quiz = () => {
     root.innerHTML = `<div class="paper"><h2>Quiz 1</h2><p>Read, then choose. You can change answers.</p>${bank.map(t => `<section><h3>${esc(t.title)}</h3><p>${t.levels[level].flat().map(s => `<sup>${s.id.slice(1)}</sup>${esc(s.text)}`).join(' ')}</p>${t.questions.map((q, i) => `<fieldset><legend><b>${i + 1}. ${esc(q.stem)}</b></legend>${q.options.map(o => `<label><input type="radio" name="${q.id}" value="${o.key}"> ${o.key}. ${esc(o.text)}</label><br>`).join('')}</fieldset>`).join('')}</section>`).join('')}<p><button id="fin" type="button">Finish</button></p><p id="msg"></p></div>`;
     root.onchange = e => { if (e.target.type !== 'radio') return; answers[e.target.name] = e.target.value; conn?.open && conn.send({ t: 'ans', q: e.target.name, key: e.target.value }); };
     root.querySelector('#fin').onclick = () => {
       const left = total - Object.keys(answers).length;
       if (left && !confirm(`${left} questions have no answer. Finish anyway?`)) return;
-      let ended; const end = ok => ended ||= root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>${ok === true ? 'Your answers are saved. Tell your teacher you are done.' : '<b>Show your teacher this code before you close the page.</b>'}</p><p>Your result code:</p><textarea readonly rows="3" cols="30">${enc({ n: name, l: level, a: answers })}</textarea></div>`;
+      let ended; const end = ok => ended ||= (fx.confetti(), fx.sfx('chime'), root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>${ok === true ? 'Your answers are saved. Tell your teacher you are done.' : '<b>Show your teacher this code before you close the page.</b>'}</p><p>Your result code:</p><textarea readonly rows="3" cols="30">${enc({ n: name, l: level, a: answers })}</textarea></div>`);
       if (conn?.open) { conn.send({ t: 'done' }); setTimeout(end, 6000); conn.on('data', m => m.t === 'saved' && end(true)); } else end();
     };
   };

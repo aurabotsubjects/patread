@@ -1,4 +1,5 @@
 import * as store from './store.js';
+import * as fx from './fx.js';
 import { loadTexts } from './content.js';
 import { STATEMENTS, LABEL, NOT_COVERED, applies, statusOf } from './curriculum.js';
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -59,7 +60,7 @@ export async function map(root) {
     if (b.dataset.do === 'confirm') {
       const note = root.querySelector(`[data-note="${id}"]`).value.trim();
       if (!note) return void root.querySelector(`[data-note="${id}"]`).focus();
-      await store.setOverride(picked, id, note); draw(id);
+      await store.setOverride(picked, id, note); draw(id); fx.sfx('stamp');
     }
     if (b.dataset.do === 'clear') { await store.setOverride(picked, id, null); draw(); }
     if (b.dataset.do === 'print') print();

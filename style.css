@@ -131,3 +131,20 @@ h1{letter-spacing:-.03em;line-height:.95;text-shadow:0 .06em 0 #5a120c,0 0 2.5re
 @media print{.heat,.noprint{display:none!important}.paper .student{break-after:auto}}
 @media (prefers-reduced-motion:reduce){.stamp{animation:none}}
 .stamp{margin:0 .6rem}
+
+/* Phase 7: polish. Only transform and opacity animate. */
+.skip{position:absolute;left:.5rem;top:-4rem;background:var(--parchment);color:var(--ink);padding:.6rem 1rem;border-radius:1rem;z-index:10}.skip:focus{top:.5rem}
+button,.go,header a{min-height:44px}header a{display:inline-flex;align-items:center}
+button,.go{transition:transform .15s,box-shadow .2s}
+button:hover,.go:hover{transform:translateY(-4px);box-shadow:0 .6rem 1.2rem #ff5a1f88}
+button:active,.go:active{transform:scale(1.06,.92);box-shadow:none}
+.pop{animation:pop .4s cubic-bezier(.2,1.6,.4,1) both}@keyframes pop{from{opacity:0;transform:translateY(1rem) scale(.7)}}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:20}
+.confetti i{position:absolute;top:-2rem;left:var(--x);width:1rem;height:1.3rem;border-radius:40% 40% 45% 45%;background:var(--orange);border:2px solid var(--ink);animation:fall 3s var(--d) ease-in both}
+.confetti i.pet{width:.7rem;height:1rem;border-radius:100% 0;background:var(--magenta)}
+@keyframes fall{to{transform:translateY(110vh) rotate(calc(var(--r) + 360deg));opacity:.6}}
+body.dys{font-family:Verdana,Tahoma,Arial,sans-serif;letter-spacing:.05em;word-spacing:.16em;line-height:1.8}
+body.dys *{font-family:inherit}
+body.tint .paper,body.tint .reading,body.tint .question,body.tint .note{background:#fbf0c9}
+.calm .confetti,.calm .pop{animation:none}
+@media (prefers-reduced-motion:reduce){button:hover,.go:hover,button:active,.go:active{transform:none}.pop{animation:none}.confetti{display:none}}

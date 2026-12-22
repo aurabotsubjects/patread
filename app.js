@@ -3,18 +3,13 @@ import { lesson, printPack, plan } from './lesson.js';
 import { host, join } from './quiz.js';
 import { classPage } from './class.js';
 import { results, map } from './results.js';
+import { settings } from './settings.js';
+import * as fx from './fx.js';
 const app = document.getElementById('app');
-const calm = document.getElementById('calm');
 const colours = ['#ff7a2f','#e8402a','#ffb23f','#c22f1f','#ff9457'];
-const still = () => document.body.classList.contains('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-function setCalm(on) {
-  document.body.classList.toggle('calm', on);
-  calm.setAttribute('aria-pressed', on);
-  try { localStorage.setItem('calm', on ? '1' : ''); } catch {}
-}
-calm.onclick = () => setCalm(calm.getAttribute('aria-pressed') !== 'true');
-try { setCalm(localStorage.getItem('calm') === '1'); } catch {}
+const still = fx.still;
+document.getElementById('calm').onclick = () => fx.set('calm', !fx.get().calm);
+fx.apply();
 
 // Big heading whose letters spring in one by one; screen readers get the plain text.
 function title(text) {
@@ -59,12 +54,15 @@ async function route() {
   document.getElementById('class').hidden = location.hash.startsWith('#/join');
   const m = location.hash.match(/^#\/lesson(?:\/(d[1-5]))?$/);
   const j = location.hash.match(/^#\/join\/(\w+)$/);
-  const view = j ? r => join(r, j[1]) : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan, '#/quiz': host, '#/class': classPage, '#/results': results, '#/map': map }[location.hash];
+  const view = j ? r => join(r, j[1]) : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/plan': plan, '#/quiz': host, '#/class': classPage, '#/settings': settings, '#/results': results, '#/map': map }[location.hash];
   if (view) leave = await view(app);
   else app.innerHTML = location.hash === '#/week/1' ? week() : home();
   scrollTo(0, 0);
+  const h = app.querySelector('h1,h2');
+  document.title = (h?.getAttribute('aria-label') || h?.textContent || 'Lantern Readers') + ' · Lantern Readers';
+  if (!still()) app.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'ease-out' });
 }
-addEventListener('hashchange', () => { route(); app.focus(); });
+addEventListener('hashchange', async () => { await route(); app.focus({ preventScroll: true }); });
 route();
 
 // Cards tilt toward the pointer, up to 6 degrees.
