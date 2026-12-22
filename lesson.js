@@ -89,9 +89,9 @@ export async function lesson(root, d = 'd1') {
 
 export async function printPack(root) {
   texts = (await Promise.all(Object.values(DAYS).map(d => loadTexts(d.file)))).flat();
-  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back</a> Print: ${['A', 'B', 'C'].map(l => `<button data-print="${l}">Level ${NAMES[l]}</button>`).join(' ')}</p>` +
+  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back</a> Print: ${['A', 'B', 'C'].map(l => `<button data-print="${l}">Level ${NAMES[l]}</button>`).join(' ')} <button data-print="key">Answer and evidence sheet</button> <button data-print="proof">Proof-line page</button></p>` +
     ['A', 'B', 'C'].map(l => `<div class="set" data-set="${l}">` + texts.map(t => `<section><h4>${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]} · Week 1</h4><img class="lineart" src="${lineArt[t.id.includes('jericho') ? 'jericho' : 'goliath']}" alt="" width="800" height="1200"><h2>${t.title}</h2><small>${t.scripture.join('; ')}</small>${passage(t, l)}</section>
-      <section><h4>${NAMES[l]} · Name: ____________</h4><h2>Questions: ${t.title}</h2>${t.questions.map((q, i) => `<div><p><b>${i + 1}. ${q.stem}</b><br>${q.options.map(o => `○ ${o.key}. ${o.text}`).join('<br>')}</p><p>Proof sentence: ______</p></div>`).join('')}</section>`).join('') + '</div>').join('') + '</div>';
+      <section><h4>${NAMES[l]} · Name: ____________</h4><h2>Questions: ${t.title}</h2>${t.questions.map((q, i) => `<div><p><b>${i + 1}. ${q.stem}</b><br>${q.options.map(o => `○ ${o.key}. ${o.text}`).join('<br>')}</p><p>Proof sentence: ______</p></div>`).join('')}</section>`).join('') + '</div>').join('') + answerSheets() + '</div>';
   const click = e => {
     const b = e.target.closest('[data-print]');
     if (!b) return;
@@ -102,19 +102,15 @@ export async function printPack(root) {
   return () => root.removeEventListener('click', click);
 }
 
-export async function plan(root) {
-  texts = await loadTexts('w01-d1');
-  const rows = [['Curriculum link', 'English Phase 2, Years 5 and 6. TD1: reads year-level texts with implied and competing information.'],
-    ['Learning intention', 'We are showing what we can already do as readers.'],
-    ['Success criteria', 'I can read a text carefully. I can answer questions. I can show where I found my answer.'],
-    ['Prior learning', 'None assumed: this is the baseline.'],
-    ['Texts', texts.map(t => `${t.title} (${t.genre}, Levels A, B, C)`).join('; ')],
-    ['Sequence (45 min)', '0–5 introduce the day. 5–12 read the story. 12–20 answer on paper. 20–27 read the report. 27–35 answer on paper. 35–45 check answers and proof on the slides.'],
-    ['Differentiation', 'Each student reads Level A, B or C. ELL: read aloud and allow home-language talk after answering. Early finishers: mark a proof line for each answer.'],
-    ['Assessment for learning', 'Watch who rereads, who points to proof and who picks answers by matching words.'],
-    ['Evidence of progress', 'Marked question sheets: score out of 10 and by question type.'],
-    ['Whānau and culture', 'Invite students to share stories of courage from their own families and cultures.'], ['Reflection', '']];
-  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back</a> Use your browser’s Print command.</p><section>${img('strand-demands', 'badge')}<h2>Lesson plan: Week 1, Monday</h2><p>Date: ______ Class: ______</p><table>${rows.map(r => `<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</table></section>
-  <section><h2>Teacher guide</h2><p><b>Skill:</b> finding and using proof. This shows your starting point, so reveal nothing until answers are written.</p>${texts.map(t => `<h3>${t.title}</h3><ol>${t.questions.map(q => { const r = q.options.find(o => o.correct); return `<li>${q.stem} <b>${r.key}. ${r.text}</b> (${TYPES[q.type]}). Proof sentences: ${'ABC'.split('').map(l => `${l}: ${q.evidence[l].spans.map(s => s.sentence.slice(1)).join(', ')}`).join(' | ')}</li>`; }).join('')}</ol><p><b>Beyond the text:</b> ${t.ledger.join(' ')}</p>`).join('')}
-  <p><b>Common error:</b> choosing an option because its word appears in the text. Say: “Find the sentence. Does it answer this question?”</p><p><b>Level guide (a starting point only):</b> if a student scores 0–4, try the level below; 5–8, stay; 9–10, try the level above.</p></section></div>`;
+
+// Teacher answer-and-evidence sheet, and a blank proof-line page for students. Both come from the same JSON as the slides.
+function answerSheets() {
+  const sent = (t, q, lv) => q.evidence[lv].spans.map(sp => t.levels[lv].flat().find(s => s.id === sp.sentence)).filter(Boolean);
+  const key = texts.map(t => `<h3>${t.title}</h3><table><tr><th>#</th><th>Answer</th><th>Type</th><th>Proof (sentence numbers A / B / C) and Level B wording</th><th>Traps</th></tr>${t.questions.map((q, i) => {
+    const r = q.options.find(o => o.correct);
+    return `<tr><td>${i + 1}</td><td><b>${r.key}. ${r.text}</b></td><td>${TYPES[q.type]}</td><td>${['A', 'B', 'C'].map(lv => sent(t, q, lv).map(s => s.id.slice(1)).join('+')).join(' / ')}<br><small>${sent(t, q, 'B').map(s => s.text).join(' ')}</small></td><td><small>${q.options.filter(o => !o.correct).map(o => `${o.key}: ${TRAPS[o.trap]}`).join('; ')}</small></td></tr>`;
+  }).join('')}</table>`).join('');
+  const rows = Array.from({ length: 10 }, (_, i) => `<tr><td>${i + 1}</td><td></td><td></td><td></td></tr>`).join('');
+  return `<div class="set" data-set="key"><section><h2>Answers and evidence: Week 1 readings</h2><p>Teacher copy. Do not hand out.</p>${key}</section></div>
+  <div class="set" data-set="proof"><section><h2>My proof lines</h2><p>Name: ____________ Date: ________</p><p>For each answer, write the sentence number and the words that prove it.</p><table class="proofgrid"><tr><th>Question</th><th>My answer</th><th>Sentence number</th><th>Words that prove it</th></tr>${rows}</table></section></div>`;
 }

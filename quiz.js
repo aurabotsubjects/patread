@@ -55,9 +55,10 @@ export async function host(root) {
     peer.on('connection', c => {
       c.on('open', () => c.send({ t: 'roster', names: roster }));
       c.on('data', async m => {
-        if (m.t === 'pick') joined[m.name] = { n: 0, total: bank.flatMap(t => t.questions).length, answers: {}, level: m.level, c };
+        if (m.t === 'pick') { const old = joined[m.name]; joined[m.name] = { n: old?.n || 0, total: bank.flatMap(t => t.questions).length, answers: old?.answers || {}, level: m.level, c }; c.send({ t: 'resume', answers: joined[m.name].answers }); }
         const j = joined[m.name || c.meta]; if (m.t === 'pick') { c.meta = m.name; if (!session.joined.includes(m.name)) { session.joined.push(m.name); store.saveSession(session); } }
         const s = joined[c.meta]; if (!s) return;
+        if (m.t === 'sync') { Object.assign(s.answers, m.answers); s.n = Object.keys(s.answers).length; }
         if (m.t === 'ans') { s.answers[m.q] = m.key; s.n = Object.keys(s.answers).length; }
         if (m.t === 'done') { if (await store.saveResult(mark(bank, c.meta, s.level, s.answers))) c.send({ t: 'saved' }); }
         draw();
@@ -79,27 +80,54 @@ export async function host(root) {
 
 export async function join(root, code) {
   const bank = await loadTexts('w01-quiz'); let conn, names = [], name = '', level = 'B';
-  const answers = {}, total = bank.flatMap(t => t.questions).length;
+  const answers = {}, total = bank.flatMap(t => t.questions).length, KEY = 'lr:join:' + code.toUpperCase();
+  let onSaved, finished, gone;
+  const persist = () => { try { localStorage.setItem(KEY, JSON.stringify({ name, level, answers })); } catch {} };
+  const note = t => { const m = root.querySelector('#msg'); if (m) m.textContent = t; };
   root.innerHTML = '<div class="paper"><h2>Quiz 1</h2><p>Connecting to your teacher…</p></div>';
   const form = () => root.innerHTML = `<div class="paper"><h2>Who are you?</h2>${names.length ? names.map(s => `<p><button data-n="${esc(s.name)}" data-l="${s.level}" type="button">${esc(s.name)}</button></p>`).join('') : `<p>Could not reach the teacher’s computer. You can still do the quiz. At the end you will get a code to give your teacher.</p><p><label>Name: <input id="nm" autocomplete="off"></label> Level: ${['A', 'B', 'C'].map(l => `<button data-l2="${l}" type="button">${NAMES[l]}</button>`).join(' ')}</p>`}</div>`;
   const quiz = () => {
     root.innerHTML = `<div class="paper"><h2>Quiz 1</h2><p>Read, then choose. You can change answers.</p>${bank.map(t => `<section><h3>${esc(t.title)}</h3><p>${t.levels[level].flat().map(s => `<sup>${s.id.slice(1)}</sup>${esc(s.text)}`).join(' ')}</p>${t.questions.map((q, i) => `<fieldset><legend><b>${i + 1}. ${esc(q.stem)}</b></legend>${q.options.map(o => `<label><input type="radio" name="${q.id}" value="${o.key}"> ${o.key}. ${esc(o.text)}</label><br>`).join('')}</fieldset>`).join('')}</section>`).join('')}<p><button id="fin" type="button">Finish</button></p><p id="msg"></p></div>`;
-    root.onchange = e => { if (e.target.type !== 'radio') return; answers[e.target.name] = e.target.value; conn?.open && conn.send({ t: 'ans', q: e.target.name, key: e.target.value }); };
+    root.onchange = e => { if (e.target.type !== 'radio') return; answers[e.target.name] = e.target.value; persist(); conn?.open && conn.send({ t: 'ans', q: e.target.name, key: e.target.value }); };
+    for (const [id, key] of Object.entries(answers)) { const r = root.querySelector(`input[name="${id}"][value="${key}"]`); if (r) r.checked = true; }
+    const next = [...root.querySelectorAll('fieldset')].find(f => !f.querySelector('input:checked'));
+    if (next && Object.keys(answers).length) { next.scrollIntoView({ block: 'center' }); next.querySelector('input').focus(); }
     root.querySelector('#fin').onclick = () => {
       const left = total - Object.keys(answers).length;
       if (left && !confirm(`${left} questions have no answer. Finish anyway?`)) return;
-      let ended; const end = ok => ended ||= (fx.confetti(), fx.sfx('chime'), root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>${ok === true ? 'Your answers are saved. Tell your teacher you are done.' : '<b>Show your teacher this code before you close the page.</b>'}</p><p>Your result code:</p><textarea readonly rows="3" cols="30">${enc({ n: name, l: level, a: answers })}</textarea></div>`);
-      if (conn?.open) { conn.send({ t: 'done' }); setTimeout(end, 6000); conn.on('data', m => m.t === 'saved' && end(true)); } else end();
+      let ended; const end = ok => ended ||= (finished = true, localStorage.removeItem(KEY), fx.confetti(), fx.sfx('chime'), root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>${ok === true ? 'Your answers are saved. Tell your teacher you are done.' : '<b>Show your teacher this code before you close the page.</b>'}</p><p>Your result code:</p><textarea readonly rows="3" cols="30">${enc({ n: name, l: level, a: answers })}</textarea></div>`);
+      if (conn?.open) { conn.send({ t: 'done' }); setTimeout(end, 6000); onSaved = () => end(true); } else end();
     };
   };
   root.onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.n) { name = b.dataset.n; level = b.dataset.l; conn?.send({ t: 'pick', name, level }); quiz(); }
+    if (b.dataset.n) { name = b.dataset.n; level = b.dataset.l; persist(); conn?.send({ t: 'pick', name, level }); quiz(); }
     if (b.dataset.l2) { level = b.dataset.l2; name = root.querySelector('#nm').value.trim() || 'Student'; quiz(); }
   };
+  let peer;
+  const link = () => new Promise((ok, no) => { peer = new Peer(); peer.on('open', () => { const c = peer.connect(ID + code.toUpperCase()); c.on('open', () => ok(c)); setTimeout(no, 7000); }); peer.on('error', no); });
+  const bind = c => {
+    conn = c;
+    c.on('data', m => {
+      if (m.t === 'roster') { names = m.names; if (!name) form(); }
+      if (m.t === 'saved') onSaved?.();
+      if (m.t === 'resume' && Object.keys(m.answers).some(k => !(k in answers))) { Object.assign(answers, { ...m.answers, ...answers }); persist(); quiz(); }
+    });
+    c.on('close', retry);
+  };
+  const retry = async () => {
+    if (gone || finished) return;
+    note('Connection lost. Your answers are safe. Reconnecting…');
+    try { bind(await link()); if (name) { conn.send({ t: 'pick', name, level }); conn.send({ t: 'sync', answers }); } note(''); } catch { setTimeout(retry, 3000); }
+  };
   try {
-    await load(PEER); const p = new Peer(); conn = await new Promise((ok, no) => { p.on('open', () => { const c = p.connect(ID + code.toUpperCase()); c.on('open', () => ok(c)); setTimeout(no, 7000); }); p.on('error', no); });
-    conn.on('data', m => { if (m.t === 'roster') { names = m.names; form(); } });
-  } catch { names = []; form(); }
-  return () => { root.onclick = root.onchange = null; conn?.close(); };
+    await load(PEER); bind(await link());
+    let back; try { back = JSON.parse(localStorage.getItem(KEY)); } catch {}
+    if (back?.name) { ({ name, level } = back); Object.assign(answers, back.answers); conn.send({ t: 'pick', name, level }); conn.send({ t: 'sync', answers }); quiz(); }
+  } catch {
+    names = [];
+    let back; try { back = JSON.parse(localStorage.getItem(KEY)); } catch {}
+    if (back?.name) { ({ name, level } = back); Object.assign(answers, back.answers); quiz(); retry(); } else form();
+  }
+  return () => { gone = true; root.onclick = root.onchange = null; conn?.close(); peer?.destroy(); };
 }

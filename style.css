@@ -148,3 +148,5 @@ body.dys *{font-family:inherit}
 body.tint .paper,body.tint .reading,body.tint .question,body.tint .note{background:#fbf0c9}
 .calm .confetti,.calm .pop{animation:none}
 @media (prefers-reduced-motion:reduce){button:hover,.go:hover,button:active,.go:active{transform:none}.pop{animation:none}.confetti{display:none}}
+
+.proofgrid td{height:3.2rem;border:2px solid var(--ink)}.proofgrid th{border:2px solid var(--ink)}
