@@ -1,0 +1,11 @@
+// Per-week settings shared by every screen.
+export const pad = w => 'w' + String(w).padStart(2, '0');
+// Which story picture a text uses.
+export const sceneKey = id => /jericho/.test(id) ? 'jericho' : /gideon|jars/.test(id) ? 'gideon' : /daniel/.test(id) ? 'daniel' : 'goliath';
+export const OPEN_WEEKS = 2;
+export const WEEKS = {
+  1: { stories: [['goliath', 'David and Goliath', 'David stands with his sling while Goliath towers behind him.'], ['jericho', 'The Fall of Jericho', 'Priests blow rams’ horns beside the walls of Jericho.']],
+    days: [['d1', 'Mon', 'Show what you can do'], ['d2', 'Tue', 'Find what the text says'], ['d3', 'Wed', 'Headings and captions'], ['d4', 'Thu', 'Word parts'], ['d5', 'Fri', 'Prove it, then Quiz 1']] },
+  2: { stories: [['gideon', 'Gideon’s Three Hundred', 'Gideon’s small band of men stand with jars and torches on a hillside at night.'], ['daniel', 'Daniel and the Lions', 'Daniel kneels calmly in a den with lions resting around him.']],
+    days: [['d1', 'Mon', 'Says, I know, so'], ['d2', 'Tue', 'Feelings from actions and speech'], ['d3', 'Wed', 'Who is “he”, “they”, “it”?'], ['d4', 'Thu', 'Why did they do that?'], ['d5', 'Fri', 'Whose inference is better? Then Quiz 2']] },
+};

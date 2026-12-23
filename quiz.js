@@ -2,7 +2,8 @@ import { loadTexts } from './content.js';
 const PEER = 'https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js', QR = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js';
 import * as store from './store.js';
 import * as fx from './fx.js';
-const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' }, ID = 'lantern-w01-';
+import { pad } from './weeks.js';
+const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' };
 const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const enc = o => btoa(unescape(encodeURIComponent(JSON.stringify(o))));
@@ -18,18 +19,19 @@ function mark(bank, name, level, answers) {
     (byType[q.type] ??= [0, 0])[1]++; if (ok) byType[q.type][0]++;
     return { qId: q.id, chosen: pick?.key ?? null, correct: ok, trap: ok ? null : pick?.trap ?? null, type: q.type, strands: q.strands };
   });
-  return { studentName: name, week: 1, level, score, outOf: qs.length, byType, answers: list, savedAt: new Date().toISOString() };
+  return { studentName: name, week: bank[0].week, level, score, outOf: qs.length, byType, answers: list, savedAt: new Date().toISOString() };
 }
 
-export async function host(root) {
+export async function host(root, w = 1) {
+  const WK = pad(w), ID = 'lantern-' + WK + '-';
   const route = () => dispatchEvent(new HashChangeEvent('hashchange'));
-  const bank = await loadTexts('w01-quiz'), code = Math.random().toString(36).slice(2, 8).toUpperCase();
+  const bank = await loadTexts(WK + '-quiz'), code = Math.random().toString(36).slice(2, 8).toUpperCase();
   await store.init();
   const roster = store.students().map(s => ({ name: s.displayName, level: s.level })), joined = {};
   const total = bank.flatMap(t => t.questions).length;
   let session;
   let peer, wake;
-  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back</a></p><h2>Quiz 1: ${bank.flatMap(t => t.questions).length} questions</h2>
+  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/${w}">Back</a></p><h2>Quiz ${w}: ${bank.flatMap(t => t.questions).length} questions</h2>
   <p>${roster.length} students on the roster. <a href="#/class">Edit the class and data folder</a></p><p id="folder" role="status"></p>
   <p><button id="go" type="button">Start quiz</button></p><div id="live"></div>
   <h3>Result codes (offline students)</h3><textarea id="imp" rows="2" cols="40" placeholder="Paste a result code"></textarea> <button id="add" type="button">Import code</button>
@@ -38,10 +40,10 @@ export async function host(root) {
   const draw = () => {
     q('#folder').innerHTML = store.dir ? `Saving to the folder <b>${esc(store.dir.name)}</b>. ${esc(store.problem)}` : store.canPickFolder ? '<b>No data folder is connected.</b> <button id="open" type="button">Connect folder</button>' : 'This browser cannot save to a folder. Save a backup from the Class page afterwards.';
     const open = q('#open'); if (open) open.onclick = async () => { try { await store.connect(); session ? draw() : route(); } catch (e) { if (e.name !== 'AbortError') alert(e.message); } };
-    q('#out').innerHTML = '<ul>' + Object.values(store.data.results.w01 || {}).map(r => `<li>${esc(r.studentName)} (${r.level}): ${r.score}/${r.outOf}</li>`).join('') + '</ul>';
+    q('#out').innerHTML = '<ul>' + Object.values(store.data.results[WK] || {}).map(r => `<li>${esc(r.studentName)} (${r.level}): ${r.score}/${r.outOf}</li>`).join('') + '</ul>';
     const live = q('#live'); if (!live || !peer) return;
     live.innerHTML = `<p>Join code <b>${code}</b></p><div id="qr" style="max-width:14rem"></div><p>Joined: ${Object.keys(joined).length} of ${roster.length}. Keep this tab open.</p><ul>${roster.map(s => { const j = joined[s.name]; return `<li class="${j ? 'pop' : ''}">${esc(s.name)}: ${j ? `<progress max="${j.total}" value="${j.n}"></progress> ${j.n}/${j.total}` : 'not joined'}</li>`; }).join('')}</ul>`;
-    const qr = qrcode(0, 'M'); qr.addData(`${location.origin}${location.pathname}#/join/${code}`); qr.make(); q('#qr').innerHTML = qr.createSvgTag(4);
+    const qr = qrcode(0, 'M'); qr.addData(`${location.origin}${location.pathname}#/join/${w}/${code}`); qr.make(); q('#qr').innerHTML = qr.createSvgTag(4);
   };
   q('#go').onclick = async () => {
     if (!roster.length) return alert('Add your students on the Class page first.');
@@ -49,7 +51,7 @@ export async function host(root) {
     q('#go').disabled = true;
     await Promise.all([load(PEER), load(QR)]); wake = await navigator.wakeLock?.request('screen').catch(() => null);
     const started = new Date().toISOString();
-    session = { sessionId: 'w01-quiz-' + started.slice(0, 19).replaceAll(':', '-'), week: 1, startedAt: started, finishedAt: null, joined: [] };
+    session = { sessionId: WK + '-quiz-' + started.slice(0, 19).replaceAll(':', '-'), week: w, startedAt: started, finishedAt: null, joined: [] };
     store.saveSession(session);
     peer = new Peer(ID + code);
     peer.on('connection', c => {
@@ -73,21 +75,22 @@ export async function host(root) {
     if (ok) q('#imp').value = ''; else alert('The result is held in this browser but is not in your data folder yet. Connect the folder.');
     draw();
   };
-  q('#dl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.values(store.data.results.w01 || {}), null, 1)], { type: 'application/json' })); a.download = 'w01-quiz-results.json'; a.click(); };
+  q('#dl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.values(store.data.results[WK] || {}), null, 1)], { type: 'application/json' })); a.download = WK + '-quiz-results.json'; a.click(); };
   draw();
   return () => { if (session) store.saveSession({ ...session, finishedAt: new Date().toISOString() }); peer?.destroy(); wake?.release?.(); };
 }
 
-export async function join(root, code) {
-  const bank = await loadTexts('w01-quiz'); let conn, names = [], name = '', level = 'B';
+export async function join(root, code, w = 1) {
+  const WK = pad(w), ID = 'lantern-' + WK + '-';
+  const bank = await loadTexts(WK + '-quiz'); let conn, names = [], name = '', level = 'B';
   const answers = {}, total = bank.flatMap(t => t.questions).length, KEY = 'lr:join:' + code.toUpperCase();
   let onSaved, finished, gone;
   const persist = () => { try { localStorage.setItem(KEY, JSON.stringify({ name, level, answers })); } catch {} };
   const note = t => { const m = root.querySelector('#msg'); if (m) m.textContent = t; };
-  root.innerHTML = '<div class="paper"><h2>Quiz 1</h2><p>Connecting to your teacher…</p></div>';
+  root.innerHTML = '<div class="paper"><h2>Quiz ${w}</h2><p>Connecting to your teacher…</p></div>';
   const form = () => root.innerHTML = `<div class="paper"><h2>Who are you?</h2>${names.length ? names.map(s => `<p><button data-n="${esc(s.name)}" data-l="${s.level}" type="button">${esc(s.name)}</button></p>`).join('') : `<p>Could not reach the teacher’s computer. You can still do the quiz. At the end you will get a code to give your teacher.</p><p><label>Name: <input id="nm" autocomplete="off"></label> Level: ${['A', 'B', 'C'].map(l => `<button data-l2="${l}" type="button">${NAMES[l]}</button>`).join(' ')}</p>`}</div>`;
   const quiz = () => {
-    root.innerHTML = `<div class="paper"><h2>Quiz 1</h2><p>Read, then choose. You can change answers.</p>${bank.map(t => `<section><h3>${esc(t.title)}</h3><p>${t.levels[level].flat().map(s => `<sup>${s.id.slice(1)}</sup>${esc(s.text)}`).join(' ')}</p>${t.questions.map((q, i) => `<fieldset><legend><b>${i + 1}. ${esc(q.stem)}</b></legend>${q.options.map(o => `<label><input type="radio" name="${q.id}" value="${o.key}"> ${o.key}. ${esc(o.text)}</label><br>`).join('')}</fieldset>`).join('')}</section>`).join('')}<p><button id="fin" type="button">Finish</button></p><p id="msg"></p></div>`;
+    root.innerHTML = `<div class="paper"><h2>Quiz ${w}</h2><p>Read, then choose. You can change answers.</p>${bank.map(t => `<section><h3>${esc(t.title)}</h3><p>${t.levels[level].flat().map(s => `<sup>${s.id.slice(1)}</sup>${esc(s.text)}`).join(' ')}</p>${t.questions.map((q, i) => `<fieldset><legend><b>${i + 1}. ${esc(q.stem)}</b></legend>${q.options.map(o => `<label><input type="radio" name="${q.id}" value="${o.key}"> ${o.key}. ${esc(o.text)}</label><br>`).join('')}</fieldset>`).join('')}</section>`).join('')}<p><button id="fin" type="button">Finish</button></p><p id="msg"></p></div>`;
     root.onchange = e => { if (e.target.type !== 'radio') return; answers[e.target.name] = e.target.value; persist(); conn?.open && conn.send({ t: 'ans', q: e.target.name, key: e.target.value }); };
     for (const [id, key] of Object.entries(answers)) { const r = root.querySelector(`input[name="${id}"][value="${key}"]`); if (r) r.checked = true; }
     const next = [...root.querySelectorAll('fieldset')].find(f => !f.querySelector('input:checked'));

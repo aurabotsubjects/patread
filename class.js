@@ -14,7 +14,7 @@ export async function classPage(root) {
       : store.dir ? `<p>Saving to the folder <b>${esc(store.dir.name)}</b>.</p><p><button data-do="pick">Choose another folder</button></p>`
       : store.saved ? `<p>Your folder <b>${esc(store.saved.name)}</b> needs permission again.</p><p><button data-do="open">Reconnect folder</button> <button data-do="pick">Choose another folder</button></p>`
       : '<p>Choose an empty folder for the class data, for example <b>PAT-Prep-Data</b>.</p><p><button data-do="pick">Choose data folder</button></p>';
-    root.innerHTML = `<div class="paper"><p><a href="#/week/1">Back to Week 1</a></p><h2>Your class</h2>
+    root.innerHTML = `<div class="paper"><p><a href="#/">Back to all weeks</a></p><h2>Your class</h2>
     <p role="status"><b>${esc(message || store.problem)}</b></p>
     <section><h3>Data folder</h3>${folder}<p>Student names stay on this computer. Use first names or nicknames only, and check your school’s privacy policy before using this with students. Never put this folder on GitHub.</p></section>
     <section><h3>Students (${list.length})</h3>${list.length ? `<table class="roster"><tr><th></th><th>First name</th><th>Level</th><th>Year</th><th>Avatar</th><th></th></tr>${list.map(s => `<tr data-id="${s.id}">

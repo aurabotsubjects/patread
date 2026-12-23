@@ -1,14 +1,23 @@
 import { loadTexts } from './content.js';
 import { pics, scenes, lineArt } from './config.js';
-const storyArt = (id, cls) => `<img class="${cls}" src="${id.includes('jericho') ? scenes.jericho : scenes.goliath}" alt="" width="800" height="1200">`;
-const DAYS = {
+import { sceneKey } from './weeks.js';
+const storyArt = (id, cls) => `<img class="${cls}" src="${scenes[sceneKey(id)]}" alt="" width="800" height="1200">`;
+const DAYS1 = {
   d1: { file: 'w01-d1', head: 'Show what you can do', sub: 'Week 1, Monday. We are showing what we can already do as readers.', how: '<p>Read the story. Answer 5 questions. Check the proof.<br>Then do it again with a report.</p><p><b>I can</b> read a text carefully.<br><b>I can</b> answer questions and show where I found my answer.</p>', read: 'Read aloud once, then give silent reading time. Students read their own level on paper. Do not explain the text, as this is a baseline.' },
   d2: { file: 'w01-d2', head: 'Find what the text says', sub: 'Week 1, Tuesday. We are learning to find information that the text states directly.', how: '<p>Underline the key words in the question. Scan the text. Compare close options.</p><p><b>I can</b> find the words that match the question.<br><b>I can</b> check close options and name the line that proves my answer.</p>', read: 'Read aloud once. Model underlining the question’s key words, then scanning. Show the word-match trap on purpose: an option can echo the question and still be wrong.' },
   d3: { file: 'w01-d3', head: 'Facts from headings and captions', sub: 'Week 1, Wednesday. We are learning to use text features to find facts quickly.', how: '<p>Use the headings to choose where to look. Use the caption and diagram to find a fact.</p><p><b>I can</b> use headings to decide where to look.<br><b>I can</b> use a caption and a diagram to find a fact.</p>', read: 'Read the headings aloud first and ask where the answer to a question would be. Point to the diagram and read its caption before reading the text.' },
   d5: { file: 'w01-d5', head: 'Prove it with a line', sub: 'Week 1, Friday. We are learning to prove every answer with words from the text.', how: '<p>Read the recount. Answer 3 questions. Write the line that proves each answer. Then it is quiz time.</p><p><b>I can</b> write the line that proves my answer.<br><b>I can</b> show someone else where my evidence is.</p>', read: 'Ten-minute mini-lesson. After each answer, students write the proof sentence number on their page, then compare with a partner. Then start Quiz 1.' },
   d4: { file: 'w01-d4', head: 'Word parts', sub: 'Week 1, Thursday. We are learning to work out words by looking at their parts.', how: '<p>Split a word into prefix, root and suffix. Check your guess against the sentence.</p><p><b>I can</b> split a word into its parts.<br><b>I can</b> use the sentence to check my guess.</p>', read: 'Read aloud once. Pause at each word-part question: split the word on the board, then read the sentence to check the meaning.' }
 };
-let day = 'd1';
+const DAYS2 = {
+  d1: { file: 'w02-d1', head: 'Says, I know, so', sub: 'Week 2, Monday. We are learning to make inferences by joining what the text says with what we know.', how: '<p>Find what the text <b>says</b>. Add what you <b>know</b>. Put them together to get <b>so</b>.</p><p><b>I can</b> find a clue in the text.<br><b>I can</b> add what I know to work out what the text does not say.</p>', read: 'Read aloud once. Model one inference in three columns on the board: Says, I know, So. Ask for the sentence number that holds the clue.' },
+  d2: { file: 'w02-d2', head: 'Feelings from actions and speech', sub: 'Week 2, Tuesday. We are learning to work out how characters feel from what they do and say.', how: '<p>Look at what the character does and says. Ask: what would make someone act like this?</p><p><b>I can</b> use actions and words as clues.<br><b>I can</b> check that the text gives a clue for the feeling I choose.</p>', read: 'Read aloud once. Pause when a character acts or speaks and ask for the feeling, then ask for the line that shows it. Remind students that the text often never names the feeling.' },
+  d3: { file: 'w02-d3', head: 'Who is “he”, “they”, “it”?', sub: 'Week 2, Wednesday. We are learning to track who or what a small word points to.', how: '<p>Circle the small word. Look back for the person or thing it points to. Read your choice in place of the small word to check.</p><p><b>I can</b> say who or what “he”, “they” and “it” mean.<br><b>I can</b> check my answer by swapping it into the sentence.</p>', read: 'Read aloud once. Show the swap check on the board: replace the word with your choice and read the sentence again. Point out that the nearest noun is not always the right one.' },
+  d4: { file: 'w02-d4', head: 'Why did they do that?', sub: 'Week 2, Thursday. We are learning to work out reasons the text does not state.', how: '<p>Ask “why?”. Find what the character did. Find what the text tells you about the situation. Choose the reason that fits both.</p><p><b>I can</b> give a reason and show the clue.<br><b>I can</b> reject a reason the text does not support.</p>', read: 'Read aloud once. Stop at each “why” question and ask for two clues before any answer is chosen. Show that a reason can be sensible and still unsupported.' },
+  d5: { file: 'w02-d5', head: 'Whose inference is better supported?', sub: 'Week 2, Friday. We are learning to compare two ideas and choose the one with better evidence.', how: '<p>Read two ideas. Find the proof for each. Choose the idea with more proof in the text. Then it is quiz time.</p><p><b>I can</b> find proof for an idea.<br><b>I can</b> explain why one idea is better supported than another.</p>', read: 'Ten-minute mini-lesson. Pairs find proof for each idea, then decide. Remind students that the better idea has more proof, not a louder voice. Then start Quiz 2.' },
+};
+const DAYS = { 1: DAYS1, 2: DAYS2 };
+let wk = 1, day = 'd1';
 const img = (name, cls = 'pip') => `<img class="${cls}" src="${pics[name]}" alt="">`;
 let texts, level = 'A', at = 0, step = 0, evidence = true, notes = false, size = 1.6;
 const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' };
@@ -34,9 +43,9 @@ function passage(t, lv, q, shown = 0) {
 }
 
 function body(s) {
-  if (s.kind === 'title') return `<div class="big titlecard"><div class="txt"><small>${DAYS[day].sub.split('.')[0]}</small><h1>${DAYS[day].head}</h1><p>${DAYS[day].sub.split('. ').slice(1).join('. ')}</p></div>${storyArt(texts[0].id, 'cover')}<img class="fl" src="art/sprite-01.webp" alt="" style="--x:54%;--y:3%;--s:3.6rem"><img class="fl" src="art/sprite-02.webp" alt="" style="--x:58%;--y:60%;--s:2.4rem"><img class="fl" src="art/sprite-04.webp" alt="" style="--x:90%;--y:6%;--s:3rem"></div>`;
-  if (s.kind === 'how') return `<div class="big"><h2>How today works</h2>${DAYS[day].how}</div>`;
-  if (s.kind === 'end') return `<div class="big">${img('pip-happy')}<h2>Well read!</h2><p>Which question made you think hardest? Show your partner the line that helped.</p><p><a href="#/week/1">Back to Week 1</a></p>${day === 'd5' ? '<p><a class="go" href="#/quiz">Start Quiz 1</a></p>' : ''}</div>`;
+  if (s.kind === 'title') return `<div class="big titlecard"><div class="txt"><small>${DAYS[wk][day].sub.split('.')[0]}</small><h1>${DAYS[wk][day].head}</h1><p>${DAYS[wk][day].sub.split('. ').slice(1).join('. ')}</p></div>${storyArt(texts[0].id, 'cover')}<img class="fl" src="art/sprite-01.webp" alt="" style="--x:54%;--y:3%;--s:3.6rem"><img class="fl" src="art/sprite-02.webp" alt="" style="--x:58%;--y:60%;--s:2.4rem"><img class="fl" src="art/sprite-04.webp" alt="" style="--x:90%;--y:6%;--s:3rem"></div>`;
+  if (s.kind === 'how') return `<div class="big"><h2>How today works</h2>${DAYS[wk][day].how}</div>`;
+  if (s.kind === 'end') return `<div class="big">${img('pip-happy')}<h2>Well read!</h2><p>Which question made you think hardest? Show your partner the line that helped.</p><p><a href="#/week/${wk}">Back to Week ${wk}</a></p>${day === 'd5' ? `<p><a class="go" href="#/quiz/${wk}">Start Quiz ${wk}</a></p>` : ''}</div>`;
   const tabs = `<nav class="tabs">${Object.keys(NAMES).map(l => `<button data-level="${l}" aria-pressed="${l === level}">${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]}</button>`).join('')}</nav>`;
   const text = `<article class="reading">${tabs}${s.kind === 'read' ? storyArt(s.t.id, 'storyart') : ''}<h2>${s.t.title}</h2><small>${s.t.scripture.join('; ')}</small>${passage(s.t, level, s.q, step)}</article>`;
   if (s.kind === 'read') return text;
@@ -46,8 +55,8 @@ function body(s) {
 }
 
 function note(s) {
-  if (s.kind === 'read') return DAYS[day].read;
-  if (s.kind !== 'q') return day === 'd1' ? 'Baseline day: students answer on paper before you reveal anything.' : 'Pairs answer first; then reveal.';
+  if (s.kind === 'read') return DAYS[wk][day].read;
+  if (s.kind !== 'q') return day === 'd1' && wk === 1 ? 'Baseline day: students answer on paper before you reveal anything.' : 'Pairs answer first; then reveal.';
   const right = s.q.options.find(o => o.correct);
   return `${TYPES[s.q.type]}. Answer: ${right.key}. ${right.text}. Proof (Level ${level}): sentence ${s.q.evidence[level].spans.map(x => x.sentence.slice(1)).join(', ')}.`;
 }
@@ -71,9 +80,10 @@ function act(key) {
   else if ('ABC'.includes(key)) level = key;
 }
 
-export async function lesson(root, d = 'd1') {
-  day = DAYS[d] ? d : 'd1';
-  texts = await loadTexts(DAYS[day].file);
+export async function lesson(root, d = 'd1', w = 1) {
+  wk = DAYS[w] ? w : 1;
+  day = DAYS[wk][d] ? d : 'd1';
+  texts = await loadTexts(DAYS[wk][day].file);
   at = step = 0;
   draw(root);
   const press = k => { if (k) { act(k); draw(root); } };
@@ -87,10 +97,11 @@ export async function lesson(root, d = 'd1') {
   return () => { removeEventListener('keydown', keys); root.removeEventListener('click', click); };
 }
 
-export async function printPack(root) {
-  texts = (await Promise.all(Object.values(DAYS).map(d => loadTexts(d.file)))).flat();
-  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back</a> Print: ${['A', 'B', 'C'].map(l => `<button data-print="${l}">Level ${NAMES[l]}</button>`).join(' ')} <button data-print="key">Answer and evidence sheet</button> <button data-print="proof">Proof-line page</button></p>` +
-    ['A', 'B', 'C'].map(l => `<div class="set" data-set="${l}">` + texts.map(t => `<section><h4>${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]} · Week 1</h4><img class="lineart" src="${lineArt[t.id.includes('jericho') ? 'jericho' : 'goliath']}" alt="" width="800" height="1200"><h2>${t.title}</h2><small>${t.scripture.join('; ')}</small>${passage(t, l)}</section>
+export async function printPack(root, w = 1) {
+  wk = DAYS[w] ? w : 1;
+  texts = (await Promise.all(Object.values(DAYS[wk]).map(d => loadTexts(d.file)))).flat();
+  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/${wk}">Back</a> Print: ${['A', 'B', 'C'].map(l => `<button data-print="${l}">Level ${NAMES[l]}</button>`).join(' ')} <button data-print="key">Answer and evidence sheet</button> <button data-print="proof">Proof-line page</button></p>` +
+    ['A', 'B', 'C'].map(l => `<div class="set" data-set="${l}">` + texts.map(t => `<section><h4>${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]} · Week ${wk}</h4><img class="lineart" src="${lineArt[sceneKey(t.id)]}" alt="" width="800" height="1200"><h2>${t.title}</h2><small>${t.scripture.join('; ')}</small>${passage(t, l)}</section>
       <section><h4>${NAMES[l]} · Name: ____________</h4><h2>Questions: ${t.title}</h2>${t.questions.map((q, i) => `<div><p><b>${i + 1}. ${q.stem}</b><br>${q.options.map(o => `○ ${o.key}. ${o.text}`).join('<br>')}</p><p>Proof sentence: ______</p></div>`).join('')}</section>`).join('') + '</div>').join('') + answerSheets() + '</div>';
   const click = e => {
     const b = e.target.closest('[data-print]');
@@ -111,6 +122,6 @@ function answerSheets() {
     return `<tr><td>${i + 1}</td><td><b>${r.key}. ${r.text}</b></td><td>${TYPES[q.type]}</td><td>${['A', 'B', 'C'].map(lv => sent(t, q, lv).map(s => s.id.slice(1)).join('+')).join(' / ')}<br><small>${sent(t, q, 'B').map(s => s.text).join(' ')}</small></td><td><small>${q.options.filter(o => !o.correct).map(o => `${o.key}: ${TRAPS[o.trap]}`).join('; ')}</small></td></tr>`;
   }).join('')}</table>`).join('');
   const rows = Array.from({ length: 10 }, (_, i) => `<tr><td>${i + 1}</td><td></td><td></td><td></td></tr>`).join('');
-  return `<div class="set" data-set="key"><section><h2>Answers and evidence: Week 1 readings</h2><p>Teacher copy. Do not hand out.</p>${key}</section></div>
+  return `<div class="set" data-set="key"><section><h2>Answers and evidence: Week ${wk} readings</h2><p>Teacher copy. Do not hand out.</p>${key}</section></div>
   <div class="set" data-set="proof"><section><h2>My proof lines</h2><p>Name: ____________ Date: ________</p><p>For each answer, write the sentence number and the words that prove it.</p><table class="proofgrid"><tr><th>Question</th><th>My answer</th><th>Sentence number</th><th>Words that prove it</th></tr>${rows}</table></section></div>`;
 }

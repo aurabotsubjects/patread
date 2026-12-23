@@ -1,0 +1,948 @@
+[
+ {
+  "id": "w02-daniel-03",
+  "title": "A Morning at the Den",
+  "genre": "recount",
+  "scripture": [
+   "Daniel 6:19-28"
+  ],
+  "headings": null,
+  "week": 2,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The king got up at first light and hurried to the den",
+   "F2": "He called to Daniel in a sad voice, asking if his God had saved him",
+   "F3": "Daniel answered that God sent an angel to shut the lions’ mouths",
+   "F4": "The king was overjoyed, and Daniel was lifted out without a wound",
+   "F5": "The king ordered the men who had accused Daniel to be put in the den",
+   "F6": "The king wrote to all the peoples that they should respect Daniel’s God, the living God who lasts for ever",
+   "F7": "Daniel did well while Darius was king"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The king got up very early.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He ran to the den of lions.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"Daniel!\" he called in a sad voice.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Has your God saved you?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Yes, O king,\" said Daniel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"God sent his angel. The angel shut the lions’ mouths.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The king was filled with joy.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Daniel was lifted out of the den.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "There was not a mark on him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Then the king gave an order.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The men who had spoken against Daniel were put in the den.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The king wrote a letter to everyone in his kingdom.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Show respect for Daniel’s God,\" he wrote.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"He is the living God, and he lasts for ever.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "After that Daniel did well.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He did well all the time Darius was king.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "It had been a long night for the king.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "At the first light of dawn he got up and hurried to the den of lions.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "In a sad voice he called out, \"Daniel, servant of the living God, has your God, whom you serve all the time, been able to save you?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"O king, live for ever!\" answered Daniel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"My God sent his angel, and the angel shut the lions’ mouths, so they have not hurt me. I was found innocent before him, and I have done you no wrong, O king.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The king was overjoyed.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He gave orders for Daniel to be lifted out, and there was not a scratch on him, because he had trusted his God.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then the king gave another order.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The men who had accused Daniel were brought and put in the den instead.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "After that, King Darius wrote to all the peoples of every nation and language in his kingdom.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"May peace be yours in full measure,\" he began.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"I make a law that in every part of my kingdom people must respect and fear the God of Daniel. He is the living God, and he lasts for ever.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"He rescues and he saves,\" the king wrote, \"and he has saved Daniel from the lions.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "And Daniel did well all through the reign of Darius, and through the reign of Cyrus the Persian after him.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "If you had been in Babylon on the morning after the night in the den, you would have seen a king who had hardly slept.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "At the first light of dawn he got up and hurried to the den of lions.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "In a voice full of sorrow, he called out, \"Daniel, servant of the living God, has your God, whom you serve all the time, been able to save you?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The answer came at once.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"O king, live for ever!\" said Daniel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"My God sent his angel, and the angel shut the lions’ mouths, so that they have not hurt me. I was found innocent before him, and before you also, O king, I have done no harm.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The king was overjoyed.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "At his command Daniel was lifted out of the den, and when they looked at him there was not a wound to be found, because he had trusted in his God.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Then the king gave another command.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "The men who had accused Daniel were brought and put into the den in his place.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Afterwards, King Darius wrote to every nation and language in his kingdom.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "\"May peace be yours in full measure,\" he began.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"I make a law that in all my kingdom people must tremble before the God of Daniel and respect him. For he is the living God, and he lasts for ever. His kingdom will never be destroyed, and his rule will have no end.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"He rescues and he saves,\" the king wrote. \"He does signs and wonders in heaven and on earth, and he has saved Daniel from the power of the lions.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "It is worth noticing how much had changed in a single night.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "A king who had signed one law was now writing another, and this one honoured the God of the man he had nearly lost.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "So it was that Daniel did well, not only in the days of King Darius, but afterwards, in the reign of Cyrus the Persian.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “It had been a long night for the king”, “If you had been in Babylon on the morning after…” and “It is worth noticing how much had changed in a single night” comment on the story. “A king who had hardly slept” draws on 6:18, outside this passage.",
+   "Sensory: “At the first light of dawn”, “a voice full of sorrow”.",
+   "Restraint: the verses about the accusers’ families and what the lions did (6:24) are left out at all levels. Only the order to put the accusers in the den is kept (Level A: “spoken against”).",
+   "Hedged: none. The king’s joy is stated in 6:23."
+  ],
+  "questions": [
+   {
+    "id": "w02-daniel-03-q01",
+    "passage": "w02-daniel-03",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did the king do at first light?",
+    "options": [
+     {
+      "text": "Sent his servants to the den",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Called the officials to the palace",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Wrote a new law",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "Hurried to the den",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "early"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "first light",
+       "dawn"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "first light",
+       "dawn"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-03-q02",
+    "passage": "w02-daniel-03",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does the way the king called to Daniel tell us?",
+    "options": [
+     {
+      "text": "He was worried Daniel might not have lived",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He wanted to hear Daniel pray",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was bored with waiting",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was angry with Daniel",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sad"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sad"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sorrow"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-03-q03",
+    "passage": "w02-daniel-03",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the king write to all the peoples?",
+    "options": [
+     {
+      "text": "He wanted them to stop praying",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He wanted them to respect Daniel’s God",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He wanted them to bring gifts to Daniel",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He wanted them to visit Babylon",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "respect",
+       "living God"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "respect",
+       "living God",
+       "fear"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "respect",
+       "living God"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-03-q04",
+    "passage": "w02-daniel-03",
+    "type": "I&I",
+    "strands": [
+     "CS6.1",
+     "IC5.2"
+    ],
+    "stem": "Priya says the king was a cruel ruler who did not care about Daniel. Sam says the king cared about Daniel. Whose view is better supported by this text?",
+    "options": [
+     {
+      "text": "Priya’s, because Daniel was in the den",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Sam’s, because the king sealed the stone",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Sam’s, because the king hurried to the den and was overjoyed",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Priya’s, because the king gave an order about the accusers",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sad",
+       "joy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurried",
+       "overjoyed",
+       "sad",
+       "joy"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurried"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-03-q05",
+    "passage": "w02-daniel-03",
+    "type": "I&I",
+    "strands": [
+     "CS6.1",
+     "IC5.2"
+    ],
+    "stem": "Which statement is best supported by the whole text?",
+    "options": [
+     {
+      "text": "The king was still angry with Daniel at the end",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The king came to honour the God of Daniel",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The lions were taken away at dawn",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Daniel left Babylon after the morning",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "living God",
+       "respect",
+       "angel"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "living God",
+       "respect",
+       "angel"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "living God",
+       "respect",
+       "angel"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

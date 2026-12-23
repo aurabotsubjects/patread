@@ -5,6 +5,7 @@ import { host, join } from './quiz.js';
 import { classPage } from './class.js';
 import { results, map } from './results.js';
 import { settings } from './settings.js';
+import { WEEKS, OPEN_WEEKS } from './weeks.js';
 import * as fx from './fx.js';
 const app = document.getElementById('app');
 const colours = ['#ff7a2f','#e8402a','#ffb23f','#c22f1f','#ff9457'];
@@ -28,37 +29,42 @@ function home() {
     const style = `--c:${colours[n % 5]};--d:${n}`;
     const top = art.weeks[n] ? `<span class="poster"><img src="${art.weeks[n]}" alt="" width="800" height="1200" loading="lazy"><b>${n + 1}</b></span>` : `<span class="lamp"><b>${n + 1}</b></span>`;
     const inner = `${top}<strong>Week ${n + 1}</strong>
-      <span>${name}</span>${n ? '<em>Locked</em>' : '<em>Open now</em>'}`;
-    return `<li style="${style}">${n ? `<div class="card locked">${inner}</div>` : `<a class="card" href="#/week/1">${inner}</a>`}</li>`;
+      <span>${name}</span>${n >= OPEN_WEEKS ? '<em>Locked</em>' : '<em>Open now</em>'}`;
+    return `<li style="${style}">${n >= OPEN_WEEKS ? `<div class="card locked">${inner}</div>` : `<a class="card" href="#/week/${n + 1}">${inner}</a>`}</li>`;
   }).join('')}</ol>`;
 }
 
 const fl = (n, x, y, sz) => `<img class="fl" src="art/sprite-${n}.webp" alt="" style="--x:${x};--y:${y};--s:${sz}">`;
-const DAYLIST = [['d1', 'Mon', 'Show what you can do'], ['d2', 'Tue', 'Find what the text says'], ['d3', 'Wed', 'Headings and captions'], ['d4', 'Thu', 'Word parts'], ['d5', 'Fri', 'Prove it, then Quiz 1']];
-function week() {
-  return `<section class="hero2"><div class="txt"><small>Lantern Readers</small>${title('Week 1')}<p>${weeks[0]}</p></div>
+function week(n) {
+  const W = WEEKS[n];
+  return `<section class="hero2"><div class="txt"><small>Lantern Readers</small>${title('Week ' + n)}<p>${weeks[n - 1]}</p></div>
     <img class="heroart" src="${pics['pip-happy']}" alt="Pip the owl laughing">${fl('01', '48%', '12%', '4rem')}${fl('02', '60%', '55%', '2.4rem')}${fl('04', '88%', '8%', '3.2rem')}${fl('14', '40%', '70%', '2rem')}</section>
   <h2 class="sec">This week’s stories</h2>
-  <div class="stories">
-    <figure><img src="${scenes.goliath}" width="800" height="1200" alt="David stands with his sling while Goliath towers behind him."><figcaption>David and Goliath</figcaption></figure>
-    <figure><img src="${scenes.jericho}" width="800" height="1200" alt="Priests blow rams’ horns beside the walls of Jericho."><figcaption>The Fall of Jericho</figcaption></figure>
-  </div>
+  <div class="stories">${W.stories.map(([k, name, alt]) => `<figure><img src="${scenes[k]}" width="800" height="1200" alt="${alt}"><figcaption>${name}</figcaption></figure>`).join('')}</div>
   <h2 class="sec">This week’s lessons</h2>
-  <ol class="days">${DAYLIST.map(([d, w, t]) => `<li><a href="#/lesson/${d}"><b>${w}</b>${t}</a></li>`).join('')}
-    <li><a class="quiz" href="#/quiz"><b>Quiz 1</b>Run the Friday quiz</a></li></ol>
-  <p class="actions"><a class="go" href="#/print">Print the week’s readings</a> <a class="go" href="#/plan">Lesson plans and teacher guides</a> <a class="go" href="#/results">Quiz results</a> <a class="go" href="#/map">Curriculum map</a> <a href="#/">Back to all weeks</a></p>`;
+  <ol class="days">${W.days.map(([d, w, t]) => `<li><a href="#/lesson/${n}/${d}"><b>${w}</b>${t}</a></li>`).join('')}
+    <li><a class="quiz" href="#/quiz/${n}"><b>Quiz ${n}</b>Run the Friday quiz</a></li></ol>
+  <p class="actions"><a class="go" href="#/print/${n}">Print the week’s readings</a> <a class="go" href="#/plan/${n}">Lesson plans and teacher guides</a> <a class="go" href="#/results/${n}">Quiz results</a> <a class="go" href="#/map">Curriculum map</a> <a href="#/">Back to all weeks</a></p>`;
 }
 
 let leave;
 async function route() {
   leave?.(); leave = null;
+  let matched = false;
   document.getElementById('class').hidden = location.hash.startsWith('#/join');
-  const m = location.hash.match(/^#\/lesson(?:\/(d[1-5]))?$/);
-  const pl = location.hash.match(/^#\/plan(?:\/(d[1-5]))?$/);
-  const j = location.hash.match(/^#\/join\/(\w+)$/);
-  const view = j ? r => join(r, j[1]) : pl ? r => planPage(r, pl[1] || 'd1') : m ? r => lesson(r, m[1] || 'd1') : { '#/print': printPack, '#/quiz': host, '#/class': classPage, '#/settings': settings, '#/results': results, '#/map': map }[location.hash];
-  if (view) leave = await view(app);
-  else app.innerHTML = location.hash === '#/week/1' ? week() : home();
+  const hash = location.hash, num = x => x ? Number(x) : 1;
+  const routes = [
+    [/^#\/week\/(\d+)$/, m => { const n = Number(m[1]); app.innerHTML = WEEKS[n] && n <= OPEN_WEEKS ? week(n) : home(); }],
+    [/^#\/lesson(?:\/(\d+))?(?:\/(d[1-5]))?$/, m => lesson(app, m[2] || 'd1', num(m[1]))],
+    [/^#\/plan(?:\/(\d+))?(?:\/(d[1-5]))?$/, m => planPage(app, m[2] || 'd1', num(m[1]))],
+    [/^#\/print(?:\/(\d+))?$/, m => printPack(app, num(m[1]))],
+    [/^#\/quiz(?:\/(\d+))?$/, m => host(app, num(m[1]))],
+    [/^#\/results(?:\/(\d+))?$/, m => results(app, num(m[1]))],
+    [/^#\/join\/(?:(\d+)\/)?(\w+)$/, m => join(app, m[2], num(m[1]))],
+    [/^#\/class$/, () => classPage(app)], [/^#\/settings$/, () => settings(app)], [/^#\/map$/, () => map(app)],
+  ];
+  for (const [re, fn] of routes) { const m = hash.match(re); if (m) { const out = await fn(m); if (typeof out === 'function') leave = out; matched = true; break; } }
+  if (!matched) app.innerHTML = home();
   scrollTo(0, 0);
   const h = app.querySelector('h1,h2');
   document.title = (h?.getAttribute('aria-label') || h?.textContent || 'Lantern Readers') + ' · Lantern Readers';

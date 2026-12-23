@@ -1,0 +1,937 @@
+[
+ {
+  "id": "w02-daniel-01",
+  "title": "Daniel Will Not Stop Praying",
+  "genre": "narrative",
+  "scripture": [
+   "Daniel 6:1-10"
+  ],
+  "headings": null,
+  "week": 2,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "King Darius set up a hundred and twenty governors with three leaders over them, and Daniel was one",
+   "F2": "Daniel did better than the others, and the king planned to put him over the whole kingdom",
+   "F3": "The other leaders looked for a fault in Daniel but found none, because he was faithful",
+   "F4": "They said they would only find a charge against him in the law of his God",
+   "F5": "They talked the king into signing a law that for thirty days no one could pray to anyone but the king, on pain of the lions’ den",
+   "F6": "Daniel heard the law was signed and went home",
+   "F7": "He prayed three times a day at windows facing Jerusalem, as he always had"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "King Darius ruled a big kingdom.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He chose a hundred and twenty men to rule parts of it.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Over them he put three leaders.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Daniel was one of the three.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Daniel did his work better than all the others.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The king planned to put him over the whole kingdom.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The other leaders wanted to find fault with Daniel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "They found nothing, because Daniel was honest and faithful.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"We will only catch him in the law of his God,\" they said.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "So they went to the king and asked him to sign a new law.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "For thirty days, no one could pray to any god or man except the king.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Anyone who did would be thrown to the lions.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The king signed it.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Daniel heard about the law.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He went home.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "He had windows that opened toward Jerusalem.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Three times a day he knelt and prayed, just as he always had.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "King Darius, who ruled Babylon, chose a hundred and twenty governors to look after his kingdom, with three presidents above them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Daniel was one of the three.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Daniel was so good at his work that he stood out from all the rest, and the king planned to set him over the whole kingdom.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The other officials tried to find some fault in the way Daniel did his work, but they could not, because he was faithful and never careless.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"We shall never find a charge against this Daniel,\" they said, \"unless it has to do with the law of his God.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "So they crowded into the king’s room and asked him to make a law.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"For thirty days,\" they said, \"anyone who prays to any god or man except you, O king, shall be thrown into the den of lions.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Darius liked the sound of it, and he signed it.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "When Daniel learned that the law had been signed, he went home.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "In his room the windows faced Jerusalem.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "There, three times a day, he knelt and prayed and gave thanks to his God, exactly as he had always done.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "King Darius had a great deal of kingdom to manage, and so he chose a hundred and twenty governors to manage it for him, with three presidents set over them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Daniel was one of the three.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "It was a clever trap, for it used Daniel’s own faithfulness against him.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "It soon became clear that Daniel was the best of them all, for he had an excellent spirit, and the king planned to set him over the whole kingdom.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Naturally the other officials did not like this.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "They went looking for some fault in the way Daniel ran his affairs, but they found no neglect and no mistake, because he was faithful.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "At last they said to one another, \"We shall never find a charge against this Daniel unless it concerns the law of his God.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "So the whole crowd of them went to the king, and they spoke smoothly.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"May the king live for ever!\" they said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"We all agree that you should make a law: for thirty days, anyone who prays to any god or man except you, O king, shall be thrown into the den of lions.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They did not mention that this would catch Daniel.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Darius, who was pleased to be honoured, put his name to it, and the king signed it.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "His enemies could hardly have chosen a better plan.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Anyone watching might have wondered whether Daniel would now pray more quietly, or even stop.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Daniel knew perfectly well what had happened.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "When he heard that the law was signed, he went straight home.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "There, in his room, the windows stood open toward Jerusalem, and three times a day he knelt, prayed and gave thanks to his God, just as he had always done.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “Naturally the other officials did not like this” and “They did not mention that this would catch Daniel” are comments; the verses say they sought a charge (6:4) but do not state their feelings.",
+   "Hedged or inferred: “Darius liked the sound of it” and “pleased to be honoured” are inference from 6:7-9, not stated.",
+   "Sensory: “spoke smoothly”, “open toward Jerusalem” (6:10).",
+   "Reference words: every level contains the exact phrases “the law of his God” and “signed it” for the Wednesday questions."
+  ],
+  "questions": [
+   {
+    "id": "w02-daniel-01-q01",
+    "passage": "w02-daniel-01",
+    "type": "LI",
+    "strands": [
+     "TD1",
+     "CS5.1"
+    ],
+    "stem": "In the words “the law of his God”, whose God is meant?",
+    "options": [
+     {
+      "text": "The officials’",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "The lions’",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Daniel’s",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "King Darius’s",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "his God"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "his God"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "his God"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-01-q02",
+    "passage": "w02-daniel-01",
+    "type": "LI",
+    "strands": [
+     "TD1",
+     "CS5.1"
+    ],
+    "stem": "In “the king signed it”, what is “it”?",
+    "options": [
+     {
+      "text": "The den of lions",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "A report about Daniel",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "A letter to Jerusalem",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The new law about prayer",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "signed it",
+       "signed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "signed it",
+       "signed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "signed it",
+       "signed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-01-q03",
+    "passage": "w02-daniel-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "For how long did the new law last?",
+    "options": [
+     {
+      "text": "Thirty days",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "A hundred and twenty days",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "Three days",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "For ever",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thirty days",
+       "thirty"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thirty days",
+       "thirty"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thirty days",
+       "thirty"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-01-q04",
+    "passage": "w02-daniel-01",
+    "type": "LI",
+    "strands": [
+     "TD1",
+     "CS5.1"
+    ],
+    "stem": "Why did the officials go to the king?",
+    "options": [
+     {
+      "text": "They wanted more land for the king",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They wanted Daniel’s work to be easier",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They wanted to thank him for his work",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They wanted a law that would catch Daniel for praying",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "law",
+       "fault"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "law",
+       "charge",
+       "fault"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "law",
+       "charge",
+       "fault"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-01-q05",
+    "passage": "w02-daniel-01",
+    "type": "LI",
+    "strands": [
+     "TD1",
+     "CS5.1"
+    ],
+    "stem": "What does it show that Daniel prayed three times a day after the law was signed?",
+    "options": [
+     {
+      "text": "He had not heard about the law",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He wanted the king to see him",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was afraid of the officials",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He kept doing what he had always done",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "always",
+       "as he"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three times",
+       "always",
+       "as he"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three times",
+       "always",
+       "as he"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

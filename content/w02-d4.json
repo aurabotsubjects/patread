@@ -1,0 +1,1094 @@
+[
+ {
+  "id": "w02-daniel-02",
+  "title": "The Den of Lions",
+  "genre": "narrative",
+  "scripture": [
+   "Daniel 6:11-23"
+  ],
+  "headings": null,
+  "week": 2,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The officials found Daniel praying and asking God for help",
+   "F2": "They reminded the king of his law, and he knew it could not be changed",
+   "F3": "The king was very upset and tried until sunset to save Daniel",
+   "F4": "The king ordered Daniel put in the den, saying his God would rescue him",
+   "F5": "A stone was put over the den and sealed with the rings of the king and his nobles",
+   "F6": "The king went home and would not eat or sleep",
+   "F7": "At dawn the king hurried to the den and called to Daniel",
+   "F8": "Daniel said God sent an angel to shut the lions’ mouths because he was innocent",
+   "F9": "The king was glad, and Daniel was lifted out without a mark because he trusted his God"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The leaders came and found Daniel.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He was praying and asking God for help.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "They ran to the king.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Your law says no one can pray to anyone but you,\" they said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Daniel has broken it.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The king knew the law could not be changed.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The king was very upset.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He tried all day to find a way to save Daniel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "But the sun went down.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "At last the king gave the order.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Daniel was put in the den of lions.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Your God will rescue you,\" said the king.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "A stone was rolled over the door.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The king pressed his ring on it to seal it.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The king went home.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He would not eat.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "He could not sleep.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "At dawn he ran to the den.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Daniel!\" he called. \"Has your God saved you?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "\"Yes!\" said Daniel.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "\"God sent his angel. He shut the lions’ mouths. I did nothing wrong.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s22",
+      "text": "The king was glad.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "Daniel was lifted out.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "He was not hurt at all, because he trusted his God.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The officials came together and found Daniel praying, asking his God for help.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "At once they hurried to the king.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Did you not sign a law,\" they said, \"that anyone who prays to another god or man for thirty days will be thrown to the lions? Daniel has broken it!\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The king knew that a law of that kind could not be changed.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He was very upset.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "All day long, until the sun went down, he tried to find some way to save Daniel.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "But in the end he had to give the order, and Daniel was put in the den of lions.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"May your God, whom you serve all the time, rescue you,\" said the king.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "A stone was brought and laid over the opening of the den.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The king sealed it with his own ring, and with the rings of his nobles.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Then the king went back to his palace.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He would not eat, he would have no music, and he could not sleep.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "At the first light of dawn he got up and hurried to the den.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "In a sad voice he called, \"Daniel! Has your God been able to save you?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "\"O king, live for ever!\" Daniel answered.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"My God sent his angel and shut the lions’ mouths. I was found innocent, and I have done you no wrong.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "The king was overjoyed, and Daniel was lifted out of the den.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "There was not a mark on him, because he had trusted his God.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The officials who had set the trap did not need to wait long.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "They gathered outside Daniel’s house and found him on his knees, praying and asking his God for help.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "At once they hurried to the king.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "\"Did you not sign a law,\" they asked, \"that anyone who prays to any god or man for thirty days, except to you, shall be thrown into the den of lions? Daniel has broken it!\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The king knew only too well that a law of the Medes and Persians could not be changed.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "He was greatly upset, and for the rest of that day, until the sun went down, he worked to find some way of rescuing Daniel.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "But the officials returned and reminded him of the law, and the king had no choice.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "He gave the order, and Daniel was brought and put into the den of lions.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"May your God, whom you serve all the time, rescue you,\" said the king.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "A stone was dragged across the mouth of the den, and the king sealed it with his own ring and with the rings of his nobles, so that nothing could be changed.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Then he went back to his palace and passed the night without food or music, and sleep would not come to him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "At the first light of dawn he got up and hurried to the den.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "In a voice full of sorrow he called out, \"Daniel, servant of the living God, has your God been able to save you?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The answer came from inside the den.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"O king, live for ever! My God sent his angel and shut the lions’ mouths, so that they have not hurt me, because I was found innocent before him. And before you, O king, I have done nothing wrong.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "The king was overjoyed.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "He gave orders that Daniel be lifted out of the den, and when he was lifted out there was not a mark on him, because he had trusted his God.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “The officials who had set the trap did not need to wait long” comments on the story.",
+   "Sensory: “dragged across the mouth of the den”, “in a voice full of sorrow”, “At the first light of dawn”.",
+   "Not stated: the king’s reasons for fasting. The text reports the facts (6:18), and questions ask the student to infer why.",
+   "Restraint: the fate of the officials (6:24) is left for the Friday recount."
+  ],
+  "questions": [
+   {
+    "id": "w02-daniel-02-q01",
+    "passage": "w02-daniel-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why was the king upset when the officials spoke to him?",
+    "options": [
+     {
+      "text": "He thought Daniel had insulted him",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He saw the law would trap Daniel and could not be changed",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He had forgotten who Daniel was",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He wanted the officials punished at once",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "could not be changed",
+       "upset"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "could not be changed",
+       "upset"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "could not be changed",
+       "upset"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-02-q02",
+    "passage": "w02-daniel-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What did the king hope when he spoke to Daniel before the stone was put in place?",
+    "options": [
+     {
+      "text": "That the lions would not be hungry",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "That the officials would forgive Daniel",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "That Daniel’s God would save him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "That Daniel would say sorry",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rescue",
+       "God"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rescue",
+       "God"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rescue",
+       "God"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-02-q03",
+    "passage": "w02-daniel-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the king not eat or sleep that night?",
+    "options": [
+     {
+      "text": "He was afraid of the officials",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was angry at the lions",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was busy with his guests",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He was worried about Daniel",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not eat",
+       "sleep"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not eat",
+       "sleep"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sleep",
+       "food"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-02-q04",
+    "passage": "w02-daniel-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the king hurry to the den at dawn?",
+    "options": [
+     {
+      "text": "He wanted to question the officials",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He had forgotten to seal the stone",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He wanted to feed the lions",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He hoped Daniel was still alive",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ran",
+       "dawn"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurried",
+       "dawn"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurried",
+       "dawn"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-daniel-02-q05",
+    "passage": "w02-daniel-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why was Daniel unhurt, according to the story?",
+    "options": [
+     {
+      "text": "God sent an angel to shut the lions’ mouths",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "The stone kept the lions away",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "The lions were not hungry",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The king rescued him",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angel",
+       "trusted"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angel",
+       "innocent",
+       "trusted"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angel",
+       "innocent",
+       "trusted"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

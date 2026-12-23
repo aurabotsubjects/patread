@@ -1,4 +1,4 @@
-// Week 1 lesson plans and teacher guides. Text, questions, answers and proof sentences are read from the same JSON the slides use.
+// Lesson plans and teacher guides. Text, questions, answers and proof sentences are read from the same JSON the slides use.
 // Laid out for showing to ERO (Education Review Office). The layout is not approved or endorsed by ERO.
 import { loadTexts } from './content.js';
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -10,7 +10,7 @@ const COMMON = { // shared lines, with the day's own support and extension added
   levels: 'Level A, B or C text as set on the class list. Every level tests the same facts and question types.',
 };
 
-export const DAYS = {
+const DAYS1 = {
   d1: { title: 'Show what you can do', file: 'w01-d1', link: 'TD1 (reads year-level texts with abstract, implied and competing information). Observation only: CS5.3.',
     li: 'We are showing what we can already do as readers.', sc: ['I can read a text carefully.', 'I can answer questions.', 'I can show where I found my answer.'],
     prior: 'None assumed. This is the baseline for the week.', vocab: 'None taught today, so the baseline is honest.',
@@ -83,6 +83,80 @@ export const DAYS = {
     scripture: 'Passage: 1 Samuel 17:40–51. The cutting off of Goliath’s head (17:51) is left out at all levels, with restraint for Levels A and B. The Philistines fleeing is kept.' },
 };
 
+const DAYS2 = {
+  d1: { title: 'Says, I know, so', file: 'w02-d1', link: 'CS5.1 (strengthens inferences using explicit and implicit evidence plus prior knowledge). Quiz: local inference questions tagged CS5.1.',
+    li: 'We are learning to make inferences by joining what the text says with what we know.', sc: ['I can find the words in the text that give a clue.', 'I can say what I already know.', 'I can explain my inference using both.'],
+    prior: 'Week 1: finding proof and naming the sentence.', vocab: 'camped; boast; lapped.',
+    seq: ROUTINE('camped, boast, lapped', 'question 1 using a Says / I know / So chart', 'pairs answer questions 2–3', 'questions 4–5 on paper, each written as Says, I know, So'),
+    glance: 'Skill: inference supported by evidence. PAT type: Local inference. Why it matters: local inference is the largest question type on PAT Pānui, so Week 2 gives it the most practice.',
+    script: ['Draw three columns on the board: Says, I know, So.', 'Put question 1 on the screen. Say: “Why did the Lord say Gideon had too many men? I look for the sentence with the word boast.”', 'In Says write: the Lord said Israel might boast. In I know write: to boast is to brag, and you can only brag if you did it yourself.', 'In So write: if the army is small, Israel cannot say they won alone. Say: “That is my inference. It has a clue and something I know.”', 'Say: “If I only have one column, I have a guess, not an inference.”'],
+    errors: [['Using only what they already know, with no clue from the text', 'Say: “Which sentence gave you that idea?”'], ['Repeating the text and calling it an inference', 'Say: “Is the text saying that, or are you working it out?”'], ['Choosing an option that is true somewhere in the Bible but not in this passage', 'Say: “Does this passage say or hint at that?”']],
+    talk: ['Why do you think the Lord wanted a small army? Which part is in the text, and which part is your own idea?', 'Have you ever done something with fewer helpers than you wanted? What happened?'],
+    quick: ['Which words in the text are your clue?', 'What do you know that helps?'],
+    tick: 'CS5.1 by quiz and observation. Tick by observation when a student gives Says, I know, So for one inference, on two different days.',
+    afl: 'Look for students who write both a clue and a piece of knowledge. Notice who leaves a column blank.', evidence: 'Says / I know / So sheets for questions 4–5, and pair talk in guided practice.',
+    support: 'Give the Says column already filled in. They add I know and So.', extension: 'Write an inference that is true in the story but not supported by this passage, and explain why it is a trap.',
+    whanau: 'Invite students to share a story from their own family or culture where a small group did something big.',
+    scripture: 'Passage: Judges 7:1–8. The numbers 22,000 and 10,000 come from 7:3, and the three hundred from 7:6. The trumpets the three hundred keep (7:8) matter again on Tuesday.' },
+  d2: { title: 'Feelings from actions and speech', file: 'w02-d2', link: 'CS5.1, CS5.3 (draws supported conclusions from key and implied details). Quiz: local and complex inference questions.',
+    li: 'We are learning to work out how characters feel from what they do and say.', sc: ['I can use actions and words as clues.', 'I can check that the text gives a clue for the feeling I choose.'],
+    prior: 'Monday: Says, I know, So.', vocab: 'worshipped; companies; panic.',
+    seq: ROUTINE('worshipped, companies, panic', 'question 2, about Gideon’s feeling', 'pairs answer questions 3–4', 'question 5 on paper, then write one more clue for a feeling'),
+    glance: 'Skill: inferring feelings from behaviour. PAT type: Local inference, with one complex inference. Why it matters: PAT often asks how a character feels when the text never says.',
+    script: ['Put question 2 on screen. Say: “The text never says how Gideon feels. What does he do?”', 'Say: “He knelt and worshipped before he gave any orders. Someone who does that first is thankful and trusts God.”', 'Say: “Now the Midianites. They ran, shouting, from noise and fire. Who runs and shouts? Someone frightened and confused.”', 'Say: “I name a feeling, then I point to the action that shows it.”'],
+    errors: [['Naming a feeling with no clue (“he was happy”)', 'Say: “Which action or word shows that?”'], ['Giving their own feeling instead of the character’s', 'Say: “How would you feel is one question. How does he feel is another.”'], ['Saying every character feels the same', 'Say: “Gideon and the Midianites do very different things. Do they feel the same?”']],
+    talk: ['How would you feel waking up to noise and fire on every side? Is that what the text says the Midianites felt?', 'When have you acted calmly while someone else was frightened?'],
+    quick: ['Which action shows the feeling?', 'Can you find a second clue?'],
+    tick: 'CS5.1 and CS5.3 by quiz and observation. Tick by observation when a student names a feeling and gives an action or line as proof, unprompted, on two days.',
+    afl: 'Listen for “because he…”. Notice who names a feeling without a clue.', evidence: 'Written feeling plus clue for question 5, and pair answers for questions 3–4.',
+    support: 'Give a feelings word bank. Ask which clue before which word.', extension: 'Find a character whose actions could show two different feelings and explain how a reader decides.',
+    whanau: 'Invite students to share feelings words from their home languages and what actions they go with.',
+    scripture: 'Passage: Judges 7:15–22. The verses name no feelings. The Midianites’ flight is in 7:21 and the swords turning on each other in 7:22. The pursuit that follows is left out.' },
+  d3: { title: 'Who is “he”, “they”, “it”?', file: 'w02-d3', link: 'TD1 (reads year-level texts with implied and competing information). Quiz: reference questions tagged TD1.',
+    li: 'We are learning to track who or what a small word points to.', sc: ['I can say who or what “he”, “they” and “it” mean.', 'I can check my answer by swapping it into the sentence.'],
+    prior: 'Tuesday: using clues the text gives. Today the clue is a small word.', vocab: 'governors; presidents; den.',
+    seq: ROUTINE('governors, presidents, den', 'question 1, “the law of his God”', 'pairs answer questions 2–3', 'questions 4–5 on paper, and circle every small word in one paragraph and draw an arrow back'),
+    glance: 'Skill: tracking reference words. PAT type: Local inference and retrieval. Why it matters: PAT texts often use “he”, “they” and “it” where two or more people or things are possible.',
+    script: ['Put question 1 on screen. Say: “I circle his. I look back for who it points to.”', 'Say: “The nearest person is the king. But the sentence is about Daniel and his God. So his means Daniel’s.”', 'Say: “I check by swapping: the law of Daniel’s God. That makes sense.”', 'For “the king signed it”, swap in “the new law about prayer” and read the sentence again.'],
+    errors: [['Choosing the nearest noun', 'Say: “Swap it in. Does it fit the whole sentence?”'], ['Skipping the small word', 'Say: “Circle it first. What did the writer not want to repeat?”'], ['Mixing up “they” (officials) and “they” (Daniel’s friends)', 'Say: “Who is doing the action in this sentence?”']],
+    talk: ['Why do writers use small words instead of repeating names?', 'Can you find a sentence in the text where “they” could mean two groups? What helps you choose?'],
+    quick: ['Who or what does the circled word point to?', 'Does your answer still make sense when you swap it in?'],
+    tick: 'TD1 by quiz and observation. Tick by observation when a student identifies a pointing word and checks it by swapping.',
+    afl: 'Watch for circles and arrows on the page. Listen for “I swapped it in”.', evidence: 'The marked paragraph from independent work, plus answers to questions 4–5.',
+    support: 'Underline the noun for them and ask which small word points to it.', extension: 'Write two sentences where “they” could mean two groups, then rewrite one so it cannot.',
+    whanau: 'Invite students to share how their home languages show who “he” or “they” points to.',
+    scripture: 'Passage: Daniel 6:1–10. The motives of the officials are not stated beyond seeking a charge (6:4). “Darius liked the sound of it” is an inference marked in the ledger.' },
+  d4: { title: 'Why did they do that?', file: 'w02-d4', link: 'CS5.3 (draws supported conclusions from key and implied details). Quiz: complex inference questions tagged CS5.3.',
+    li: 'We are learning to work out reasons the text does not state.', sc: ['I can give a reason and show the clue.', 'I can reject a reason the text does not support.'],
+    prior: 'Monday: Says, I know, So. Tuesday: feelings from actions.', vocab: 'sealed; innocent; sorrow.',
+    seq: ROUTINE('sealed, innocent, sorrow', 'question 3, why the king did not eat or sleep', 'pairs answer questions 1–2 and 4', 'question 5 on paper, then write a reason that is sensible but not supported'),
+    glance: 'Skill: inferring a reason. PAT type: Local inference. Why it matters: “Why did…?” questions are common, and the reason is often not stated.',
+    script: ['Put question 3 on screen. Say: “The text says the king would not eat and could not sleep. It does not say why.”', 'Say: “Two clues: he tried all day to save Daniel, and he was upset. A reason that fits both is that he was worried about Daniel.”', 'Show a wrong option: “He was busy with guests.” Say: “Sensible in some stories, but nothing here supports it.”', 'Say: “The right reason fits the clues. The wrong ones fit only my imagination.”'],
+    errors: [['Choosing a sensible reason the text does not support', 'Say: “Find two clues. Does your reason fit both?”'], ['Giving the first reason that comes to mind', 'Say: “Find another possible reason. Which has more proof?”'], ['Confusing why the king acted with why the officials acted', 'Say: “Whose action is the question about?”']],
+    talk: ['The king could not change the law. How does the writer show he did not want to? What would you have done?', 'Which clue in the text best shows how much the king cared?'],
+    quick: ['What are two clues for your reason?', 'Why is the other reason not as well supported?'],
+    tick: 'CS5.3 by quiz and observation. Tick by observation when a student gives a reason with two clues, on two different days.',
+    afl: 'Listen for “two clues”. Notice who stops at one.', evidence: 'The written reason with clues for question 5, and the unsupported reason they wrote.',
+    support: 'Offer two reasons and ask which has more clues.', extension: 'Write a short passage of your own where the reason for an action is never stated, and a question about it.',
+    whanau: 'Invite students to share a time someone’s reason surprised them.',
+    scripture: 'Passage: Daniel 6:11–23. The king’s fast and sleeplessness are in 6:18. The fate of the officials (6:24) is not covered today.' },
+  d5: { title: 'Whose inference is better supported?', file: 'w02-d5', link: 'CS6.1 (refines inferences by comparing them with others’ interpretations), IC5.2 (shares interpretations while acknowledging other views). Evidence: Quiz 2, tagged CS5.1, CS5.3, CS6.1.',
+    li: 'We are learning to compare two ideas and choose the one with better evidence.', sc: ['I can find proof for an idea.', 'I can explain why one idea is better supported than another.'],
+    prior: 'Monday to Thursday: inferences with clues.', vocab: 'respect; accuse; reign.',
+    seq: 'Friday exception. 0–5 Settle and join. 5–10 Mini-lesson: read the recount, then compare Priya’s idea and Sam’s idea. 10–40 Quiz 2 (20 questions, QR join). 40–45 Wrap-up. The evidence review is the first 10 minutes of next Monday, built from the three most-missed questions.',
+    glance: 'Skill: comparing inferences by their evidence. PAT type: Interpret and integrate, with local inference. Why it matters: PAT asks which statement the text best supports, and several options can sound true.',
+    script: ['Read the recount aloud once. Put question 4 on screen: Priya says the king was cruel, Sam says he cared.', 'Say: “I find proof for Priya. The king gave an order about the accusers. That is real, but it does not show he was cruel to Daniel.”', 'Say: “Now proof for Sam. He hurried at first light, called in a sad voice and was overjoyed. That is three clues.”', 'Say: “Sam has more proof, so his idea is better supported. Priya may still read it another way, but she needs evidence.”'],
+    errors: [['Choosing the idea they like', 'Say: “Count the clues for each idea.”'], ['Counting a true fact that is not about the question', 'Say: “It is in the text. Does it help answer this?”'], ['Saying the other person is wrong and stopping', 'Say: “What would Priya need to see in the text to change her mind?”']],
+    talk: ['Can two people read the same sentence in different ways? What makes one reading stronger?', 'The king wrote that all peoples should respect Daniel’s God. How might different readers see that?'],
+    quick: ['What proof does each idea have?', 'Which idea has more, and why?'],
+    tick: 'CS6.1 and IC5.2 by observation, and by the I&I questions on Quiz 2. Tick by observation when a student compares two ideas with proof and acknowledges the other view.',
+    afl: 'Listen for “her idea has…” and “my idea has…”. Note who counts clues.', evidence: 'The mini-lesson comparison and Quiz 2 results saved to the class folder.',
+    support: 'Use a two-column chart for proof. Fill in one column together.', extension: 'Write a third idea about the king and rank all three by proof.',
+    whanau: 'Invite students to share how families weigh different views when they decide something together.',
+    scripture: 'Passage: Daniel 6:19–28. The families of the accusers and what the lions did to them (6:24) are left out at all levels. Only the order to put the accusers in the den is kept.' },
+};
+export const DAYS = { 1: DAYS1, 2: DAYS2 };
+
 const sentences = (t, l) => t.levels[l].flat();
 function proof(t, q, l) {
   const all = sentences(t, l);
@@ -94,9 +168,9 @@ const headingOf = (t, q) => {
   return i >= 0 && t.headings[i] ? ` Look under the heading “${esc(t.headings[i])}”.` : '';
 };
 
-export async function planPage(root, d = 'd1') {
-  const day = DAYS[d] ? d : 'd1', p = DAYS[day], texts = await loadTexts(p.file);
-  const nav = Object.entries(DAYS).map(([k, v], i) => k === day ? `<b>${'MTWTF'[i]}</b>` : `<a href="#/plan/${k}">${'MTWTF'[i]}</a>`).join(' · ');
+export async function planPage(root, d = 'd1', w = 1) {
+  const wd = DAYS[w] || DAYS[1], day = wd[d] ? d : 'd1', p = wd[day], texts = await loadTexts(p.file);
+  const nav = Object.entries(wd).map(([k, v], i) => k === day ? `<b>${'MTWTF'[i]}</b>` : `<a href="#/plan/${w}/${k}">${'MTWTF'[i]}</a>`).join(' · ');
   const keyQs = texts.map(t => `<h3>${esc(t.title)}</h3><ol>${t.questions.map(q => {
     const r = q.options.find(o => o.correct);
     return `<li>${esc(q.stem)}<br><b>Answer: ${r.key}. ${esc(r.text)}</b> (${TYPES[q.type]}). Proof, Levels A / B / C: sentence ${['A', 'B', 'C'].map(l => q.evidence[l].spans.map(s => s.sentence.slice(1)).join(', ')).join(' / ')}.${headingOf(t, q)}</li>`;
@@ -106,8 +180,8 @@ export async function planPage(root, d = 'd1') {
     ['Key questions', 'See the answers and proof lines in the teacher guide. ' + texts.reduce((n, t) => n + t.questions.length, 0) + ' questions today.'],
     ['Differentiation', `${COMMON.levels} ${COMMON.ell} Support: ${p.support} Early finishers and extension: ${p.extension}`],
     ['Assessment for learning', p.afl], ['Evidence of progress', p.evidence], ['Whānau and culture', p.whanau], ['Reflection', '<br><br><br>']];
-  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/1">Back to Week 1</a> · Lesson ${nav} · Use your browser’s Print command.</p>
-  <section><h2>Lesson plan: Week 1, ${['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'][+day[1] - 1]}. ${esc(p.title)}</h2><p>Date: ______ Class: ______</p>
+  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/${w}">Back to Week ${w}</a> · Lesson ${nav} · Use your browser’s Print command.</p>
+  <section><h2>Lesson plan: Week ${w}, ${['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'][+day[1] - 1]}. ${esc(p.title)}</h2><p>Date: ______ Class: ______</p>
   <table>${rows.map(r => `<tr><th>${r[0]}</th><td>${r[0] === 'Sequence' || r[0] === 'Reflection' ? r[1] : esc(r[1]).replace(/&lt;br&gt;/g, '<br>')}</td></tr>`).join('')}</table>
   <p><small>Layout designed around what ERO looks for. Not approved or endorsed by ERO.</small></p></section>
   <section><h2>Teacher guide: ${esc(p.title)}</h2>

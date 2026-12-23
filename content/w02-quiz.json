@@ -1,0 +1,3888 @@
+[
+ {
+  "id": "w02-quiz-saul",
+  "title": "David Spares Saul",
+  "genre": "narrative",
+  "scripture": [
+   "1 Samuel 24:1-17"
+  ],
+  "headings": null,
+  "week": 2,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Saul went after David with three thousand chosen men",
+   "F2": "Saul went into a cave where David and his men were hidden deep inside",
+   "F3": "David’s men said the Lord had given Saul into David’s hand",
+   "F4": "David crept up and cut off a corner of Saul’s robe",
+   "F5": "David’s heart troubled him, and he said he must not harm the Lord’s chosen king",
+   "F6": "David stopped his men from attacking Saul",
+   "F7": "David called to Saul from outside the cave and held up the piece of robe to show he meant no harm",
+   "F8": "Saul wept and said David was better than he was"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "King Saul took three thousand men to hunt for David.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Saul went into a cave.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He did not know that David and his men were hiding deep inside.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"Today the Lord has given your enemy to you,\" whispered David’s men.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "David crept up quietly.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He cut off a corner of Saul’s robe.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Saul did not notice.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then David felt bad.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"I must not hurt the king,\" he said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"The Lord chose him.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "David told his men to stay back.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He did not let them touch Saul.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Saul left the cave.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "David came out and called, \"My king!\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He bowed low and held up the piece of robe.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"I could have hurt you,\" he said. \"But I did not.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Saul wept.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"You are a better man than I am,\" he said.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Saul, the king of Israel, took three thousand of his best soldiers to hunt for David in the wilderness.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "On the way he came to a cave, and he went inside.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He did not know that David and his men were hiding at the very back.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"This is the day the Lord told you about,\" whispered David’s men. \"He has given your enemy into your hand.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "David crept up in the dim light and quietly cut off a corner of Saul’s robe.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Saul never noticed.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "But afterwards David’s heart troubled him.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"The Lord forbid that I should harm the king,\" he said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"The Lord himself chose him.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "With those words David held back his men, and he would not let them attack Saul.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When Saul had gone out of the cave, David followed him and called, \"My lord the king!\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He bowed low to the ground and held up the piece of robe.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Look,\" he said, \"I cut off a corner of your robe, but I did not kill you. See that I mean no harm.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Saul lifted up his voice and wept.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"You are more righteous than I am,\" he said.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It was no small thing for a king to go out hunting a single man, and yet Saul set out with three thousand of the finest soldiers in Israel to find David in the wilderness.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Along the way he came to a cave and, thinking of nothing but a little privacy, went inside.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He had no idea that David and his men were sitting in the shadows at the very back.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "You can imagine what David’s men whispered to him.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"This is the day the Lord spoke of,\" they said. \"He has given your enemy into your hand, so do to him as you please.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "David crept forward over the stones and, with great care, cut off a corner of Saul’s robe.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The king never noticed.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "It might have seemed a small triumph, but it troubled David at once.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"The Lord forbid,\" he said, \"that I should do such a thing to my master, the Lord’s own chosen king.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "With those words he held back his men, and he would not allow them to rise up against Saul.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When Saul had left the cave and gone on his way, David stepped out behind him and called, \"My lord the king!\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Saul looked round, and David bowed himself to the ground.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Then he held up the piece of robe.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"See,\" he said, \"the Lord gave you into my hand in the cave, and I cut off only this. I could have harmed you, but I did not. Know that there is no wrong in my hands.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "For a moment the king was silent.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Then he lifted up his voice and wept.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"You are more righteous than I,\" he said, \"for you have treated me well, when I have treated you badly.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “It was no small thing for a king…” and “You can imagine what David’s men whispered” comment on the story.",
+   "Hedged: “thinking of nothing but a little privacy” (a plausible reason for entering a cave; 24:3 says “to cover his feet”).",
+   "Sensory: “dim light”, “over the stones”, “in the shadows”.",
+   "Restraint: Saul’s later words about the kingdom (24:20) and David’s oath (24:21-22) are left out."
+  ],
+  "questions": [
+   {
+    "id": "w02-quiz-saul-q01",
+    "passage": "w02-quiz-saul",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How many men did Saul take with him to hunt for David?",
+    "options": [
+     {
+      "text": "Three thousand",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Thirty",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "Twenty thousand",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Three hundred",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three thousand"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three thousand"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three thousand"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-saul-q02",
+    "passage": "w02-quiz-saul",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did David feel troubled after he cut the robe?",
+    "options": [
+     {
+      "text": "He was afraid Saul had seen him",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "His men were angry with him",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He had cut his own hand",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He felt he should not treat the king that way",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "must not"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "troubled",
+       "forbid"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forbid"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-saul-q03",
+    "passage": "w02-quiz-saul",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did David hold up the piece of robe?",
+    "options": [
+     {
+      "text": "To make his men laugh",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To prove he was a good tailor",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To ask Saul to buy it",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To show he could have harmed Saul but did not",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "robe",
+       "held up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "robe",
+       "held up"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "robe",
+       "held up"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-saul-q04",
+    "passage": "w02-quiz-saul",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does it show that David would not let his men attack Saul?",
+    "options": [
+     {
+      "text": "He respected Saul as the Lord’s chosen king",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He was afraid of Saul’s soldiers",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "His men were too tired",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to be king himself that day",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held back"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held back",
+       "chosen",
+       "not allow"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-saul-q05",
+    "passage": "w02-quiz-saul",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does Saul’s weeping suggest about how he saw David at the end?",
+    "options": [
+     {
+      "text": "He wanted to hunt David again",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He was sad that the cave was cold",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He knew David had treated him better than he deserved",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He thought David was weak",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wept",
+       "better"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wept",
+       "righteous"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wept",
+       "righteous"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w02-quiz-jacob",
+  "title": "Jacob Wrestles at the River",
+  "genre": "narrative",
+  "scripture": [
+   "Genesis 32:22-32"
+  ],
+  "headings": null,
+  "week": 2,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "In the night Jacob took his family across the ford of the Jabbok",
+   "F2": "Jacob sent everything he had across and was left alone",
+   "F3": "A man wrestled with Jacob until daybreak",
+   "F4": "The man could not win and touched Jacob’s hip so that it was put out of joint",
+   "F5": "The man asked to be let go because day was breaking, but Jacob would not let go unless he was blessed",
+   "F6": "The man gave Jacob the new name Israel, because he had struggled with God and with people and won",
+   "F7": "Jacob called the place Peniel, saying he had seen God face to face and his life was spared",
+   "F8": "The sun rose as Jacob left, limping"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "One night Jacob got up.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He took his wives and children across the river.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "He sent everything he had across too.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Then Jacob was alone.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "A man came and wrestled with him.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They wrestled all night until the sun came up.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The man could not win.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He touched Jacob’s hip, and it was put out of joint.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"Let me go,\" said the man. \"The day is breaking.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"I will not let you go until you bless me,\" said Jacob.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "\"What is your name?\" asked the man. \"Jacob,\" he said.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Now your name is Israel,\" said the man.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"You have struggled with God and with people, and you have won.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Jacob called the place Peniel.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"I have seen God face to face,\" he said, \"and I am still alive.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "The sun rose as he left.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Jacob was limping.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "During the night Jacob rose and took his two wives and his eleven children across the ford of the river Jabbok.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He sent over everything else that he owned, and he was left alone.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Jacob’s family must have waited anxiously on the far side of the river.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Then a man came and wrestled with him in the dark, and they struggled until the break of day.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "When the man saw that he could not win, he touched Jacob’s hip, and the hip was put out of joint as they wrestled.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Let me go,\" said the man, \"for day is breaking.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "But Jacob answered, \"I will not let you go unless you bless me.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"What is your name?\" asked the man.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"Jacob,\" he said.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Your name will no longer be Jacob,\" said the man.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"It will be Israel, because you have struggled with God and with people, and you have won.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "So Jacob called the place Peniel, which means the face of God.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"I have seen God face to face,\" he said, \"and yet my life has been spared.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The sun rose as he passed on, and Jacob went limping because of his hip.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some nights are longer than others, and Jacob’s was one of the longest.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He got up in the dark and led his two wives, his servants and his eleven children across the ford of the river Jabbok.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Then he sent over everything else that he owned, so that he himself was left alone on the far side.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "He was not alone for long.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "A man came out of the darkness and wrestled with him, and the two of them struggled on and on until the first grey light of day.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Nobody saw that fight but the two of them, and the river rushing past in the dark.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "When the man saw that he could not overcome Jacob, he reached out and touched the socket of his hip, and it was put out of joint as they wrestled.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Let me go,\" said the man, \"for day is breaking.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Yet Jacob, with his hip hurting and his strength nearly spent, held on.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "\"I will not let you go,\" he said, \"unless you bless me.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "\"What is your name?\" asked the man.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "\"Jacob,\" he answered.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"Your name will no longer be Jacob,\" said the man.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"You shall be called Israel, because you have struggled with God and with people and have won.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Jacob then asked the man’s name, but the man only said, \"Why do you ask my name?\" and blessed him there.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "So Jacob named the place Peniel, which means the face of God.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"I have seen God face to face,\" he said, \"and yet my life has been spared.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "The sun rose over him as he passed on, and he went on his way limping because of his hip.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "It was a night that Jacob would never forget.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “Some nights are longer than others” comments on the story.",
+   "Sensory: “in the dark”, “first grey light of day”, “hip hurting and his strength nearly spent” (the last is inferred from 32:25).",
+   "Hedged: none.",
+   "Not stated: who the man was. The text calls him “a man” and Jacob says he saw God (32:30). Questions use the text’s wording."
+  ],
+  "questions": [
+   {
+    "id": "w02-quiz-jacob-q01",
+    "passage": "w02-quiz-jacob",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did the man do to Jacob’s hip?",
+    "options": [
+     {
+      "text": "He kicked it",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He pulled Jacob across the river",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "He touched it, and it was put out of joint",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He bandaged it",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hip",
+       "touched"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hip",
+       "touched"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hip",
+       "touched"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-jacob-q02",
+    "passage": "w02-quiz-jacob",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Jacob refuse to let the man go?",
+    "options": [
+     {
+      "text": "He wanted to finish crossing the river",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He wanted the man to bless him",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He wanted to know the way",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was afraid of the dark",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bless",
+       "will not let"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bless",
+       "will not let"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bless",
+       "will not let"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-jacob-q03",
+    "passage": "w02-quiz-jacob",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why was Jacob given a new name?",
+    "options": [
+     {
+      "text": "Because he had hurt his hip",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Because he had crossed the river",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "Because the man did not like his old name",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Because he had struggled with God and with people and won",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Israel",
+       "struggled"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Israel",
+       "struggled"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Israel",
+       "struggled"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-jacob-q04",
+    "passage": "w02-quiz-jacob",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does Jacob’s naming of the place Peniel show about how he saw the night?",
+    "options": [
+     {
+      "text": "He believed he had met God",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He thought it was only a dream",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He wanted to forget the place",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He was angry with the man",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "face to face",
+       "Peniel"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "face to face",
+       "Peniel"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "face to face",
+       "Peniel"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-jacob-q05",
+    "passage": "w02-quiz-jacob",
+    "type": "I&I",
+    "strands": [
+     "CS6.1"
+    ],
+    "stem": "Which statement about Jacob is best supported by the whole text?",
+    "options": [
+     {
+      "text": "He gave up when his hip hurt",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He kept holding on even though he was hurt",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He ran away at daybreak",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to cross the river alone",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "will not let",
+       "limping"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "will not let",
+       "limping"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "will not let",
+       "limping"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w02-quiz-axe",
+  "title": "The Floating Axe Head",
+  "genre": "narrative",
+  "scripture": [
+   "2 Kings 6:1-7"
+  ],
+  "headings": null,
+  "week": 2,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The group of prophets said their place was too small and decided to build a bigger one by the Jordan",
+   "F2": "Elisha agreed and went with them",
+   "F3": "While one man was cutting down a tree, his iron axe head fell into the water",
+   "F4": "The man cried out that it had been borrowed",
+   "F5": "Elisha asked where it fell, and the man showed him the place",
+   "F6": "Elisha cut a stick, threw it in, and the iron floated",
+   "F7": "Elisha told the man to lift it out, and he reached out and took it"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The prophets had a problem.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Their place was too small.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Let us build a bigger house by the Jordan,\" they said.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Elisha said yes.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He went with them.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "At the river the men took their axes and began to cut down trees.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "The sound of chopping rang along the bank.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "One man was swinging his axe.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The iron head flew off and fell into the water.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Oh no, sir!\" he cried.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"It was borrowed!\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "\"Where did it fall?\" asked Elisha.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The man showed him the place.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Elisha cut a stick.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He threw it into the water.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The iron floated!",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "\"Lift it out,\" said Elisha.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The man reached out and picked it up.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "A group of prophets came to Elisha with a problem.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"The place where we live is too small for us,\" they said.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Let us go to the Jordan, cut down logs, and build a bigger house there.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"Go,\" said Elisha, and when they asked him to come with them, he agreed.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "No doubt they were glad to have him with them.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "At the river the men set to work felling trees.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Building a house is hard work, and every pair of hands was needed.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "All along the bank the sound of chopping rang out.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "But as one man swung his axe, the iron head flew off the handle and splashed into the water.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The man must have stared at the ripples in dismay.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "\"Oh, sir!\" he cried.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"It was borrowed!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "A borrowed tool is a heavy thing to lose, because it belongs to someone else.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "\"Where did it fall?\" asked Elisha.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The man showed him the place.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then Elisha cut off a stick and threw it into the water at that spot.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "And the iron floated!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "Iron does not float, and it was a sight no one there could have expected.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "\"Lift it out,\" said Elisha.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "So the man put out his hand and took it.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Every house is too small sooner or later, and the group of prophets who gathered round Elisha had reached that day.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"Look,\" they said, \"the place where we live with you is too small for us. Let us go to the Jordan, where every man can fetch a log, and let us build a bigger place to live in.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"Go,\" said Elisha, and when one of them asked him to come too, he agreed.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "No doubt they were glad to have him with them.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "So they went to the Jordan and set to work, felling trees along the bank.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "It must have been a busy sight: men hauling logs, calling to one another, and the whole bank ringing with the sound of axes.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "But as one man swung his axe, the iron head flew off the handle and plunged into the water.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Oh, sir!\" he cried, in dismay.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"It was borrowed!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "A borrowed tool is a heavy thing to lose, for it belongs to someone else and must be paid for.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "There was no hope of finding an axe head in a river.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Yet Elisha said calmly, \"Where did it fall?\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The man showed him the place.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He may well have pointed with a shaking hand, and perhaps the other men stopped their work to watch.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Then Elisha cut off a stick and threw it in at that spot.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "And the iron floated!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Iron does not float, and every man there knew it.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "\"Lift it out,\" said Elisha.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "The man put out his hand and took it.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "Nothing more is said about it, but you can be sure the axe was returned. And one small problem, on one ordinary day by the river, had been put right.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “Every house is too small sooner or later” and “you can be sure the axe was returned” comment on the story. The second is not in the text and is marked as the narrator’s remark.",
+   "Hedged: “There was no hope of finding an axe head in a river”, “It must have been a busy sight” and “perhaps the other men stopped their work to watch” are comments, not stated facts.",
+   "Sensory: “plunged into the water”, “along the bank”.",
+   "Not stated: that the man was upset beyond “Alas, master! It was borrowed!” (6:5). The questions ask about why."
+  ],
+  "questions": [
+   {
+    "id": "w02-quiz-axe-q01",
+    "passage": "w02-quiz-axe",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What fell into the water?",
+    "options": [
+     {
+      "text": "A log",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "The iron head of an axe",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A stick",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "A borrowed boat",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "iron head",
+       "axe"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "iron head",
+       "axe"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "iron head",
+       "axe"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-axe-q02",
+    "passage": "w02-quiz-axe",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the man cry out that the axe was borrowed?",
+    "options": [
+     {
+      "text": "He would have to replace it for the owner",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He wanted to give it back as a present",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He had forgotten whose it was",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He had borrowed it for too long",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrowed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrowed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrowed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-axe-q03",
+    "passage": "w02-quiz-axe",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the group of prophets want to build a new house?",
+    "options": [
+     {
+      "text": "They needed to be near the Jordan for water",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They wanted to live further from Elisha",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The old house had burned down",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Their old place was too small for them",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "too small",
+       "small"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "too small",
+       "small"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "too small",
+       "small"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-axe-q04",
+    "passage": "w02-quiz-axe",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does it tell us that the man put out his hand and took the axe head?",
+    "options": [
+     {
+      "text": "Elisha had thrown it back",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It was now floating within his reach",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The river had dried up",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It had landed on the bank",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "floated",
+       "reached"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "floated",
+       "put out"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "floated",
+       "put out"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-axe-q05",
+    "passage": "w02-quiz-axe",
+    "type": "I&I",
+    "strands": [
+     "CS6.1"
+    ],
+    "stem": "Which statement is best supported by the whole text?",
+    "options": [
+     {
+      "text": "The man found the axe head himself",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Elisha was angry that the axe was borrowed",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Elisha helped with a problem that seemed small",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The prophets did not need a bigger house",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrowed",
+       "floated",
+       "Where did it fall"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrowed",
+       "floated",
+       "Where did it fall"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrowed",
+       "floated",
+       "Where did it fall"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w02-quiz-naaman",
+  "title": "Naaman and the River",
+  "genre": "narrative",
+  "scripture": [
+   "2 Kings 5:1-14"
+  ],
+  "headings": null,
+  "week": 2,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Naaman was a commander of the army of Aram, a great man, but he had a skin disease",
+   "F2": "A young Israelite girl who served his wife said the prophet in Samaria could heal him",
+   "F3": "The king of Aram sent Naaman with a letter and gifts",
+   "F4": "Elisha sent a messenger to tell Naaman to wash seven times in the Jordan",
+   "F5": "Naaman was angry and went away, because he expected Elisha to come out and wave his hand over the place",
+   "F6": "His servants asked if he would have done a hard thing, so why not do an easy one",
+   "F7": "Naaman dipped seven times in the Jordan, and his skin became clean like a young boy’s"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Naaman was a great soldier.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He was the commander of the army of Aram.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "But he had a bad skin disease.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "A young girl from Israel worked for his wife.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "She had been taken far from her home.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"There is a prophet in Samaria,\" she said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"He could heal my master.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The king of Aram sent Naaman to Israel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He sent a letter and many gifts.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Naaman came to Elisha’s door.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Elisha did not come out.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "A servant said, \"Wash seven times in the river Jordan.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Naaman was angry and went away.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"I thought Elisha would come out and wave his hand over me,\" he said.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "His servants spoke kindly.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"If he had asked you to do something hard, you would have done it,\" they said.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"This is easy! Just wash.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "So Naaman went down to the Jordan.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "He dipped himself seven times.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "His skin was clean, like a young boy’s.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Naaman was a great man.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He was the commander of the army of Aram, and the king thought highly of him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "But Naaman had a skin disease.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "In his house worked a young girl from Israel, who had been taken captive in a raid.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "She served Naaman’s wife.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"If only my master would go to the prophet in Samaria,\" she said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"He would heal him.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "When the king of Aram heard this, he sent Naaman to Israel with a letter and a great many gifts.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Naaman came with his horses and his chariots to the door of Elisha’s house.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "But Elisha did not come out.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Instead he sent a messenger, who said, \"Go and wash seven times in the river Jordan, and you will be clean.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Naaman was furious, and he turned and went away.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"I thought he would surely come out,\" he said, \"and stand and call on his God, and wave his hand over the place.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "But his servants came near and spoke to him.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"My father,\" they said, \"if the prophet had asked you to do some great thing, would you not have done it? So how much more, when he says to you only, ‘Wash and be clean’?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "So Naaman went down to the Jordan and dipped himself seven times, just as Elisha had said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "His skin became clean, like the skin of a young boy.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Naaman had everything that a man could want, except one thing.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He was the commander of the army of Aram, a great man and a favourite of his king, but he had a skin disease, and no one could cure it.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "In his household there was a young girl from Israel, who had been carried off in a raid and now served Naaman’s wife.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"If only my master could meet the prophet in Samaria,\" she said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"He would heal him of his disease.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "When the king of Aram heard this, he sent Naaman off to Israel at once, with a letter and a great many gifts.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Naaman arrived with his horses and chariots at the door of Elisha’s house, and waited.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Elisha did not come out.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Instead he sent a messenger with a short message: \"Go and wash seven times in the river Jordan, and your flesh will be made new, and you will be clean.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Naaman was furious, and he turned and went away in a rage.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"I thought that he would surely come out to me,\" he said, \"and stand and call on the name of his God, and wave his hand over the place.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "It might have ended there, but Naaman had sensible servants.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "They came up to him and said, \"My father, if the prophet had told you to do some great thing, would you not have done it? How much more, then, when he says only, ‘Wash and be clean’?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "That was a question that deserved an answer, and Naaman gave it by going down to the Jordan.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "He dipped himself seven times, just as the man of God had said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "And his skin became new, like the skin of a young boy, and he was clean.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “Naaman had everything that a man could want, except one thing” and “That was a question that deserved an answer” comment on the story.",
+   "Sensory: “with his horses and chariots”, “in a rage”.",
+   "Not stated: the girl’s feelings about being taken captive. The text only says she was a captive (5:2).",
+   "Background note: “skin disease” is used for the condition the older translations call leprosy; this word covers several conditions. [Please verify.]"
+  ],
+  "questions": [
+   {
+    "id": "w02-quiz-naaman-q01",
+    "passage": "w02-quiz-naaman",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where did Elisha tell Naaman to wash?",
+    "options": [
+     {
+      "text": "In the river Jordan",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "In a bowl at his door",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "In a spring near the king’s palace",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "In the river of Samaria",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jordan"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jordan",
+       "wash"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jordan",
+       "wash"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-naaman-q02",
+    "passage": "w02-quiz-naaman",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Naaman go to Israel?",
+    "options": [
+     {
+      "text": "A young girl said a prophet there could heal him",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He wanted to see Elisha’s house",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The king of Aram wanted to buy land",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was leading his army there",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "prophet",
+       "heal"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "prophet",
+       "heal"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "prophet",
+       "heal"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-naaman-q03",
+    "passage": "w02-quiz-naaman",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why was Naaman angry at Elisha’s message?",
+    "options": [
+     {
+      "text": "He thought the Jordan was too far away",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He had not brought any gifts",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He expected Elisha to come out and make a show of healing him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He did not want to be clean",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angry",
+       "thought"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "furious",
+       "thought"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "furious",
+       "thought"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-naaman-q04",
+    "passage": "w02-quiz-naaman",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What did the servants mean by their question about doing a hard thing?",
+    "options": [
+     {
+      "text": "Washing in the river was easy, so he should do it",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Naaman should go home",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Naaman should fight the prophet",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Naaman should wait for a better prophet",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hard",
+       "easy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "great thing",
+       "Wash"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "great thing",
+       "Wash"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w02-quiz-naaman-q05",
+    "passage": "w02-quiz-naaman",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What changed Naaman’s mind about washing in the river?",
+    "options": [
+     {
+      "text": "The king’s letter",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "The young girl’s story",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "Elisha coming out to him",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "His servants’ advice that the task was easy",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "servants",
+       "spoke",
+       "dipped"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dipped"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dipped"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
