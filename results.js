@@ -5,7 +5,7 @@ import { loadTexts } from './content.js';
 import { STATEMENTS, LABEL, NOT_COVERED, applies, statusOf } from './curriculum.js';
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const TYPES = ['R', 'LI', 'CI', 'I&I', 'C&E'];
-const TRAPS = { 'word-match': 'matches a word, not the meaning', 'one-fact': 'only one small fact', opposite: 'the opposite', 'not-in-text': 'not in the text', 'true-but-irrelevant': 'in the text, but not the answer' };
+const TRAPS = { 'word-match': 'matches a word, not the meaning', 'one-fact': 'only one small fact', opposite: 'the opposite', 'not-in-text': 'not in the text', 'true-but-irrelevant': 'in the text, but not the answer' , 'wrong-tone': 'the wrong tone', 'too-extreme': 'too extreme' };
 const cell = ([ok, n] = [0, 0]) => n ? `${ok}/${n}` : '–';
 const nav = (on, w = 1) => `<p class="noprint"><a href="#/week/${w}">Back to Week ${w}</a> · ${[['results/' + w, 'Quiz results', 'results'], ['map', 'Curriculum map', 'map']].map(([h, t, k]) => k === on ? `<b>${t}</b>` : `<a href="#/${h}">${t}</a>`).join(' · ')}</p>`;
 

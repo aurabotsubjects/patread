@@ -1,0 +1,1059 @@
+[
+ {
+  "id": "w03-carmel-01",
+  "title": "Fire on Mount Carmel",
+  "genre": "narrative",
+  "scripture": [
+   "1 Kings 18:20-29"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Ahab gathered all Israel and the prophets of Baal on Mount Carmel",
+   "F2": "Elijah asked how long they would halt between two opinions, and the people said nothing",
+   "F3": "Elijah was the only prophet of the Lord left, while Baal had four hundred and fifty",
+   "F4": "Elijah proposed a test: two bulls on altars with no fire, and the God who answered with fire would be God",
+   "F5": "The prophets of Baal called on Baal from morning until noon, but there was no answer",
+   "F6": "They danced around the altar",
+   "F7": "At noon Elijah made fun of them, saying their god might be busy, away or asleep",
+   "F8": "They shouted louder until evening, but there was no voice and no answer"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "King Ahab gathered all Israel on Mount Carmel.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The prophets of Baal were there too.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Elijah stood before the people.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"How long will you halt between two opinions?\" he asked.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"If the Lord is God, follow him. If Baal is God, follow him.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The people said nothing.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"I am the only prophet of the Lord left,\" said Elijah.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"But Baal has four hundred and fifty prophets.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"Let us have a test,\" said Elijah.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Get two bulls. Each side will put one on an altar, with no fire.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"The God who answers with fire is the true God.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Good!\" said the people.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The prophets of Baal prepared their bull.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They called on Baal from morning until noon.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"O Baal, answer us!\" they cried.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "But there was no voice.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Nobody answered.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "They danced around the altar.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "At noon Elijah made fun of them.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "\"Shout louder!\" he said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "\"Maybe Baal is busy. Maybe he is away. Maybe he is asleep!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s22",
+      "text": "They shouted louder.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "They went on until the evening.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "There was no voice and no answer.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "King Ahab sent word through all Israel and gathered the people on Mount Carmel, along with the prophets of Baal.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Elijah came forward and stood before them all.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "\"How long will you halt between two opinions?\" he asked.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"If the Lord is God, follow him. But if Baal is God, then follow him.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The people did not say a word.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"I am the only prophet of the Lord left,\" said Elijah, \"but Baal has four hundred and fifty prophets.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Here is a test,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Let us have two bulls. The prophets of Baal will take one and put it on their altar, and I will take the other and put it on mine, but neither of us will light a fire.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Then you call on the name of your god, and I will call on the name of the Lord. The God who answers with fire is the true God.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"That is a good plan,\" the people answered.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "So the prophets of Baal took their bull and prepared it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "From morning until noon they called, \"O Baal, answer us!\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "But there was no voice, and nobody answered.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "All the while they danced around the altar they had made.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "At noon Elijah began to make fun of them.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"Shout louder!\" he said. \"Surely he is a god! Maybe he is thinking, or busy, or away on a journey. Maybe he is asleep and must be woken up!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "So they shouted louder, and they went on and on until the time of the evening sacrifice.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "But there was no voice, and nobody answered, and nobody paid any attention.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some days have a moment that decides everything, and on Mount Carmel that moment had arrived.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "King Ahab had sent word through all Israel, and the people had gathered on the mountain, together with the prophets of Baal.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Elijah walked out in front of them all and spoke.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "\"How long will you halt between two opinions?\" he asked.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"If the Lord is God, follow him; but if Baal is God, then follow him.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Nobody in that great crowd said a single word.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"I am the only prophet of the Lord that is left,\" said Elijah, \"but Baal has four hundred and fifty prophets.\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "It must have looked like a very unequal contest.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"Here is a test,\" he went on.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Let two bulls be given to us. The prophets of Baal may choose one and prepare it, and lay it on the wood, but put no fire under it. I will prepare the other and lay it on the wood in the same way, and put no fire under it. Then you call on the name of your god, and I will call on the name of the Lord, and the god who answers by fire, he is God.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "And all the people answered, \"It is well spoken.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "So the prophets of Baal took their bull and prepared it, and from morning until noon they called, \"O Baal, answer us!\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "There was no voice, and no one answered.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "And all the while they leaped about the altar that they had made.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "By noon Elijah was mocking them.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "\"Cry aloud!\" he said. \"He is a god, after all! Perhaps he is deep in thought, or busy, or on a journey. Perhaps he is asleep, and must be woken up!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "They shouted louder, and they went on raving until the time of the evening sacrifice.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "Still there was no voice, no answer, and no one who paid attention.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “Some days have a moment that decides everything” and “It must have looked like a very unequal contest” comment on the story (the second is hedged).",
+   "Idiom: “halt between two opinions” appears at every level in the same wording for Wednesday’s idiom question.",
+   "Restraint: the verse about the prophets of Baal cutting themselves (18:28) is left out at all levels.",
+   "Tone: Elijah’s remarks at noon (18:27) are mockery; the text calls it mocking, and the Level A line “made fun of them” says the same."
+  ],
+  "questions": [
+   {
+    "id": "w03-carmel-01-q01",
+    "passage": "w03-carmel-01",
+    "type": "LI",
+    "strands": [
+     "V6.2"
+    ],
+    "stem": "What does “halt between two opinions” mean?",
+    "options": [
+     {
+      "text": "To stop and sit down",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "To argue loudly",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To agree with both sides",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To be unable to decide between two choices",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "halt",
+       "two opinions"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "halt",
+       "two opinions"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "halt",
+       "two opinions"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-carmel-01-q02",
+    "passage": "w03-carmel-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How many prophets of Baal were there?",
+    "options": [
+     {
+      "text": "Forty-five",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Four hundred and fifty",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Only one",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Four hundred",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four hundred and fifty"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four hundred and fifty"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four hundred and fifty"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-carmel-01-q03",
+    "passage": "w03-carmel-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Elijah suggest the test with fire?",
+    "options": [
+     {
+      "text": "To show clearly which God was real",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "To cook a meal for the crowd",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To keep the prophets of Baal busy",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To warm the people up",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fire",
+       "true God",
+       "test"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fire",
+       "true God",
+       "test"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fire",
+       "test"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-carmel-01-q04",
+    "passage": "w03-carmel-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What was Elijah doing when he said Baal might be asleep?",
+    "options": [
+     {
+      "text": "Asking them for help",
+      "trap": "wrong-tone",
+      "key": "A"
+     },
+     {
+      "text": "Praying quietly for them",
+      "trap": "wrong-tone",
+      "key": "B"
+     },
+     {
+      "text": "Making fun of the prophets of Baal",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Telling them the truth about Baal’s habits",
+      "trap": "wrong-tone",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "fun"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "fun"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-carmel-01-q05",
+    "passage": "w03-carmel-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does the story show about the prophets of Baal’s calling?",
+    "options": [
+     {
+      "text": "They gave up at noon",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They stopped when Elijah spoke",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They called for hours, but nothing answered",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Baal answered them quietly",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "no voice",
+       "evening"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "no voice",
+       "nobody answered",
+       "evening"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "no voice",
+       "evening"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

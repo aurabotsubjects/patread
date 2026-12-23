@@ -1,0 +1,1480 @@
+[
+ {
+  "id": "w03-walls-01",
+  "title": "Walls of Water",
+  "genre": "poem",
+  "scripture": [
+   "Exodus 14"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The Egyptians chased behind the Israelites while the sea lay in front, and the people were frightened",
+   "F2": "Moses told the people not to be afraid because the Lord would fight for them",
+   "F3": "Moses stretched out his hand, and a strong wind blew all night",
+   "F4": "The sea parted, and the people had dry ground with walls of water on both sides",
+   "F5": "The people crossed over, and the cloud stood behind them",
+   "F6": "The water came back and the Egyptian army was gone",
+   "F7": "The people saw the Lord’s great power and trusted him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The Egyptians chased behind them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The sea lay in front.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "The people were trapped and frightened.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "They cried, \"What shall we do?\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Do not be afraid,\" said Moses.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"The Lord will fight for you.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Moses stretched his hand out wide.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "A strong wind blew all night.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The sea held its breath.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Then it parted left and right.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The sea was a road,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "and walls of water stood on either side.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The people walked through on dry ground,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "like children running home.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The cloud stood behind them,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "between them and the foe.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "The Egyptians followed after.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The water rushed back.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "The army was gone.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "The people saw the Lord’s great power.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "They trusted him and Moses.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "Their fear was over now.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The Egyptians came thundering behind them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The sea lay in front, wide and deep.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "The people stood trapped on the shore,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "and they cried out in fear.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The wind was silent, and the night was dark.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Do not be afraid,\" said Moses.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Stand still, and you will see.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The Lord will fight for you today,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "and you need only be still.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Moses stretched his hand over the water,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "and a strong east wind blew all night.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The sea held its breath,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "and the waves leaned back to listen.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The night went on, and the waves stood waiting.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Then the sea was split in two.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The sea was a road,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "a road of dry and shining ground,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "with walls of water on each side.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "The people hurried down the road,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "like children running home.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "The great cloud shifted round behind them",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "and stood between them and their foe.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s23",
+      "text": "The Egyptians drove into the sea,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "but the walls leaned in again.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "The water rushed back to its place,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "and the army was gone.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s27",
+      "text": "The people stood upon the shore.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "They saw the Lord’s great power,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s29",
+      "text": "and they put their trust in him",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "and in Moses, his servant.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The Egyptians came thundering behind them,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "wheels and hooves and shouting,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "and the sea lay wide in front,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "dark and deep and cold.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The people were trapped on the shore,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "and they cried out in terror,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Have you brought us out here to die?\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Do not be afraid,\" said Moses.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Stand still, and you will see",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "how the Lord will save you today.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The Lord will fight for you,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "and you need only be still.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Then Moses stretched his hand over the water,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "and a strong east wind began to blow.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "It blew all through the night.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The sea held its breath,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "and the waves leaned back to listen.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "At last the sea was split in two.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "The sea was a road,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "a road of dry and shining ground,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "with walls of water on each side,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "standing tall and still like watchers.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s23",
+      "text": "The people hurried down the road,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "like children running home.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "The great cloud shifted round behind them",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "and stood between them and their foe,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "dark to the Egyptians, bright to Israel.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s28",
+      "text": "The cloud was a wall as well,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s29",
+      "text": "a wall of dark for the Egyptians,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "a wall of light for Israel,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "so that all night long the two armies",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "never came near to one another.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s33",
+      "text": "The Egyptians drove into the sea,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s34",
+      "text": "but the walls leaned in again.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "The water rushed back to its place,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s36",
+      "text": "and when the morning light had come,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s37",
+      "text": "the great army was gone.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s38",
+      "text": "The people stood upon the shore",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s39",
+      "text": "and saw the Lord’s great power,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s40",
+      "text": "and the fear that had held them like a chain",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s41",
+      "text": "fell away, and they trusted him,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s42",
+      "text": "and Moses, his servant.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s43",
+      "text": "The sea lay quiet in the morning sun,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s44",
+      "text": "as if nothing had happened there.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Poem: the poem, not Scripture, carries the figurative language: metaphor “the sea was a road”, personification “the sea held its breath”, simile “like children running home”. The verses give no such comparisons.",
+   "Sensory and imagined: “the waves leaned back to listen”, “standing tall and still like watchers”, “wheels and hooves and shouting” are the poet’s pictures.",
+   "Restraint: the Egyptians’ end is stated in one line (“the army was gone”), with no detail (14:27-28).",
+   "Poem: the added stanza about the cloud as a wall is the poet’s picture of 14:19-20, which says the cloud stood between the camps so that “the one came not near the other all night”.",
+   "Same events as Monday’s and Tuesday’s texts; students already know the story, so the questions focus on how the poem is written."
+  ],
+  "questions": [
+   {
+    "id": "w03-walls-01-q01",
+    "passage": "w03-walls-01",
+    "type": "LI",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "What does the metaphor “the sea was a road” show?",
+    "options": [
+     {
+      "text": "The sea was very noisy",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The sea was far away",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The sea became a path for the people to walk on",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The sea was full of traffic",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "road"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "road",
+       "dry"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "road",
+       "dry"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-walls-01-q02",
+    "passage": "w03-walls-01",
+    "type": "LI",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "What mood do the opening lines create?",
+    "options": [
+     {
+      "text": "Peace and calm",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Fear and danger",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Joy and laughter",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Boredom and sleepiness",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trapped",
+       "frightened",
+       "cried"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trapped",
+       "cried"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trapped",
+       "cried"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-walls-01-q03",
+    "passage": "w03-walls-01",
+    "type": "C&E",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "Why does the poet say “the sea held its breath”?",
+    "options": [
+     {
+      "text": "To make the sea seem alive and waiting",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "To show the sea was cold",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To explain how the wind blew",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "To show the people were swimming",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held its breath",
+       "wind"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held its breath",
+       "wind"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held its breath",
+       "wind"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-walls-01-q04",
+    "passage": "w03-walls-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What blew all night?",
+    "options": [
+     {
+      "text": "A strong east wind",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "A cold north wind",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "A storm of sand",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The Egyptian horns",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-walls-01-q05",
+    "passage": "w03-walls-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How does the poem show that the people’s feelings changed?",
+    "options": [
+     {
+      "text": "They were calm at first and fearful at the end",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They were frightened at first and trusted the Lord at the end",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They stayed afraid all the way through",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They were angry at first and sleepy at the end",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "frightened",
+       "trust"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trust"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s38",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s39",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s42",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s43",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s44",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trust"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

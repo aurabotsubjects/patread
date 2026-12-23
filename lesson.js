@@ -16,13 +16,20 @@ const DAYS2 = {
   d4: { file: 'w02-d4', head: 'Why did they do that?', sub: 'Week 2, Thursday. We are learning to work out reasons the text does not state.', how: '<p>Ask “why?”. Find what the character did. Find what the text tells you about the situation. Choose the reason that fits both.</p><p><b>I can</b> give a reason and show the clue.<br><b>I can</b> reject a reason the text does not support.</p>', read: 'Read aloud once. Stop at each “why” question and ask for two clues before any answer is chosen. Show that a reason can be sensible and still unsupported.' },
   d5: { file: 'w02-d5', head: 'Whose inference is better supported?', sub: 'Week 2, Friday. We are learning to compare two ideas and choose the one with better evidence.', how: '<p>Read two ideas. Find the proof for each. Choose the idea with more proof in the text. Then it is quiz time.</p><p><b>I can</b> find proof for an idea.<br><b>I can</b> explain why one idea is better supported than another.</p>', read: 'Ten-minute mini-lesson. Pairs find proof for each idea, then decide. Remind students that the better idea has more proof, not a louder voice. Then start Quiz 2.' },
 };
-const DAYS = { 1: DAYS1, 2: DAYS2 };
+const DAYS3 = {
+  d1: { file: 'w03-d1', head: 'Context clues', sub: 'Week 3, Monday. We are learning to use clues in a sentence to work out a hard word.', how: '<p>Look around the word. Is there a <b>definition</b>, an <b>example</b>, a <b>contrast</b> or a <b>cause</b>? Use the clue, then check the meaning in the sentence.</p><p><b>I can</b> find the clue near a hard word.<br><b>I can</b> say what kind of clue it is.</p>', read: 'Read aloud once. Pause at each underlined word. Ask for the clue before the meaning, and name the clue type: definition, example, contrast or cause.' },
+  d2: { file: 'w03-d2', head: 'Roots and affix chains', sub: 'Week 3, Tuesday. We are learning to take long words apart, one part at a time.', how: '<p>Find the root. Take off the end. Take off the start. Say what each part means. Put the parts back and check the sentence.</p><p><b>I can</b> split a word into prefix, root and suffix.<br><b>I can</b> use the parts and the sentence together.</p>', read: 'Read aloud once. Build each target word on the board from the root outward, one affix at a time, then read the word in its sentence to check.' },
+  d3: { file: 'w03-d3', head: 'Idioms and expressions', sub: 'Week 3, Wednesday. We are learning what idioms mean and how to spot them.', how: '<p>An idiom does not mean what its words say. Ask: does this make sense word for word? If not, use the story to work out what it means.</p><p><b>I can</b> spot an idiom.<br><b>I can</b> explain what it means in plain words.</p>', read: 'Read aloud once. Stop at “halt between two opinions” and ask what the words say, then what Elijah means. Invite idioms from students’ own languages and families.' },
+  d4: { file: 'w03-d4', head: 'Similes, metaphors and personification', sub: 'Week 3, Thursday. We are learning to name figurative language in a poem and say what it shows.', how: '<p>A <b>simile</b> says one thing is <i>like</i> another. A <b>metaphor</b> says it <i>is</i> another. <b>Personification</b> gives a thing human or animal actions. Then ask: what does it show, and what is the mood?</p><p><b>I can</b> name the technique.<br><b>I can</b> explain what it shows.</p>', read: 'Read the poem aloud twice, once for the story and once for the pictures. Then take the three figures of speech one at a time: name it, say what it shows, say what mood it adds.' },
+  d5: { file: 'w03-d5', head: 'Poetry questions', sub: 'Week 3, Friday. We are learning how to answer questions about a poem.', how: '<p>Read the poem twice. Find the lines for the question. Say what the poet’s picture shows. Check every option against the lines. Then it is quiz time.</p><p><b>I can</b> find the lines that answer a question.<br><b>I can</b> explain what a poem’s picture shows.</p>', read: 'Ten-minute mini-lesson. Read the poem twice. Model one question: find the lines, say what the picture shows, then rule out each option. Then start Quiz 3.' },
+};
+const DAYS = { 1: DAYS1, 2: DAYS2, 3: DAYS3 };
 let wk = 1, day = 'd1';
 const img = (name, cls = 'pip') => `<img class="${cls}" src="${pics[name]}" alt="">`;
 let texts, level = 'A', at = 0, step = 0, evidence = true, notes = false, size = 1.6;
 const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' };
-const TRAPS = { 'word-match': 'Matches a word, not the meaning', 'one-fact': 'Only one small fact', opposite: 'The opposite', 'not-in-text': 'Not in the text', 'true-but-irrelevant': 'In the text, but not the answer' };
-const TYPES = { R: 'Retrieval', LI: 'Local inference', CI: 'Complex inference', 'I&I': 'Interpret and integrate' };
+const TRAPS = { 'word-match': 'Matches a word, not the meaning', 'one-fact': 'Only one small fact', opposite: 'The opposite', 'not-in-text': 'Not in the text', 'true-but-irrelevant': 'In the text, but not the answer' , 'wrong-tone': 'The wrong tone', 'too-extreme': 'Too extreme' };
+const TYPES = { R: 'Retrieval', LI: 'Local inference', CI: 'Complex inference', 'I&I': 'Interpret and integrate' , 'C&E': 'Critique and evaluate' };
 const STOP = /^(that|their|with|from|only|about|went|have|much|some|goliath)$/i;
 
 const slides = () => [{ kind: 'title' }, { kind: 'how' },
@@ -32,14 +39,14 @@ const slides = () => [{ kind: 'title' }, { kind: 'how' },
 function passage(t, lv, q, shown = 0) {
   const ev = q && shown >= 4 && evidence ? q.evidence[lv] : null;
   const traps = q && shown >= 5 ? q.options.filter(o => !o.correct).flatMap(o => o.text.match(/\w+/g)).filter(w => w.length > 3 && !STOP.test(w)) : [];
-  return t.levels[lv].map((p, i) => (t.headings?.[i] ? `<h3>${t.headings[i]}</h3>` : '') + '<p>' + p.map(s => {
+  return t.levels[lv].map((p, i) => (t.headings?.[i] ? `<h3>${t.headings[i]}</h3>` : '') + (t.genre === 'poem' ? '<p class="poem">' : '<p>') + p.map(s => {
     let x = s.text;
     const hit = ev?.spans.some(sp => sp.sentence === s.id);
     const marks = [...(hit ? ev.clues.map(w => [w, 'clue']) : []), ...traps.map(w => [w, 'trap'])];
     if (marks.length) x = x.replace(new RegExp(`\\b(${marks.map(m => m[0]).join('|')})\\b`, 'gi'),
       w => `<span class="${marks.find(m => m[0].toLowerCase() === w.toLowerCase())[1]}">${w}</span>`);
     return `<sup>${s.id.slice(1)}</sup>${hit ? `<mark>${x}</mark>` : x}`;
-  }).join(' ') + '</p>').join('') + (t.diagram ? `<figure>${t.diagram}<figcaption>${t.caption}</figcaption></figure>` : '');
+  }).join(t.genre === 'poem' ? '<br>' : ' ') + '</p>').join('') + (t.diagram ? `<figure>${t.diagram}<figcaption>${t.caption}</figcaption></figure>` : '');
 }
 
 function body(s) {

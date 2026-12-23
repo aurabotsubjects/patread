@@ -1,0 +1,982 @@
+[
+ {
+  "id": "w03-sea-01",
+  "title": "Between the Walls of Water",
+  "genre": "narrative",
+  "scripture": [
+   "Exodus 14:5-22"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Pharaoh changed his mind and chased Israel with six hundred chariots",
+   "F2": "The Israelites saw the army, were terrified and cried out to the Lord and to Moses",
+   "F3": "Moses told them not to be afraid, to stand still, and that the Lord would fight for them",
+   "F4": "The Lord told Moses to lift his staff and stretch his hand over the sea",
+   "F5": "The cloud moved behind Israel, bringing darkness to the Egyptians and light to Israel",
+   "F6": "Moses stretched out his hand, and a strong east wind drove the sea back all night until the ground was dry",
+   "F7": "The Israelites went through the sea with a wall of water on each side"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Pharaoh changed his mind.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He sent his army to chase Israel.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "They pursued the people, which means they chased them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Six hundred chariots rushed after them.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The Israelites saw the army coming.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They were terrified, so they cried out to the Lord.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Why did you bring us out here to die?\" they asked Moses.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Do not be afraid,\" said Moses.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Do not run away. Be still. The Lord will fight for you.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The Lord told Moses to lift up his staff, the long stick he carried.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Hold your hand over the sea,\" said the Lord.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The cloud moved behind Israel.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "It stood between them and the army.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "It was dark for the Egyptians, but it gave light to Israel.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Moses held out his hand.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "A strong east wind blew all night.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The sea was pushed back.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "There was dry ground!",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "The people walked through the sea.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "There was a wall of water on their right.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "There was a wall of water on their left.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Pharaoh changed his mind.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"What have we done?\" he said. \"We have let our workers go!\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "So he made ready his chariot and gathered his army, and he pursued the Israelites, that is, he chased after them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He took six hundred of his best chariots.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "When the Israelites looked up and saw the dust of the army behind them, they were terrified.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They were so afraid that they cried out to the Lord.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Was there no room to bury us in Egypt?\" they said to Moses.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Why did you bring us out here to die?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"Do not be afraid,\" said Moses.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Do not run away. Stand still and see how the Lord will save you today. The Lord will fight for you, and you need only be still.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Then the Lord said to Moses, \"Lift up your staff and stretch your hand over the sea.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The staff was the long wooden stick that Moses always carried.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Then the Israelites will walk through on dry ground.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The cloud that had gone ahead of Israel now moved behind them.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "It stood between the Israelites and the Egyptians.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "To the Egyptians it brought darkness, but to the Israelites it brought light.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Moses stretched out his hand over the sea.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "All night the Lord drove the water back with a strong east wind.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "By morning there was dry land.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "So the Israelites went through the middle of the sea.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "There was a wall of water on their right hand and a wall of water on their left.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "There are few sounds more alarming than an army coming up behind you, and the Israelites heard it.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Pharaoh had changed his mind about letting them go.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "\"What have we done?\" he asked his servants. \"We have let Israel leave our service!\"",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "So he made ready his chariot, gathered his army and pursued the Israelites, which is to say, he hunted them down, taking six hundred of his finest chariots with him.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The Israelites looked up and saw the dust of the Egyptians rising behind them.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They were terrified: they were so frightened that they cried out to the Lord, and then turned on Moses.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Was it because there were no graves in Egypt that you brought us here to die in the wilderness?\" they said.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Moses answered them calmly.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"Do not be afraid,\" he said. \"Do not run away, and do not give up. Stand still, and watch how the Lord will save you today. The Lord will fight for you, and you need only be still.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Then the Lord said to Moses, \"Lift up your staff, the long wooden stick that you carry, and stretch your hand over the sea, and the water will divide, so that the Israelites may go through on dry ground.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Meanwhile the pillar of cloud, which had been leading the way, moved round behind the people and stood between them and the Egyptians.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "It was a strange cloud: to the Egyptians it brought darkness, but to the Israelites it gave light.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Moses stretched out his hand over the sea.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "All night the Lord drove the water back with a strong east wind, until the ground was dry.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "So the Israelites went into the sea on dry ground.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "On their right hand rose a wall of water, and on their left hand rose another.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “There are few sounds more alarming…” and “It was a strange cloud” comment on the story.",
+   "Sensory: “the dust of the Egyptians rising” and “moved round behind” add picture to 14:9-10, 19.",
+   "Context clues planted for Monday: pursued (definition), terrified (cause), staff (example), “be still” (contrast with “run away”).",
+   "Restraint: the number of the Egyptian dead is not mentioned here; the passage ends with the crossing.",
+   "Not stated: “By morning there was dry land” (Levels A and B) joins 14:21-22; the verses say the wind blew all night."
+  ],
+  "questions": [
+   {
+    "id": "w03-sea-01-q01",
+    "passage": "w03-sea-01",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "What does “pursued” mean in this text?",
+    "options": [
+     {
+      "text": "Welcomed",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Chased",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Escaped from",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Waited for",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pursued",
+       "chase"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pursued",
+       "chase"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pursued"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-01-q02",
+    "passage": "w03-sea-01",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "Why did the Israelites cry out to the Lord?",
+    "options": [
+     {
+      "text": "They were very proud",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They were very hungry",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They were very tired",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They were very frightened",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified",
+       "afraid"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified",
+       "frightened"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-01-q03",
+    "passage": "w03-sea-01",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "What was a staff?",
+    "options": [
+     {
+      "text": "A flag that Israel followed",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "A sword that Moses held",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "A tent that Moses slept in",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "A long wooden stick that Moses carried",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "staff",
+       "stick"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "staff",
+       "stick"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "staff",
+       "stick"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-01-q04",
+    "passage": "w03-sea-01",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "V6.1"
+    ],
+    "stem": "What did Moses mean by “be still”?",
+    "options": [
+     {
+      "text": "Stop and eat",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Stay calm and do not run away",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Stand and fight",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Be quiet and go to sleep",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "still",
+       "run away"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "still",
+       "run away"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "still",
+       "run away"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-01-q05",
+    "passage": "w03-sea-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How did the cloud help Israel?",
+    "options": [
+     {
+      "text": "It carried the people over the sea",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It gave the people food",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It led the army away",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "It kept the army back by giving light to Israel and darkness to the Egyptians",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cloud",
+       "light"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cloud",
+       "darkness",
+       "light"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cloud",
+       "darkness",
+       "light"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

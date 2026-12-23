@@ -1,0 +1,958 @@
+[
+ {
+  "id": "w03-sea-02",
+  "title": "The Sea Closes",
+  "genre": "narrative",
+  "scripture": [
+   "Exodus 14:23-31"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The Egyptians chased Israel into the sea with horses, chariots and horsemen",
+   "F2": "Early in the morning the Lord threw the Egyptian army into disorder",
+   "F3": "The wheels of the chariots stuck so that they could hardly drive",
+   "F4": "The Egyptians said they must flee because the Lord was fighting for Israel",
+   "F5": "The Lord told Moses to stretch out his hand, and the water returned over the army",
+   "F6": "Not one of the Egyptian army was left",
+   "F7": "The Israelites had walked through on dry ground, unharmed, with a wall of water on each side",
+   "F8": "The people saw the Lord’s great power and trusted him and Moses"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The Egyptians rushed into the sea after Israel.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "They had horses, chariots and horsemen.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Early in the morning the Lord looked at the army.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The army fell into disorder.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Everyone was mixed up. Nothing was in its right place.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The wheels of the chariots stuck.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "It was hard to drive.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Let us run away from Israel!\" cried the Egyptians.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"The Lord is fighting for them!\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The Lord said to Moses, \"Stretch out your hand over the sea.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Moses did, and the water returned.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "It came back to where it had been.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "It flowed over the chariots and horsemen.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Not one of the army was left.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "But the Israelites had walked through the sea on dry ground.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "They were unharmed. They were not hurt at all.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "There was a wall of water on each side.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "The people saw how great the Lord’s power was.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "They trusted him, and they trusted Moses.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The Egyptians went after Israel into the sea, every one of Pharaoh’s horses, chariots and horsemen.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Early in the morning the Lord looked down on the Egyptian army and threw it into disorder.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "There was confusion everywhere, and nothing was where it should be.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The wheels of their chariots stuck, so that they could hardly drive.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Let us flee from the Israelites!\" cried the Egyptians.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"The Lord is fighting for them against us!\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Then the Lord said to Moses, \"Stretch out your hand over the sea, so that the water may flow back over the Egyptians.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Moses stretched out his hand, and at daybreak the sea returned to its place, coming back where it had been.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The water flowed back and covered the chariots and horsemen, the whole army of Pharaoh that had followed Israel.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Not one of them was left.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "But the Israelites had walked through on dry ground, with a wall of water on their right and a wall of water on their left.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "They had come through unharmed, without a scratch.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "When the people saw the great power of the Lord against the Egyptians, they feared the Lord and put their trust in him and in his servant Moses.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It is one thing to follow a road, and another to find that the road is closing behind you.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The Egyptians had plunged into the sea after Israel, every one of Pharaoh’s horses, chariots and horsemen.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Then, in the early morning, the Lord looked down on the Egyptian army and threw it into disorder.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Nothing was where it should be, and the ranks that had been so orderly a moment before were mixed together in confusion.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The wheels of their chariots stuck fast, so that they could hardly drive.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Let us flee from the Israelites!\" the Egyptians cried.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"The Lord is fighting for them against us!\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then the Lord said to Moses, \"Stretch out your hand over the sea, so that the water may flow back over the Egyptians, over their chariots and their horsemen.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Moses stretched out his hand, and as day broke the sea returned to its place, coming back to where it had been before.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The Egyptians were running toward it, but the water flowed back and covered the chariots and horsemen, the whole army of Pharaoh that had followed Israel into the sea.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Not one of them was left.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Over the sea where the army had been there was a great stillness, and the only sound was the water settling back into its bed.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Yet the Israelites had gone through the middle of the sea on dry ground, with a wall of water on their right hand and a wall of water on their left.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They had come through unharmed, without so much as a scratch.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The people saw the great power that the Lord had used against the Egyptians, and they feared the Lord, and they put their trust in him and in his servant Moses.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “It is one thing to follow a road…” comments on the story.",
+   "Restraint: the verses say the Egyptians were thrown into the sea and not one survived; the passage states this once and gives no detail (14:27-28).",
+   "Words with parts for Tuesday: disorder (dis- + order), unharmed (un- + harm + -ed), returned (re- + turn + -ed).",
+   "Not stated: that the Egyptians “were running toward” the sea is from 14:27 (“the Egyptians fled against it”)."
+  ],
+  "questions": [
+   {
+    "id": "w03-sea-02-q01",
+    "passage": "w03-sea-02",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "V6.1"
+    ],
+    "stem": "What does “disorder” mean in this text?",
+    "options": [
+     {
+      "text": "A large and shiny army",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "A strong, tidy line",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Confusion, with nothing in its right place",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "A loud shout",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disorder",
+       "mixed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disorder",
+       "confusion"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disorder",
+       "confusion",
+       "mixed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-02-q02",
+    "passage": "w03-sea-02",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "V6.1"
+    ],
+    "stem": "What does “unharmed” mean about the Israelites?",
+    "options": [
+     {
+      "text": "They were not able to walk",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They were not hurt",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They were not brave",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They were not fed",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "unharmed",
+       "hurt"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "unharmed",
+       "scratch"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "unharmed",
+       "scratch"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-02-q03",
+    "passage": "w03-sea-02",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "What happened when the sea “returned” to its place?",
+    "options": [
+     {
+      "text": "The sea moved to a new place",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The sea turned to dry land",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The sea became deeper",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The water came back to where it had been",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "returned",
+       "came back"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "returned",
+       "coming back"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "returned",
+       "coming back"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-02-q04",
+    "passage": "w03-sea-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the Egyptians say they must flee?",
+    "options": [
+     {
+      "text": "They had run out of food",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They saw the Lord was fighting for Israel",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They could not find Pharaoh",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They thought Israel’s army was bigger",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "run away",
+       "fighting"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "flee",
+       "fighting"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "flee",
+       "fighting"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-sea-02-q05",
+    "passage": "w03-sea-02",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the Israelites trust the Lord and Moses at the end?",
+    "options": [
+     {
+      "text": "Pharaoh had asked them to come back",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Moses gave them a feast",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They had seen what the Lord did to the Egyptians at the sea",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The cloud told them to",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "power",
+       "trust"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "power",
+       "trust",
+       "feared"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "power",
+       "trust",
+       "feared"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

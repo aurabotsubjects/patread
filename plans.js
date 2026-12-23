@@ -2,8 +2,8 @@
 // Laid out for showing to ERO (Education Review Office). The layout is not approved or endorsed by ERO.
 import { loadTexts } from './content.js';
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const TYPES = { R: 'Retrieval', LI: 'Local inference', CI: 'Complex inference', 'I&I': 'Interpret and integrate' };
-const TRAP = { 'word-match': 'matches a word, not the meaning', 'one-fact': 'only one small fact', opposite: 'the opposite', 'not-in-text': 'not in the text', 'true-but-irrelevant': 'in the text, but not the answer' };
+const TYPES = { R: 'Retrieval', LI: 'Local inference', CI: 'Complex inference', 'I&I': 'Interpret and integrate' , 'C&E': 'Critique and evaluate' };
+const TRAP = { 'word-match': 'matches a word, not the meaning', 'one-fact': 'only one small fact', opposite: 'the opposite', 'not-in-text': 'not in the text', 'true-but-irrelevant': 'in the text, but not the answer' , 'wrong-tone': 'the wrong tone', 'too-extreme': 'too extreme' };
 const ROUTINE = (w, m, g, i) => `0–5 Word work: ${w}. 5–15 Model: ${m}. 15–30 Guided practice: ${g}. 30–40 Independent: ${i}. 40–45 Evidence review: each answer with its highlight and the trap in the wrong options.`;
 const COMMON = { // shared lines, with the day's own support and extension added below
   ell: 'English language learners: read the passage aloud once, let pairs talk in any language before answering, then answer in English.',
@@ -155,7 +155,79 @@ const DAYS2 = {
     whanau: 'Invite students to share how families weigh different views when they decide something together.',
     scripture: 'Passage: Daniel 6:19–28. The families of the accusers and what the lions did to them (6:24) are left out at all levels. Only the order to put the accusers in the den is kept.' },
 };
-export const DAYS = { 1: DAYS1, 2: DAYS2 };
+const DAYS3 = {
+  d1: { title: 'Context clues', file: 'w03-d1', link: 'V5.1 (infers word meanings from context and morphemes), V6.1 (works out challenging words independently). Quiz: vocabulary-in-context items tagged V5.1 and V6.1.',
+    li: 'We are learning to use clues in a sentence to work out a hard word.', sc: ['I can find the clue near a hard word.', 'I can say what kind of clue it is.', 'I can check the meaning in the sentence.'],
+    prior: 'Week 2: inference with a clue and what I know.', vocab: 'pursued (definition clue); terrified (cause clue); staff (example clue); “be still” (contrast clue).',
+    seq: ROUTINE('pursued, terrified, staff', 'question 1, “pursued”, naming the clue type', 'pairs answer questions 2–3', 'questions 4–5 on paper, naming the clue type for each'),
+    glance: 'Skill: working out word meanings from context clues. PAT type: Local inference on word meaning. Why it matters: PAT Pānui asks what a word means in context, and the sentence nearly always holds the clue.',
+    script: ['Put question 1 on screen. Say: “I look around the word pursued. The sentence says: they pursued the people, which means they chased them. That is a definition clue.”', 'Say: “For terrified I find a cause clue. They were terrified, so they cried out. People cry out when they are very afraid.”', 'Say: “For staff I find an example. The text names it: the long stick he carried.”', 'Say: “For be still I use a contrast. Do not run away. Be still. The opposite of running is staying calm.”', 'Say: “Last, I put my meaning in the sentence and read it again. Does it fit?”'],
+    errors: [['Choosing a meaning from the word’s common use (for example “staff” as workers)', 'Say: “Does that meaning fit this sentence about Moses?”'], ['Giving a meaning with no clue from the text', 'Say: “Point to the clue.”'], ['Not rereading the sentence with their meaning in it', 'Say: “Read it again with your meaning. Does it still work?”']],
+    talk: ['What helped you most: the definition, the example, the contrast or the cause?', 'Which word did you already know in another language? How did that help?'],
+    quick: ['Which words around it are your clue?', 'What kind of clue is it?'],
+    tick: 'V5.1 and V6.1 by quiz and observation. Tick by observation when a student names the clue and checks the meaning in the sentence, on two days.',
+    afl: 'Listen for “the clue is…”. Notice who gives a meaning without pointing to one.', evidence: 'Paper answers to questions 4–5 with the clue type named.',
+    support: 'Underline the clue for them and ask what it tells them.', extension: 'Find a word in the text with no clue and say what a writer could add to give it one.',
+    whanau: 'Invite students to share a word from home languages that means “very afraid” or “chased”.',
+    scripture: 'Passage: Exodus 14:5–22. The six hundred chosen chariots are in 14:7. The cloud (14:19–20) and the wind (14:21) are in the text. The staff is the same staff that Moses carries elsewhere in Exodus.' },
+  d2: { title: 'Roots and affix chains', file: 'w03-d2', link: 'V6.1 (works out challenging words independently from context and morphemes). Quiz: vocabulary items tagged V5.1 and V6.1.',
+    li: 'We are learning to take long words apart, one part at a time.', sc: ['I can split a word into prefix, root and suffix.', 'I can use the parts and the sentence together.'],
+    prior: 'Monday: context clues. Today the parts of the word give a second clue.', vocab: 'disorder (dis- + order); unharmed (un- + harm + -ed); returned (re- + turn + -ed).',
+    seq: ROUTINE('disorder, unharmed, returned, split into parts', 'question 2, “unharmed”', 'pairs answer questions 1 and 3', 'questions 4–5 on paper, then split three words from the board'),
+    glance: 'Skill: using word parts and context together. PAT type: Local inference on word meaning. Why it matters: long words are often built from familiar parts, and context decides which meaning of a part applies.',
+    script: ['Write unharmed on the board. Say: “Root first: harm. Then the end: -ed. Then the start: un-, meaning not. So not hurt.”', 'Say: “Now the sentence. They had come through unharmed, without a scratch. That fits.”', 'Write disorder. Say: “dis- here means the opposite of, and order is arranged properly. Disorder is things not arranged. The sentence says nothing was where it should be.”', 'Write returned. Say: “re- can mean again or back. Here the sea came back to its place. So back.”'],
+    errors: [['Always giving the same meaning for a prefix', 'Say: “Check the sentence. Does re- mean again or back here?”'], ['Splitting a word that is not built from parts (for example dismayed)', 'Say: “Cover the prefix. Is what is left a word?”'], ['Giving the parts but not the meaning of the whole word', 'Say: “Put the parts together and say it in a sentence.”']],
+    talk: ['Which parts do you know from other languages? What do they do?', 'Why did the writer use unharmed and not safe? What does each word show?'],
+    quick: ['What are the parts of this word?', 'Does your meaning fit the sentence?'],
+    tick: 'V6.1 by quiz and observation. Tick by observation when a student splits a word, gives a meaning and checks it in the sentence, on two days.',
+    afl: 'Listen for “the root is…”. Watch for students who split a word and stop.', evidence: 'The three words split on paper and the meaning for question 5.',
+    support: 'Give a prefix and suffix card. Work on one word at a time.', extension: 'Make a chain from one root, for example turn, return, returned, and say how each part changes the meaning.',
+    whanau: 'Invite students to share how prefixes work in te reo Māori, for example whaka-, and in other home languages.',
+    scripture: 'Passage: Exodus 14:23–31. The text states once, without detail, that none of the army survived (14:28).' },
+  d3: { title: 'Idioms and expressions', file: 'w03-d3', link: 'V6.2 (identifies idioms and expressions from own and others’ cultures), IC6.1 (connects texts to knowledge, experiences and cultural understanding). Observation.',
+    li: 'We are learning what idioms mean and how to spot them.', sc: ['I can spot an idiom.', 'I can explain what it means in plain words.'],
+    prior: 'Monday and Tuesday: using clues and parts. An idiom is a phrase the parts cannot explain.', vocab: 'halt between two opinions; prophets; altar.',
+    seq: ROUTINE('halt, opinions, altar', 'question 1, “halt between two opinions”', 'pairs answer questions 2–3', 'questions 4–5 on paper, then each student writes one idiom they know and what it means'),
+    glance: 'Skill: understanding idioms. PAT type: Local inference. Why it matters: PAT texts use expressions that do not mean what the words say, and students from many languages meet different ones.',
+    script: ['Put question 1 on screen. Say: “Halt means stop. Opinions are ideas. Halt between two opinions does not make sense word for word.”', 'Say: “So I check the story. Elijah says: if the Lord is God, follow him; if Baal is God, follow him. The people said nothing.”', 'Say: “They had two choices and had not chosen. Halt between two opinions means unable to decide.”', 'Ask students for idioms from home and what they mean. Say: “Every language has them.”'],
+    errors: [['Reading the idiom word for word', 'Say: “Does that make sense in the story?”'], ['Guessing without looking at what the people did', 'Say: “What did the people do after Elijah spoke?”'], ['Treating Elijah’s mocking as a kind suggestion', 'Say: “Read his words. What is his tone?”']],
+    talk: ['Which idiom from home or school can you explain to the class?', 'Why might Elijah mock the prophets of Baal? What does the text say about how they responded?'],
+    quick: ['Does the idiom make sense word for word?', 'What does the story tell you it means?'],
+    tick: 'V6.2 and IC6.1 by observation, and by the idiom question on Quiz 3. Tick by observation when a student identifies an idiom and explains it, including one from another language.',
+    afl: 'Listen for “it does not mean…, it means…”. Notice who offers an idiom from home.', evidence: 'Each student’s idiom and meaning, and answers to questions 4–5.',
+    support: 'Give a card of common idioms with pictures. Match the idiom to its meaning.', extension: 'Write a short story that uses an idiom, then a version without it.',
+    whanau: 'Invite students to teach the class an idiom or proverb from their families, including whakataukī, and explain what it means.',
+    scripture: 'Passage: 1 Kings 18:20–29. The phrase “halt between two opinions” comes from the King James Version, which is public domain. Modern translations say “waver”. The prophets’ self-injury (18:28) is left out at all levels.' },
+  d4: { title: 'Similes, metaphors and personification', file: 'w03-d4', link: 'TF5.2 (explores literal and figurative language and how it creates mood or meaning). Quiz: figurative-language items tagged TF5.2.',
+    li: 'We are learning to name figurative language in a poem and say what it shows.', sc: ['I can name a simile, a metaphor and personification.', 'I can explain what each one shows.'],
+    prior: 'Wednesday: words that do not mean what they say.', vocab: 'simile; metaphor; personification; mood.',
+    seq: ROUTINE('simile, metaphor, personification', 'question 1, “like twelve brothers”', 'pairs answer questions 2–3', 'questions 4–5 on paper, then write one simile of their own about the fire'),
+    glance: 'Skill: naming and explaining figurative language. PAT type: Local inference and critique-and-evaluate. Why it matters: poems in PAT use images, and questions ask what they show or how they make the reader feel.',
+    script: ['Read the poem twice. Say: “First for the story, then for the pictures.”', 'Put question 1 on screen. Say: “Like means this is a simile. Twelve stones are compared to twelve brothers. What do brothers have in common? They belong together.”', 'Say: “The sky was a held breath. No like, so a metaphor. A held breath is when you wait. So everyone was tense.”', 'Say: “The fire licked up the water. Only animals lick. This is personification. It makes the fire seem alive and hungry.”', 'Say: “For each, I name it, say what it shows, and say the mood it makes.”'],
+    errors: [['Naming the technique but not saying what it shows', 'Say: “It is a metaphor. So what does it tell us?”'], ['Confusing simile and metaphor', 'Say: “Does the line say like or as? Then it is a simile.”'], ['Treating a figure of speech as a real event', 'Say: “Did the sky really hold its breath? What is the poet showing us?”']],
+    talk: ['Which line made the strongest picture for you? What was it, and why?', 'What figures of speech do you hear in songs or stories from home?'],
+    quick: ['What is the technique?', 'What does it show, and what mood does it make?'],
+    tick: 'TF5.2 by quiz and observation. Tick by observation when a student names a technique and explains its effect, on two days.',
+    afl: 'Listen for “it shows…” after the name. Note who stops at the name.', evidence: 'Written explanations for questions 4–5 and the student’s own simile.',
+    support: 'Give a three-column chart: line, technique, what it shows.', extension: 'Rewrite one stanza without figurative language and say what is lost.',
+    whanau: 'Invite students to share a proverb, song line or story phrase from home that uses a picture to say something.',
+    scripture: 'Passage: 1 Kings 18:30–39. The simile, metaphor and personification are the poet’s. The verses say the fire “licked up” the water (18:38). The twelve stones are from 18:31 and the water poured three times is from 18:33–35.' },
+  d5: { title: 'Poetry questions', file: 'w03-d5', link: 'TF5.2, CS5.3 (draws supported conclusions). Evidence: Quiz 3, tagged with vocabulary, text-form and comprehension statements.',
+    li: 'We are learning how to answer questions about a poem.', sc: ['I can find the lines that answer a question.', 'I can explain what a poem’s picture shows.'],
+    prior: 'Monday to Thursday: clues, parts, idioms and figurative language.', vocab: 'stanza; mood; metaphor.',
+    seq: 'Friday exception. 0–5 Settle and join. 5–10 Mini-lesson: read the poem twice, then answer questions 1 and 3 together. 10–40 Quiz 3 (20 questions, QR join). 40–45 Wrap-up. The evidence review is the first 10 minutes of next Monday, built from the three most-missed questions.',
+    glance: 'Skill: answering questions about poems. PAT type: Local inference, complex inference and critique-and-evaluate. Why it matters: poems in PAT are short, and each line often carries a picture that a question asks about.',
+    script: ['Read “Walls of Water” twice. Say: “Poems are short, so every line matters.”', 'Put question 1 on screen. Say: “The sea was a road. I find that line. A road is something you walk on. So the sea became a path.”', 'Put question 3 on screen. Say: “The sea held its breath. Seas do not breathe. So this is personification. It makes the sea seem alive and waiting.”', 'Say: “For every question I find the lines, say what the picture shows, then check each option against the lines.”'],
+    errors: [['Choosing an option because it sounds poetic', 'Say: “Find the line that supports it.”'], ['Reading the whole poem for a question about one stanza', 'Say: “Which stanza is the question about?”'], ['Giving a feeling from their own life rather than the poem', 'Say: “What does the poem say or show?”']],
+    talk: ['Which figure of speech in the poem do you like best, and why?', 'The poem ends with the people trusting the Lord. How does the poem show the change from fear?'],
+    quick: ['Which lines is the question about?', 'What does the picture show?'],
+    tick: 'TF5.2 and CS5.3 by quiz and observation.',
+    afl: 'Listen for “the lines say…”. Note who answers from memory of the story rather than the poem.', evidence: 'The mini-lesson answers and Quiz 3 results saved to the class folder.',
+    support: 'Cover all but the question’s stanza. Use a line-number strip.', extension: 'Write a question about a poem that needs two stanzas to answer.',
+    whanau: 'Invite students to share a favourite poem, waiata or song from home.',
+    scripture: 'Passage: Exodus 14. The poem is original. The metaphor, simile and personification are the poet’s. The Egyptians’ end is stated once, without detail.' },
+};
+export const DAYS = { 1: DAYS1, 2: DAYS2, 3: DAYS3 };
 
 const sentences = (t, l) => t.levels[l].flat();
 function proof(t, q, l) {

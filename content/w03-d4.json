@@ -1,0 +1,1546 @@
+[
+ {
+  "id": "w03-fire-01",
+  "title": "The Fire Fell",
+  "genre": "poem",
+  "scripture": [
+   "1 Kings 18:30-39"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Elijah called the people near and mended the broken altar of the Lord",
+   "F2": "He took twelve stones, one for each tribe of Israel",
+   "F3": "He dug a trench round the altar, and laid the wood and the bull on it",
+   "F4": "Water was poured three times over the offering and the wood, until the trench was full",
+   "F5": "At the time of the evening sacrifice Elijah prayed that all would know the Lord was God",
+   "F6": "Fire fell and burned up the offering, the wood, the stones and the dust, and licked up the water in the trench",
+   "F7": "The people fell on their faces and said, \"The Lord, he is God!\""
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The altar of the Lord lay broken.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Elijah called, \"Come near!\"",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He built it up with careful hands",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "while all the folk drew near.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He took twelve stones, one for each tribe.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They stood like twelve brothers in a row.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He dug a trench around the altar",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "and set the wood below.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "He laid the bull upon the wood.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Pour water!\" Elijah said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They poured it once, they poured it twice,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "they poured it a third time too,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "till the water filled the trench",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "and soaked the wood right through.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The evening hour was coming.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The sky was a held breath.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Elijah prayed, \"Lord, answer me,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "so all may know you are God.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "Then fire fell down from heaven!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "It burned the bull and wood.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "It burned the stones and dust.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "The fire licked up the water,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "and the trench was dry.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s24",
+      "text": "The people fell upon their faces.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "\"The Lord, he is God!\" they said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "\"The Lord, he is God!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The altar of the Lord lay broken,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "its stones were scattered round.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Elijah called the people near",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "and mended it with his own hands.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He gathered twelve stones from the ground,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "one for each tribe of Israel,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "and they stood like twelve brothers in a row,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "the sons of Jacob, side by side.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "He dug a trench around the altar,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "he heaped the wood up high,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "he cut the bull and laid it down,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "and all the crowd stood by.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"Fill four jars with water,\" he said,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"and pour it on the wood!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "They poured it once, they poured it twice,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "they poured it a third time too,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "till water ran around the stones",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "and filled the trench right through.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "The evening hour came slowly.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "The sky was a held breath.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "Elijah stepped up to the altar",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "and prayed, \"Lord God, hear me,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "so that this people will know",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "that you are God indeed.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "Then down came fire from heaven!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "It burned the bull and the wood,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "it burned the stones and the dust,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "and the fire licked up the water",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s29",
+      "text": "that filled the trench below.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s30",
+      "text": "The people fell on their faces.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "\"The Lord, he is God!\" they cried.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "\"The Lord, he is God!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The altar of the Lord lay broken,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "its stones tumbled and torn,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "and Elijah said to the watching crowd,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Come close to me,\" and mended it by hand.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then he gathered twelve stones from the ground,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "one for every tribe of Israel,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "and they stood like twelve brothers in a row,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "the sons of Jacob, shoulder to shoulder.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "He dug a trench around the altar,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "wide enough to sow with seed,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "and he piled the wood, and cut the bull,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "and laid it on the wood, and waited.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"Fill four jars with water,\" he said,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"and pour it on the offering and the wood!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "They poured it once, and they poured it twice,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "and they poured it a third time too,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "till the water ran down round the altar",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "and filled the trench to the brim.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "No spark could live in that drenched wood.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "No flame could have crept in.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "The evening hour crept slowly in.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "The sky was a held breath,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "the crowd was a held breath,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "and Elijah came forward and prayed:",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "\"Lord, God of Abraham, Isaac and Israel,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "let it be known this day that you are God,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "and that I have done all this at your word.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s28",
+      "text": "Then, from the silence, fire fell!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s29",
+      "text": "It burned the bull and the wood,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "it burned the stones and the dust,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "and the fire licked up the water",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "that lay in the trench below.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s33",
+      "text": "and nothing was left but blackened stone.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s34",
+      "text": "No one spoke, and no one moved.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "The smoke rose slowly, grey and thin,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s36",
+      "text": "above the place where the altar stood.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s37",
+      "text": "The people stared, and then they fell,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s38",
+      "text": "each one, upon his face.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s39",
+      "text": "\"The Lord, he is God!\" they cried.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s40",
+      "text": "\"The Lord, he is God!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “No spark could live in that drenched wood” comments on why the soaking matters; the verses do not say why Elijah did it.",
+   "Figurative language added by the poet: simile “like twelve brothers”, metaphor “the sky was a held breath”, personification “the fire licked up the water”. The verses (18:38) say the fire “licked up” the water; the figures of speech are the poet’s.",
+   "Sensory: “crept slowly in”, “shoulder to shoulder”.",
+   "Poem: the added lines about the smoke, the silence and the blackened stone are the poet’s imagery. 18:38 lists what the fire burned up.",
+   "Variant note: the “four jars” and the three pourings are from 18:33-34; the amount of water is not stated."
+  ],
+  "questions": [
+   {
+    "id": "w03-fire-01-q01",
+    "passage": "w03-fire-01",
+    "type": "LI",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "What does the simile “like twelve brothers” suggest about the stones?",
+    "options": [
+     {
+      "text": "They were all the same size",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They belonged together as one family",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They were very heavy",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "They were arguing with each other",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "twelve brothers",
+       "twelve stones"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "twelve brothers",
+       "twelve stones"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "twelve brothers",
+       "twelve stones"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-fire-01-q02",
+    "passage": "w03-fire-01",
+    "type": "LI",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "What does the metaphor “the sky was a held breath” show?",
+    "options": [
+     {
+      "text": "The people were asleep",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The sky was empty and clear",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "It was a windy evening",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Everyone was waiting tensely",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held breath",
+       "evening"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held breath",
+       "evening"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "held breath",
+       "evening"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-fire-01-q03",
+    "passage": "w03-fire-01",
+    "type": "C&E",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "Why does the poet say “the fire licked up the water”?",
+    "options": [
+     {
+      "text": "To explain how animals drink",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To make the fire seem alive and hungry",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To show the water was dirty",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To show the fire was small",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "licked"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "licked"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "licked"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-fire-01-q04",
+    "passage": "w03-fire-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How many stones did Elijah take?",
+    "options": [
+     {
+      "text": "Three",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Seven",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Four",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Twelve",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "twelve"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "twelve"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "twelve"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-fire-01-q05",
+    "passage": "w03-fire-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How does the poem show that the Lord’s answer was unmistakable?",
+    "options": [
+     {
+      "text": "The wood caught fire from a spark",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The people lit torches",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The fire burned everything, even the water",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Elijah lit the fire himself",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "licked",
+       "burned",
+       "water"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "licked",
+       "burned",
+       "water"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "licked",
+       "burned",
+       "water"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

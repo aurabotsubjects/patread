@@ -1,0 +1,5437 @@
+[
+ {
+  "id": "w03-quiz-ravens",
+  "title": "The Ravens at the Brook",
+  "genre": "poem",
+  "scripture": [
+   "1 Kings 17:1-6"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Elijah told King Ahab that no rain or dew would fall until he said so",
+   "F2": "The Lord told Elijah to go east and hide by the brook Cherith",
+   "F3": "Elijah would drink from the brook",
+   "F4": "The Lord told the ravens to bring him food there",
+   "F5": "Elijah did as the Lord said and stayed by the brook",
+   "F6": "The ravens brought bread and meat every morning and every evening"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Elijah spoke to King Ahab.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"No rain will fall,\" he said.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"No dew will wet the ground",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "until I say the word.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then the Lord spoke to Elijah.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Go east,\" he said, \"and hide.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Hide by the brook called Cherith,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "east of the Jordan’s side.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"You will drink from the brook.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "I have told the ravens to come.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They will bring you food.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Elijah did just as he was told.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He went and stayed by the brook.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The brook sang as it ran along,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "and Elijah sat and looked.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Morning came, and ravens came",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "with bread and meat to eat.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "Evening came, and ravens came",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "with more to eat.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "Elijah drank from the cool, clear brook.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "The brook sang all day long.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Elijah went to King Ahab.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"There will be no rain,\" he said,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"and not a drop of dew,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "until I give the word.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then the Lord said to Elijah,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Leave this place, and hide.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Go east, and find the brook called Cherith,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "east of the Jordan’s side.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"You will drink from the brook.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "And I have told the ravens",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "to feed you there each day.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "It was a quiet place, a hidden place,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "with water running over stones.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "No one would find him there,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "and he was not alone.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Elijah did just as the Lord said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "He went and stayed beside the brook,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "and the brook sang as it hurried by,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "over its stones, all the way.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "Each morning, the ravens came,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "black wings against the sky,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "with bread and meat in their beaks,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "and they laid it down and left.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s24",
+      "text": "And each evening, the ravens came again",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "with bread and meat once more.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "Elijah ate his fill,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "and drank from the cool, clear brook.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s28",
+      "text": "So the days went by,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s29",
+      "text": "one after another,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "with the brook to drink from",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "and the ravens every dawn,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "and the Lord kept his word.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Elijah walked into the palace of King Ahab,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "and he spoke without a bow:",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"There will be no dew, and no rain,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "for years, unless I say so.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then the word of the Lord came to him:",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Leave this place, and turn toward the east,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "and hide by the brook called Cherith,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "east of the Jordan’s flowing side.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"You will drink from the brook,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "and I have told the ravens",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "that they must feed you there.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "It was a hidden place, a quiet place,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "with water running over stones,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "and no one from the palace",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "would think to look for him there.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Now Elijah might have wondered",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "how ravens, of all the birds,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "could ever be trusted with a meal.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "But he did just as the Lord had said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "He went, and stayed beside the brook,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "and the brook sang as it hurried by,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "over its stones, all the way.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s23",
+      "text": "Each morning, the ravens came,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "black wings against the sky,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "with bread and meat in their beaks,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "and they laid it down and left.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "And each evening, they came again,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "with bread and meat once more.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "So Elijah ate his fill,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "and drank from the cool, clear brook,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "and waited for the word of the Lord",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "in a place the king did not know.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s33",
+      "text": "The days went by like beads on a string,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s34",
+      "text": "and each day was the same:",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "the water, the wings, the bread and the meat,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s36",
+      "text": "and the Lord who kept his word.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s37",
+      "text": "And the brook, the brook, it never tired,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s38",
+      "text": "but sang its quiet song,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s39",
+      "text": "as if it too were glad to serve",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s40",
+      "text": "the Lord who sent it on its way,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s41",
+      "text": "and Elijah listened as he ate.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Poem: the poem carries the figurative language. “The brook sang” is the poet’s personification; 17:5-6 say only that he stayed by the brook and drank from it.",
+   "Hedged: “Elijah might have wondered how ravens… could ever be trusted” is not stated.",
+   "Not stated: that Elijah hid because the king might be angry. 17:3 says “hide yourself”; the question asks for an inference.",
+   "Poem: the lines about the quiet hidden place, the days going by “like beads on a string” and the brook that “never tired” are the poet’s imagery, not stated in the verses.",
+   "Detail: “east of the Jordan” is from 17:3-5 (the brook Cherith “before the Jordan”). [Please verify the location wording.]"
+  ],
+  "questions": [
+   {
+    "id": "w03-quiz-ravens-q01",
+    "passage": "w03-quiz-ravens",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where did the Lord tell Elijah to hide?",
+    "options": [
+     {
+      "text": "By the river Jordan",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "In a cave",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "By the brook Cherith",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "In the king’s palace",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Cherith",
+       "brook"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Cherith",
+       "brook"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Cherith",
+       "brook"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-ravens-q02",
+    "passage": "w03-quiz-ravens",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the Lord tell Elijah to hide?",
+    "options": [
+     {
+      "text": "The brook was about to dry up",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Elijah had told Ahab the rain would stop, and the king might be angry",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Elijah was lost in the desert",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The ravens needed a nest",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hide",
+       "dew"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hide",
+       "no rain",
+       "dew"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hide",
+       "no rain",
+       "dew"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-ravens-q03",
+    "passage": "w03-quiz-ravens",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does it show that the ravens came every morning and evening?",
+    "options": [
+     {
+      "text": "Elijah was very hungry",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The ravens were lonely",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The Lord provided for Elijah every day",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The brook was dry",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Each morning",
+       "morning",
+       "evening",
+       "each evening"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Each morning",
+       "morning",
+       "evening",
+       "each evening"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-ravens-q04",
+    "passage": "w03-quiz-ravens",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What can you tell about how Elijah responded to the Lord’s word?",
+    "options": [
+     {
+      "text": "He trusted it and did as he was told",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He argued and then left",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He ignored the instructions",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He asked the ravens for money",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "did just as",
+       "as he was told",
+       "stayed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "did just as",
+       "stayed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s37",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s38",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s39",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "did just as",
+       "stayed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-ravens-q05",
+    "passage": "w03-quiz-ravens",
+    "type": "C&E",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "Why does the poet say “the brook sang”?",
+    "options": [
+     {
+      "text": "To show the brook was noisy and annoying",
+      "trap": "wrong-tone",
+      "key": "A"
+     },
+     {
+      "text": "To make the water seem alive and cheerful",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To show that Elijah was singing",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To tell us birds were singing",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sang"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sang"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s37",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s38",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s39",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sang"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w03-quiz-loaves",
+  "title": "The Boy’s Lunch",
+  "genre": "poem",
+  "scripture": [
+   "John 6:1-13"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "A great crowd followed Jesus up a hillside",
+   "F2": "Jesus asked where to buy bread, and Philip said that wages for many months would not be enough",
+   "F3": "Andrew found a boy with five barley loaves and two small fish and wondered what they were among so many",
+   "F4": "Jesus had the people sit down on the grass, about five thousand men",
+   "F5": "Jesus gave thanks and shared out the bread and fish, and everyone had as much as they wanted",
+   "F6": "Twelve baskets of leftovers were gathered"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A big crowd followed Jesus",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "up a hill, to hear and to see.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"Where can we buy bread?\" asked Jesus.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"For all these people to eat?\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Not even a whole year’s wages",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "would buy enough,\" said Philip.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "But Andrew found a boy",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "with five small loaves and two fish.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"What are they among so many?\" he said.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Make the people sit,\" said Jesus.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The grass was a green table.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Five thousand men sat down.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Jesus gave thanks for the food.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He shared out the bread and the fish.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Everyone had as much as they wanted.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "\"Gather up the pieces,\" said Jesus.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "They filled twelve baskets full.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "It all began with a boy’s small lunch.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "A great crowd followed Jesus",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "up the hillside, to hear and to see.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "It was springtime, and the hills were green,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "and the feast of Passover was near.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Where can we buy bread,\" asked Jesus,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"for all these people to eat?\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Philip shook his head and said,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Wages for many months",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "would not buy enough for each to have a bite.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "But Andrew had found a boy",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "with five small barley loaves and two little fish.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"But what are they among so many?\" he asked.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"Make the people sit down,\" said Jesus,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "and the grass was a green table,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "and five thousand men sat down upon it,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "and the sun was warm above them,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "and the crowd grew still.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "Then Jesus took the loaves and gave thanks,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "and shared out the bread and the fish,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "and everyone had as much as they wanted.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "Hands passed the bread along the rows,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "and the little fish went round,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "until every person had enough,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "and no one went away hungry.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "\"Gather up the pieces that are left,\" said Jesus,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "\"so that nothing is wasted.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "They filled twelve baskets with the scraps.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "And it had all begun with a boy’s small lunch.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A great crowd was following Jesus,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "up the hillside, to hear and to see,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "for they had watched him heal the sick,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "and they wanted to be near him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "It was springtime, and the hills were green,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "and the feast of Passover was near.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Where can we buy bread,\" Jesus asked Philip,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"for all these people to eat?\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Philip shook his head.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Wages for many months",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "would not buy enough for each to have a bite.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Philip did the sum and sighed.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "It could not be done.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "But Andrew, his brother Peter’s friend,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "had found a boy among the crowd",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "with five small barley loaves and two little fish.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"But what are they among so many?\" he asked.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "\"Make the people sit down,\" said Jesus,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "and the grass was a green table,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "and the people settled down upon it,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "about five thousand men,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "with the women and children besides, perhaps.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "It was a hillside in the springtime, soft and green,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "and the whole crowd grew still and quiet.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "Then Jesus took the loaves and gave thanks,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "and shared out the bread and the fish,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "and everyone had as much as they wanted.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "No one was left hungry.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "Hands passed the bread along the rows,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "and the little fish went round,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "until every person had enough,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "and no one went away hungry.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s33",
+      "text": "\"Gather up the pieces that are left,\" said Jesus,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s34",
+      "text": "\"so that nothing is wasted.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "They filled twelve baskets with the scraps",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s36",
+      "text": "from five loaves and two small fish.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s37",
+      "text": "Twelve baskets, and a story",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s38",
+      "text": "to tell for ever after:",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s39",
+      "text": "how a boy’s small gift, once given,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s40",
+      "text": "was more than enough for all.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s41",
+      "text": "And it had all begun with a boy’s small lunch.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Poem: the poem carries the figurative language. “The grass was a green table” is the poet’s metaphor.",
+   "Hedged: “with the women and children besides, perhaps” is hedged. John 6:10 counts only the men.",
+   "Not stated: that the boy offered his lunch willingly. John 6:9 says only that he had it; the last line (“a boy’s small lunch”) is the poet’s summary.",
+   "Detail: “wages for many months” stands for “two hundred denarii” in 6:7. [Please verify the conversion.]",
+   "Background: “for they had watched him heal the sick” is from 6:2, and “springtime… the feast of Passover was near” is from 6:4.",
+   "Poem: “Philip did the sum and sighed” and “Hands passed the bread along the rows” are the poet’s imagery."
+  ],
+  "questions": [
+   {
+    "id": "w03-quiz-loaves-q01",
+    "passage": "w03-quiz-loaves",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How many loaves did the boy have?",
+    "options": [
+     {
+      "text": "Twelve",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Five",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Seven",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Two",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "five",
+       "five small"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "five",
+       "five small"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "five",
+       "five small"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-loaves-q02",
+    "passage": "w03-quiz-loaves",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Andrew doubt the boy’s food would be enough?",
+    "options": [
+     {
+      "text": "The boy would not share it",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The food was bad",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Jesus had already eaten",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "There were far too many people for so little food",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "among so many",
+       "so many"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "among so many",
+       "so many"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "among so many",
+       "so many"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-loaves-q03",
+    "passage": "w03-quiz-loaves",
+    "type": "LI",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "What does the metaphor “the grass was a green table” suggest?",
+    "options": [
+     {
+      "text": "The grass was cut into squares",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The people were eating the grass",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "There was a real table on the hill",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "The people were ready to be fed, like guests at a meal",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "green table",
+       "sit"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "green table",
+       "sit"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "green table",
+       "sit"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-loaves-q04",
+    "passage": "w03-quiz-loaves",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does it show that everyone had as much as they wanted?",
+    "options": [
+     {
+      "text": "There was not enough for everyone",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The crowd was greedy",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The boy wanted more food",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Jesus gave generously",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as much as they wanted"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as much as they wanted"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as much as they wanted"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-loaves-q05",
+    "passage": "w03-quiz-loaves",
+    "type": "I&I",
+    "strands": [
+     "CS6.1"
+    ],
+    "stem": "What is the main message of the poem?",
+    "options": [
+     {
+      "text": "Crowds are hard to feed",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Barley bread is the best bread",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Boys should not carry their lunch",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "A small gift can be used to do great things",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "boy",
+       "lunch",
+       "twelve baskets"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "boy",
+       "lunch",
+       "twelve baskets"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s37",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s38",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s39",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "boy",
+       "lunch",
+       "twelve baskets"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w03-quiz-net",
+  "title": "The Full Nets",
+  "genre": "narrative",
+  "scripture": [
+   "Luke 5:1-11"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "A crowd pressed round Jesus by the Lake of Gennesaret, and he taught from Simon’s boat",
+   "F2": "Jesus told Simon to put out into deep water and let down his nets",
+   "F3": "Simon said they had worked all night and caught nothing, but they would do it at Jesus’s word",
+   "F4": "They caught so many fish that the nets began to tear",
+   "F5": "They called to their partners in the other boat, and both boats began to sink",
+   "F6": "Simon Peter fell at Jesus’s knees and said, \"Go away from me, Lord, I am a sinful man\"",
+   "F7": "Jesus said, \"Do not be afraid; from now on you will catch people\"",
+   "F8": "They left everything and followed Jesus"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A crowd pushed close to Jesus.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He was standing by the lake.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Two empty boats lay at the edge.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Jesus got into one.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "It belonged to Simon.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Jesus taught the people from the boat.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "When he had finished, he spoke to Simon.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Go out into the deep water,\" he said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Let down your nets.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Master, we worked all night,\" said Simon.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"We caught nothing.\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"But because you say so, I will do it.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "They let down the nets.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They caught so many fish that the nets began to tear!",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Simon waved to his partners in the other boat.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "They came and filled both boats.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The boats began to sink.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "Simon Peter fell at the feet of Jesus.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Go away from me, Lord,\" he said.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "\"I am a sinful man.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "\"Do not be afraid,\" said Jesus.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "\"From now on you will catch people.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s23",
+      "text": "They brought the boats to the shore.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "They left everything.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "They followed Jesus.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "One morning a crowd was pressing so close to Jesus that he had little room to stand by the Lake of Gennesaret.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He saw two boats at the water’s edge, with the fishermen washing their nets.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He stepped into the one that belonged to Simon, and asked him to push out a little way.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Then he sat down and taught the people from the boat.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "When he had finished speaking, he said to Simon, \"Put out into the deep water, and let down your nets for a catch.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Master,\" Simon answered, \"we have worked all night long and have caught nothing.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "But because you say so, I will let down the nets.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "When they had done so, they caught such a great number of fish that their nets began to tear.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "They signalled to their partners in the other boat to come and help.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "They came, and they filled both boats so full that the boats began to sink.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When Simon Peter saw it, he fell down at the knees of Jesus.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Go away from me, Lord,\" he said, \"for I am a sinful man!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "But Jesus said to Simon, \"Do not be afraid.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "From now on you will catch people.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "So they brought their boats to the shore, and they left everything, and they followed Jesus.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It is hard to teach when a crowd is pressing in on you, and Jesus found that the people were crowding him so close to the Lake of Gennesaret that he had hardly any room to stand.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He saw two boats at the water’s edge, with the fishermen washing their nets.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He stepped into the one that belonged to Simon, and asked him to push out a little from the shore, and then he sat down and taught the crowd from the boat.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "When he had finished speaking, he said to Simon, \"Put out into the deep water, and let down your nets for a catch.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Simon might well have rolled his eyes.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "He was a fisherman, and he knew his lake.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"Master,\" he answered, \"we have worked hard all night long and have caught nothing.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "But because you say so, I will let down the nets.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "When they had done so, they caught such a great number of fish that their nets began to tear.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "They signalled to their partners in the other boat to come and help them.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They came, and they filled both boats so full that the boats began to sink.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Simon Peter saw what had happened, and he fell down at the knees of Jesus.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Go away from me, Lord,\" he said, \"for I am a sinful man!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "But Jesus said to Simon, \"Do not be afraid.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "From now on you will catch people.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "So they brought their boats back to land.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "And then these men, who had just taken the biggest catch of their lives, left everything, and followed Jesus.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "It was a morning that none of them would forget.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "Nothing in their lives would be quite the same again.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “It is hard to teach when a crowd is pressing in on you” and “who had just taken the biggest catch of their lives” comment on the story.",
+   "Hedged: “Simon might well have rolled his eyes” is not stated; 5:5 says only that Simon explained the night’s work and then agreed.",
+   "Sensory: “washing their nets” is in 5:2.",
+   "Not stated: how the fishermen felt about Jesus. The questions ask for an inference from what they did."
+  ],
+  "questions": [
+   {
+    "id": "w03-quiz-net-q01",
+    "passage": "w03-quiz-net",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What had Simon and his crew caught all night?",
+    "options": [
+     {
+      "text": "Nothing",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Two boats",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "A few small fish",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "A net full of fish",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nothing",
+       "caught nothing"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nothing",
+       "caught nothing"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nothing",
+       "caught nothing"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-net-q02",
+    "passage": "w03-quiz-net",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Simon let down his nets even though he was tired?",
+    "options": [
+     {
+      "text": "He trusted Jesus’s word",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He wanted to show the crowd his skill",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He had seen fish near the boat",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was afraid of the crowd",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "because you say so",
+       "say so"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "because you say so",
+       "say so"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "because you say so",
+       "say so"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-net-q03",
+    "passage": "w03-quiz-net",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Simon Peter fall at Jesus’s knees?",
+    "options": [
+     {
+      "text": "He had dropped his nets",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was tired from fishing",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "He was overwhelmed by what Jesus had done",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He wanted to sit down",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fell",
+       "Go away",
+       "sinful"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fell",
+       "Go away",
+       "sinful"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fell",
+       "Go away",
+       "sinful"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-net-q04",
+    "passage": "w03-quiz-net",
+    "type": "LI",
+    "strands": [
+     "V6.2",
+     "CS5.1"
+    ],
+    "stem": "What did Jesus mean by “you will catch people”?",
+    "options": [
+     {
+      "text": "Peter would stop being a fisherman and become a cook",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Peter would find lost swimmers",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Peter would use bigger nets",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Peter would help people follow him",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "catch people"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "catch people"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "catch people"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-net-q05",
+    "passage": "w03-quiz-net",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does the end of the story show about how the fishermen felt about Jesus?",
+    "options": [
+     {
+      "text": "They wanted to sell their fish",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They wanted to keep their boats",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They respected him enough to leave everything and follow him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "They were afraid of him and ran away",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "left everything",
+       "followed",
+       "Go away"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "left everything",
+       "followed",
+       "Go away"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "left everything",
+       "followed",
+       "Go away"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w03-quiz-basket",
+  "title": "The Escape in the Basket",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 9:23-25"
+  ],
+  "headings": null,
+  "week": 3,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "After many days a group of people plotted to kill Saul",
+   "F2": "Saul learned of the plot",
+   "F3": "They watched the city gates day and night in order to kill him",
+   "F4": "His disciples took him by night",
+   "F5": "They lowered him in a basket through an opening in the wall"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Saul had been telling people in the city of Damascus about Jesus.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Some of them were very angry.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "They made a plan to kill him.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Saul heard about the plan.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The angry men watched the city gates.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They watched day and night.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "They wanted to kill Saul when he came out.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Saul’s friends were his disciples.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They helped him.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "One night they took him to the city wall.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "It was a dark night, and everything was quiet.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "There was an opening in the wall.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "They found a big basket.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They lowered Saul down in the basket.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Saul went down, down, down,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "and he was safe on the ground outside the wall.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Saul had been telling people in the city of Damascus that Jesus is the Son of God.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Many of them were amazed, but others were angry.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "After many days had passed, a group of them made a plan to kill him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "But Saul found out about the plan.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He must have known how dangerous the city had become.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Damascus was a walled city, and a man could only leave it by the gates.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "They were watching the gates of the city, day and night, so that they could kill him when he came out.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "It must have seemed that Saul was trapped.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "So one night his disciples took him.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "They went quietly, so that no one would hear.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They led him to the wall of the city, where there was an opening.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "They had a large basket ready, and they lowered Saul through the opening in the wall, down to the ground outside.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Down he went, slowly, past the stones of the wall, until his feet touched the ground.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "It was a dark and quiet night.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "He was safe, thanks to his friends.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Perhaps the watchers at the gates never knew.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It is hard to hide a man in a city that has only a few gates, and the people of Damascus had found that out.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Saul had been telling the people of Damascus that Jesus is the Son of God.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "Many were amazed, but others were angry.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "After many days had passed, a group of them made a plan to kill him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "But their plan became known to Saul.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He may well have wondered what to do next.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "It was a serious plan.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Damascus was a walled city, and a man could only leave it by the gates.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "They were watching the gates of the city, day and night, so that they could kill him if he came out.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "There would have been no way for a man to walk out through a gate unseen.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "But Saul’s friends were resourceful.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Sometimes the best plan is the quietest one.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "So one night his disciples took him.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They went quietly, so that no one would hear them.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "They led him to the wall of the city, where there was an opening.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "There they had a large basket ready, and they lowered Saul through the opening in the wall, down to the ground outside.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Imagine hanging in a basket in the dark, with the wall rising above you and the ground somewhere far below.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "Down he went, slowly, past the stones of the wall, until his feet touched the ground.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "It was a dark and quiet night.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "Nobody shouted, nobody ran, and not a word was spoken.",
+      "facts": []
+     },
+     {
+      "id": "s21",
+      "text": "He was safe, because his friends had thought of something that the watchers had not.",
+      "facts": []
+     },
+     {
+      "id": "s22",
+      "text": "Perhaps the men at the gates, who were waiting so carefully, never knew he had gone.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrator: “It is hard to hide a man in a city that has only a few gates” and “But Saul’s friends were resourceful” comment on the story.",
+   "Context: the sentences about Saul telling the people of Damascus about Jesus are from Acts 9:20-22, just before the passage. They are not anchor facts.",
+   "Hedged: “Perhaps the men at the gates… never knew he had gone” is not stated.",
+   "Sensory: “Imagine hanging in a basket in the dark” and “Down he went, slowly, past the stones of the wall” are the narrator’s pictures. “Damascus was a walled city” is background from 9:24-25 (gates and wall).",
+   "Hedged: “He may well have wondered what to do next” and “It must have seemed that Saul was trapped” are not stated."
+  ],
+  "questions": [
+   {
+    "id": "w03-quiz-basket-q01",
+    "passage": "w03-quiz-basket",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Saul’s friends take him out at night?",
+    "options": [
+     {
+      "text": "The gates were closed for the night",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Saul was afraid of the dark",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They wanted to go to a party",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The gates were watched, so they needed to get him out unseen",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "night",
+       "gates",
+       "watched"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "night",
+       "gates"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "night",
+       "gates"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-basket-q02",
+    "passage": "w03-quiz-basket",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does it mean that the gates were watched “day and night”?",
+    "options": [
+     {
+      "text": "The gates were never opened",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The enemies were determined not to let Saul escape",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The gates were very tall",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Saul’s friends were helping the guards",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "day and night",
+       "watched"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "day and night"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "day and night"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-basket-q03",
+    "passage": "w03-quiz-basket",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does the disciples’ action show about how they saw Saul?",
+    "options": [
+     {
+      "text": "They cared about keeping him safe",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "They were angry with him",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They wanted to get rid of him",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They wanted to test his strength",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disciples",
+       "lowered"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disciples",
+       "lowered"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disciples",
+       "lowered"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-basket-q04",
+    "passage": "w03-quiz-basket",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does the story show about the plot against Saul?",
+    "options": [
+     {
+      "text": "It was serious, but it was beaten by a quiet plan",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "It was stopped by the king",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It was a joke that no one took seriously",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "It was never really planned",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "plan",
+       "kill",
+       "lowered"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "plan",
+       "kill",
+       "lowered"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "plan",
+       "kill",
+       "lowered"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w03-quiz-basket-q05",
+    "passage": "w03-quiz-basket",
+    "type": "I&I",
+    "strands": [
+     "CS6.1"
+    ],
+    "stem": "Which statement is best supported by the whole text?",
+    "options": [
+     {
+      "text": "Saul escaped by himself",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The men at the gate found him",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Saul was never in danger",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Saul escaped because other people helped him",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disciples",
+       "lowered",
+       "took him"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disciples",
+       "lowered",
+       "took him"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disciples",
+       "lowered",
+       "took him"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

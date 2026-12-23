@@ -150,3 +150,5 @@ body.tint .paper,body.tint .reading,body.tint .question,body.tint .note{backgrou
 @media (prefers-reduced-motion:reduce){button:hover,.go:hover,button:active,.go:active{transform:none}.pop{animation:none}.confetti{display:none}}
 
 .proofgrid td{height:3.2rem;border:2px solid var(--ink)}.proofgrid th{border:2px solid var(--ink)}
+
+.poem{margin:.9rem 0 .9rem 1rem;line-height:1.75}
