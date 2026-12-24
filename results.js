@@ -1,8 +1,9 @@
 import * as store from './store.js';
 import * as fx from './fx.js';
 import { pad } from './weeks.js';
+import { bold } from './content.js';
 import { loadTexts } from './content.js';
-import { STATEMENTS, LABEL, NOT_COVERED, applies, statusOf } from './curriculum.js';
+import { STATEMENTS, LABEL, NOT_COVERED, applies, statusOf, refreshStrands } from './curriculum.js';
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const TYPES = ['R', 'LI', 'CI', 'I&I', 'C&E'];
 const TRAPS = { 'word-match': 'matches a word, not the meaning', 'one-fact': 'only one small fact', opposite: 'the opposite', 'not-in-text': 'not in the text', 'true-but-irrelevant': 'in the text, but not the answer' , 'wrong-tone': 'the wrong tone', 'too-extreme': 'too extreme' };
@@ -20,7 +21,7 @@ export async function results(root, w = 1) {
     const traps = wrong.map(a => a.trap).filter(Boolean), top = [...new Set(traps)].sort((a, b) => traps.filter(x => x === b).length - traps.filter(x => x === a).length)[0];
     return { q, t, n: ans.length, wrong: wrong.length, top };
   }).filter(m => m.wrong).sort((a, b) => b.wrong / b.n - a.wrong / a.n).slice(0, 3);
-  const proof = (t, q, l) => q.evidence[l].spans.map(sp => t.levels[l].flat().find(s => s.id === sp.sentence)).filter(Boolean).map(s => `<sup>${s.id.slice(1)}</sup>${esc(s.text)}`).join(' ');
+  const proof = (t, q, l) => q.evidence[l].spans.map(sp => t.levels[l].flat().find(s => s.id === sp.sentence)).filter(Boolean).map(s => `<sup>${s.id.slice(1)}</sup>${bold(esc(s.text))}`).join(' ');
   root.innerHTML = `<div class="paper">${nav('results', w)}<h2>Quiz ${w} results</h2><p>Practice, not a PAT score. ${rs.length} students finished.</p>
   <section><h3>By student</h3><table><tr><th>Name</th><th>Level</th><th>Score</th>${TYPES.map(t => `<th>${esc(t)}</th>`).join('')}</tr>
   ${rs.map(({ s, r }) => `<tr><td>${esc(s.displayName)}</td><td>${r.level}</td><td><b>${r.score}/${r.outOf}</b></td>${TYPES.map(t => `<td>${cell(r.byType[t])}</td>`).join('')}</tr>`).join('')}
@@ -34,6 +35,9 @@ let picked = null;
 export async function map(root) {
   await store.init();
   const d = store.data, list = store.students();
+  let updated = false;
+  for (const wk of Object.keys(d.results)) { try { updated = refreshStrands(d, wk, await loadTexts(wk + '-quiz')) || updated; } catch {} }
+  if (updated) store.saveRoster();
   if (!list.length) { root.innerHTML = `<div class="paper">${nav('map')}<h2>Curriculum map</h2><p>Add students on the <a href="#/class">Class page</a> first.</p></div>`; return; }
   const draw = (stamped) => {
     const th = { minQ: 6, secure: 70, developing: 50, weeks: 2, ...d.app.thresholds }, st = list.find(s => s.id === picked);

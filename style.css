@@ -152,3 +152,9 @@ body.tint .paper,body.tint .reading,body.tint .question,body.tint .note{backgrou
 .proofgrid td{height:3.2rem;border:2px solid var(--ink)}.proofgrid th{border:2px solid var(--ink)}
 
 .poem{margin:.9rem 0 .9rem 1rem;line-height:1.75}
+
+/* Landing hero: 12-frame flipbook. Only opacity changes. */
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.hero-anim{position:relative;aspect-ratio:1400/711;margin:1rem 0 1.5rem;border-radius:1rem;overflow:hidden;background:#120b0a;box-shadow:0 0 2.5rem #ff5a1f55}
+.hero-anim img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.hero-anim img.on{opacity:1}

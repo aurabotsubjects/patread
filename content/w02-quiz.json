@@ -714,32 +714,32 @@
     ]
    },
    {
-    "id": "w02-quiz-saul-q04",
+    "id": "w02-quiz-saul-q04v",
     "passage": "w02-quiz-saul",
     "type": "LI",
     "strands": [
-     "CS5.1"
+     "V5.1"
     ],
-    "stem": "What does it show that David would not let his men attack Saul?",
+    "stem": "What does “crept” mean in this passage?",
     "options": [
      {
-      "text": "He respected Saul as the Lord’s chosen king",
+      "text": "Moved slowly and quietly",
       "correct": true,
       "key": "A"
      },
      {
-      "text": "He was afraid of Saul’s soldiers",
-      "trap": "not-in-text",
+      "text": "Ran quickly and loudly",
+      "trap": "opposite",
       "key": "B"
      },
      {
-      "text": "His men were too tired",
-      "trap": "not-in-text",
+      "text": "Stood very still",
+      "trap": "opposite",
       "key": "C"
      },
      {
-      "text": "He wanted to be king himself that day",
-      "trap": "opposite",
+      "text": "Jumped over a wall",
+      "trap": "not-in-text",
       "key": "D"
      }
     ],
@@ -747,77 +747,45 @@
      "A": {
       "spans": [
        {
-        "sentence": "s8",
+        "sentence": "s5",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s9",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s10",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s11",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s12",
-        "from": 0,
-        "to": -1
-       }
-      ],
-      "clues": []
-     },
-     "B": {
-      "spans": [
-       {
-        "sentence": "s7",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s8",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s9",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s10",
+        "sentence": "s6",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "held back"
+       "crept",
+       "quietly"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crept",
+       "quietly"
       ]
      },
      "C": {
       "spans": [
        {
-        "sentence": "s9",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s10",
+        "sentence": "s6",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "held back",
-       "chosen",
-       "not allow"
+       "crept",
+       "with great care"
       ]
      }
     },
@@ -3422,31 +3390,31 @@
     ]
    },
    {
-    "id": "w02-quiz-naaman-q02",
+    "id": "w02-quiz-naaman-q02v",
     "passage": "w02-quiz-naaman",
     "type": "LI",
     "strands": [
-     "CS5.1"
+     "V5.1"
     ],
-    "stem": "Why did Naaman go to Israel?",
+    "stem": "What was a “commander”?",
     "options": [
      {
-      "text": "A young girl said a prophet there could heal him",
+      "text": "A leader of an army",
       "correct": true,
       "key": "A"
      },
      {
-      "text": "He wanted to see Elisha’s house",
-      "trap": "not-in-text",
+      "text": "A prophet of Israel",
+      "trap": "word-match",
       "key": "B"
      },
      {
-      "text": "The king of Aram wanted to buy land",
+      "text": "A servant in a house",
       "trap": "not-in-text",
       "key": "C"
      },
      {
-      "text": "He was leading his army there",
+      "text": "A maker of letters",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -3455,95 +3423,60 @@
      "A": {
       "spans": [
        {
-        "sentence": "s4",
+        "sentence": "s1",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s5",
+        "sentence": "s2",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s6",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s7",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s8",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s9",
+        "sentence": "s3",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "prophet",
-       "heal"
+       "commander",
+       "army"
       ]
      },
      "B": {
       "spans": [
        {
-        "sentence": "s4",
+        "sentence": "s1",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s6",
+        "sentence": "s2",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s7",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s8",
+        "sentence": "s3",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "prophet",
-       "heal"
+       "commander",
+       "army"
       ]
      },
      "C": {
       "spans": [
        {
-        "sentence": "s3",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s4",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s5",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s6",
+        "sentence": "s2",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "prophet",
-       "heal"
+       "commander",
+       "army"
       ]
      }
     },

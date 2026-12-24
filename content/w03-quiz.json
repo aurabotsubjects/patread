@@ -2878,31 +2878,31 @@
     ]
    },
    {
-    "id": "w03-quiz-loaves-q04",
+    "id": "w03-quiz-loaves-q04v",
     "passage": "w03-quiz-loaves",
     "type": "LI",
     "strands": [
-     "CS5.1"
+     "V5.1"
     ],
-    "stem": "What does it show that everyone had as much as they wanted?",
+    "stem": "What does “wages” mean in this poem?",
     "options": [
      {
-      "text": "There was not enough for everyone",
-      "trap": "opposite",
+      "text": "Food shared at a feast",
+      "trap": "not-in-text",
       "key": "A"
      },
      {
-      "text": "The crowd was greedy",
-      "trap": "not-in-text",
+      "text": "A crowd of workers",
+      "trap": "word-match",
       "key": "B"
      },
      {
-      "text": "The boy wanted more food",
+      "text": "A kind of bread",
       "trap": "not-in-text",
       "key": "C"
      },
      {
-      "text": "Jesus gave generously",
+      "text": "Money paid for work",
       "correct": true,
       "key": "D"
      }
@@ -2911,112 +2911,103 @@
      "A": {
       "spans": [
        {
-        "sentence": "s13",
+        "sentence": "s3",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s14",
+        "sentence": "s4",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s15",
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "as much as they wanted"
+       "wages",
+       "buy"
       ]
      },
      "B": {
       "spans": [
        {
-        "sentence": "s18",
+        "sentence": "s5",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s19",
+        "sentence": "s6",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s20",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s21",
+        "sentence": "s8",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s22",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s23",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s24",
+        "sentence": "s9",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "as much as they wanted"
+       "buy"
       ]
      },
      "C": {
       "spans": [
        {
-        "sentence": "s25",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s26",
+        "sentence": "s8",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s27",
+        "sentence": "s9",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s28",
+        "sentence": "s10",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s29",
+        "sentence": "s11",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s30",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s31",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s32",
+        "sentence": "s13",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "as much as they wanted"
+       "buy"
       ]
      }
     },
@@ -3444,7 +3435,7 @@
     [
      {
       "id": "s15",
-      "text": "Simon waved to his partners in the other boat.",
+      "text": "Simon waved to his partners in the other boat. They were the men who fished with him.",
       "facts": [
        "F5"
       ]
@@ -3796,6 +3787,7 @@
   },
   "ledger": [
    "Narrator: “It is hard to teach when a crowd is pressing in on you” and “who had just taken the biggest catch of their lives” comment on the story.",
+   "Vocabulary clue added for the quiz: Level A says “They were the men who fished with him”, which defines “partners” (B and C say “come and help”).",
    "Hedged: “Simon might well have rolled his eyes” is not stated; 5:5 says only that Simon explained the night’s work and then agreed.",
    "Sensory: “washing their nets” is in 5:2.",
    "Not stated: how the fishermen felt about Jesus. The questions ask for an inference from what they did."
@@ -3996,31 +3988,31 @@
     ]
    },
    {
-    "id": "w03-quiz-net-q03",
+    "id": "w03-quiz-net-q03v",
     "passage": "w03-quiz-net",
     "type": "LI",
     "strands": [
-     "CS5.1"
+     "V5.1"
     ],
-    "stem": "Why did Simon Peter fall at Jesus’s knees?",
+    "stem": "Who were Simon’s “partners” in the other boat?",
     "options": [
      {
-      "text": "He had dropped his nets",
-      "trap": "not-in-text",
+      "text": "Men who were fishing against him",
+      "trap": "opposite",
       "key": "A"
      },
      {
-      "text": "He was tired from fishing",
-      "trap": "true-but-irrelevant",
+      "text": "Strangers who wanted a ride",
+      "trap": "not-in-text",
       "key": "B"
      },
      {
-      "text": "He was overwhelmed by what Jesus had done",
+      "text": "Men who worked with him",
       "correct": true,
       "key": "C"
      },
      {
-      "text": "He wanted to sit down",
+      "text": "Soldiers who guarded the lake",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -4028,16 +4020,6 @@
     "evidence": {
      "A": {
       "spans": [
-       {
-        "sentence": "s13",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s14",
-        "from": 0,
-        "to": -1
-       },
        {
         "sentence": "s15",
         "from": 0,
@@ -4052,37 +4034,16 @@
         "sentence": "s17",
         "from": 0,
         "to": -1
-       },
-       {
-        "sentence": "s18",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s19",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s20",
-        "from": 0,
-        "to": -1
        }
       ],
       "clues": [
-       "fell",
-       "Go away",
-       "sinful"
+       "partners",
+       "fished with"
       ]
      },
      "B": {
       "spans": [
        {
-        "sentence": "s8",
-        "from": 0,
-        "to": -1
-       },
-       {
         "sentence": "s9",
         "from": 0,
         "to": -1
@@ -4091,32 +4052,16 @@
         "sentence": "s10",
         "from": 0,
         "to": -1
-       },
-       {
-        "sentence": "s11",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s12",
-        "from": 0,
-        "to": -1
        }
       ],
       "clues": [
-       "fell",
-       "Go away",
-       "sinful"
+       "partners",
+       "come and help"
       ]
      },
      "C": {
       "spans": [
        {
-        "sentence": "s9",
-        "from": 0,
-        "to": -1
-       },
-       {
         "sentence": "s10",
         "from": 0,
         "to": -1
@@ -4125,22 +4070,11 @@
         "sentence": "s11",
         "from": 0,
         "to": -1
-       },
-       {
-        "sentence": "s12",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s13",
-        "from": 0,
-        "to": -1
        }
       ],
       "clues": [
-       "fell",
-       "Go away",
-       "sinful"
+       "partners",
+       "come and help"
       ]
      }
     },
@@ -4568,7 +4502,7 @@
     [
      {
       "id": "s9",
-      "text": "So one night his disciples took him.",
+      "text": "So one night his disciples, the friends who followed him, took him.",
       "facts": [
        "F4"
       ]
@@ -4698,7 +4632,7 @@
     [
      {
       "id": "s13",
-      "text": "So one night his disciples took him.",
+      "text": "So one night his disciples, the friends who followed him, took him.",
       "facts": [
        "F4"
       ]
@@ -4761,6 +4695,7 @@
   },
   "ledger": [
    "Narrator: “It is hard to hide a man in a city that has only a few gates” and “But Saul’s friends were resourceful” comment on the story.",
+   "Vocabulary clue added for the quiz: “his disciples, the friends who followed him” (Levels B and C) and “Saul’s friends were his disciples” (Level A) define “disciples”.",
    "Context: the sentences about Saul telling the people of Damascus about Jesus are from Acts 9:20-22, just before the passage. They are not anchor facts.",
    "Hedged: “Perhaps the men at the gates… never knew he had gone” is not stated.",
    "Sensory: “Imagine hanging in a basket in the dark” and “Down he went, slowly, past the stones of the wall” are the narrator’s pictures. “Damascus was a walled city” is background from 9:24-25 (gates and wall).",
@@ -4891,31 +4826,32 @@
     ]
    },
    {
-    "id": "w03-quiz-basket-q02",
+    "id": "w03-quiz-basket-q02v",
     "passage": "w03-quiz-basket",
     "type": "LI",
     "strands": [
-     "CS5.1"
+     "V5.1",
+     "V6.1"
     ],
-    "stem": "What does it mean that the gates were watched “day and night”?",
+    "stem": "Who were Saul’s “disciples”?",
     "options": [
      {
-      "text": "The gates were never opened",
+      "text": "The men who watched the gates",
       "trap": "opposite",
       "key": "A"
      },
      {
-      "text": "The enemies were determined not to let Saul escape",
+      "text": "The friends who followed him",
       "correct": true,
       "key": "B"
      },
      {
-      "text": "The gates were very tall",
-      "trap": "not-in-text",
+      "text": "The people who wanted to hurt him",
+      "trap": "opposite",
       "key": "C"
      },
      {
-      "text": "Saul’s friends were helping the guards",
+      "text": "The guards of the wall",
       "trap": "opposite",
       "key": "D"
      }
@@ -4924,48 +4860,59 @@
      "A": {
       "spans": [
        {
-        "sentence": "s5",
+        "sentence": "s8",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s6",
+        "sentence": "s9",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s7",
+        "sentence": "s10",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "day and night",
-       "watched"
+       "disciples"
       ]
      },
      "B": {
       "spans": [
        {
-        "sentence": "s7",
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "day and night"
+       "disciples",
+       "friends who followed"
       ]
      },
      "C": {
       "spans": [
        {
-        "sentence": "s9",
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "day and night"
+       "disciples",
+       "friends who followed"
       ]
      }
     },

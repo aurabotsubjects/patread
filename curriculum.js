@@ -51,3 +51,15 @@ export const snapshot = (data, student) => Object.fromEntries(STATEMENTS.filter(
   const r = statusOf(data, s, student.id);
   return [s.id, { status: r.status, source: r.source, evidence: r.note ? [{ teacherNote: r.note, at: r.at }, ...r.evidence] : r.evidence }];
 }));
+
+// Saved results keep the tags a question had when it was marked. When a quiz is retagged, this brings them up to date.
+// Returns true if anything changed, so the caller can rewrite the curriculum files.
+export function refreshStrands(data, week, bank) {
+  const now = new Map(bank.flatMap(t => t.questions).map(q => [q.id, q.strands]));
+  let changed = false;
+  for (const r of Object.values(data.results[week] || {})) for (const a of r.answers || []) {
+    const s = now.get(a.qId);
+    if (s && JSON.stringify(s) !== JSON.stringify(a.strands)) { a.strands = s; changed = true; }
+  }
+  return changed;
+}

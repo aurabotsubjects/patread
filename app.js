@@ -21,10 +21,30 @@ function title(text) {
   return `<h1 aria-label="${text}"><span aria-hidden="true">${words}</span></h1>`;
 }
 
+// The landing hero is a flipbook of 12 frames (art/hero-01.webp to hero-12.webp) that loops without end.
+const HERO_FRAMES = 12, HERO_FPS = 6, HERO_PINGPONG = false;
+function startHero() {
+  const box = app.querySelector('.hero-anim');
+  if (!box) return null;
+  const frames = [...box.querySelectorAll('img')];
+  let i = 0, dir = 1, timer = 0, ready = false, seen = true;
+  const show = n => { frames[i].classList.remove('on'); i = n; frames[i].classList.add('on'); };
+  const tick = () => {
+    if (HERO_PINGPONG) { if (i + dir < 0 || i + dir >= frames.length) dir = -dir; show(i + dir); } else show((i + 1) % frames.length);
+  };
+  const stop = () => { clearInterval(timer); timer = 0; };
+  const play = () => { if (!timer && ready && seen && !document.hidden && !fx.still()) timer = setInterval(tick, 1000 / HERO_FPS); };
+  const sync = () => { if (fx.still()) { stop(); show(0); } else play(); };
+  const watcher = new IntersectionObserver(([e]) => { seen = e.isIntersecting; seen ? play() : stop(); });
+  watcher.observe(box);
+  addEventListener('lr:prefs', sync); document.addEventListener('visibilitychange', sync);
+  Promise.all(frames.map(f => f.decode().catch(() => {}))).then(() => { ready = true; sync(); });
+  return () => { stop(); watcher.disconnect(); removeEventListener('lr:prefs', sync); document.removeEventListener('visibilitychange', sync); };
+}
 function home() {
-  const banner = art.homeBanner ? `<img src="${art.homeBanner}" width="1672" height="941" alt="A young traveller on a hill road watches ten glowing lanterns rise into a sunset sky.">` : '';
-  return `<section class="hero banner"><div>${title('Ten lanterns to light')}
-    <p>Bible adventures for Years 5 and 6. Choose a lit lantern to begin.</p></div>${banner}</section>
+  const frames = Array.from({ length: HERO_FRAMES }, (_, i) => `<img src="art/hero-${String(i + 1).padStart(2, '0')}.webp" width="1400" height="711" alt=""${i ? '' : ' class="on" fetchpriority="high"'}>`).join('');
+  return `<h1 class="sr-only">Ten lanterns to light</h1>
+  <section class="hero-anim" role="img" aria-label="10 Lanterns to Light. Bible adventure for Years 5 to 6. A young traveller in a red scarf and white headband looks up and smiles. Choose a lit lantern to continue.">${frames}</section>
   <ol class="lanterns">${weeks.map((name, n) => {
     const style = `--c:${colours[n % 5]};--d:${n}`;
     const top = art.weeks[n] ? `<span class="poster"><img src="${art.weeks[n]}" alt="" width="800" height="1200" loading="lazy"><b>${n + 1}</b></span>` : `<span class="lamp"><b>${n + 1}</b></span>`;
@@ -65,6 +85,7 @@ async function route() {
   ];
   for (const [re, fn] of routes) { const m = hash.match(re); if (m) { const out = await fn(m); if (typeof out === 'function') leave = out; matched = true; break; } }
   if (!matched) app.innerHTML = home();
+  if (!leave) leave = startHero();
   scrollTo(0, 0);
   const h = app.querySelector('h1,h2');
   document.title = (h?.getAttribute('aria-label') || h?.textContent || 'Lantern Readers') + ' · Lantern Readers';

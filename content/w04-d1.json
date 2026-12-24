@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "w04-flood-01",
+  "title": "How the Flood Came and Went",
+  "genre": "explanation",
+  "scripture": [
+   "Genesis 7-8"
+  ],
+  "headings": null,
+  "week": 4,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The Lord told Noah to go into the ark with his family because Noah was righteous",
+   "F2": "The rain began seven days later and fell for forty days and nights",
+   "F3": "The waters grew deeper, so the ark floated and the mountains were covered",
+   "F4": "The waters stayed on the earth for a hundred and fifty days",
+   "F5": "God sent a wind over the earth, so the waters began to go down",
+   "F6": "The springs of the deep and the windows of heaven were closed and the rain stopped",
+   "F7": "The ark came to rest on the mountains of Ararat",
+   "F8": "Noah sent out a raven and then a dove, and the dove returned twice before it stayed away",
+   "F9": "When the earth was dry, God told Noah to come out"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "God told Noah to go into the ark with his family.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He told him this because Noah was a good man.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Seven days later the rain began.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "It rained for forty days and forty nights.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The water kept getting deeper, so the ark floated up above the ground.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The water covered even the high mountains.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The water stayed on the earth for a hundred and fifty days.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then God sent a wind over the earth.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "As a result, the water began to go down.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The rain stopped because God closed the springs of the deep and the windows of heaven.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The ark came to rest on the mountains of Ararat.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Noah sent out a raven.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Then he sent out a dove.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The dove came back, because it could not find anywhere to land.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Seven days later Noah sent it again.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "This time it came back with an olive leaf.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Seven days later he sent it a third time.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "It did not come back.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "At last the earth was dry.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "God told Noah to come out of the ark.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The Lord told Noah to go into the ark with his whole family.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He told him this because Noah was righteous, which means he did what was right.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Seven days later the rain began, and it fell for forty days and forty nights.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The waters rose higher and higher.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Because the flood grew so deep, the ark was lifted up and floated above the earth, and even the highest mountains were covered.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The water stayed on the earth for a hundred and fifty days.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Then God remembered Noah and sent a wind over the earth, so the waters began to go down.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "At the same time the springs of the deep and the windows of the sky were closed, and the rain stopped.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "As a result, the ark came to rest on the mountains of Ararat.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Little by little the water sank, and the tops of other mountains could be seen.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "To find out whether the water had gone, Noah sent out a raven, and then a dove.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The first time, the dove came back to the ark, since there was nowhere for it to land.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Seven days later Noah sent it out again.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "This time the dove returned in the evening with a fresh olive leaf in its beak.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Noah waited another seven days and sent the dove out a third time.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "It did not come back.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "At last the earth was dry, and God said to Noah, \"Come out of the ark.\"",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A flood does not simply happen; one thing leads to another, and the story of Noah’s flood shows the links clearly.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "The Lord told Noah to go into the ark with his whole family.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He told him this because Noah was righteous, which means he did what was right.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Seven days later the rain began, and it fell for forty days and forty nights.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The effect was that the waters rose higher and higher.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Because the flood grew so deep, the ark was lifted up and floated above the earth, and even the highest mountains were covered.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The water stayed on the earth for a hundred and fifty days, which is about five months.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then the cause of the change was God himself.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "He remembered Noah and sent a wind over the earth, so the waters began to go down.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "At the same time the springs of the deep and the windows of the sky were closed, and the rain stopped.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "As a result, the ark came to rest on the mountains of Ararat.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Little by little the water sank, and the tops of other mountains could be seen.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Noah could not see the ground from inside the ark, so he had to find out another way.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "To find out whether the water had gone, he sent out a raven, and then a dove.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The first time, the dove came back to the ark, since there was nowhere for it to land.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Seven days later Noah sent it out again.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "This time the dove returned in the evening with a fresh olive leaf in its beak.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "It had found a tree, which showed Noah that the water was going down.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "Noah waited another seven days and sent the dove out a third time.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "It did not come back.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "Even so, Noah did not leave at once.",
+      "facts": []
+     },
+     {
+      "id": "s22",
+      "text": "At last the earth was dry, and only then did God say to Noah, \"Come out of the ark.\"",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Explanation: each paragraph links a cause to an effect with signal words (because, so, as a result, since, then). The words are in the verses’ order of events, not added events.",
+   "Narrator: “A flood does not simply happen…”, “Even so, Noah did not leave at once” and “The effect was…” comment on the structure.",
+   "Hedged or inferred: “It had found a tree, which showed Noah that the water was going down” is inference from 8:11. “Noah could not see the ground from inside the ark” is the writer’s comment (the ark had a window, 8:6).",
+   "Background note: source needed: “about five months” converts 150 days.",
+   "Verses: 7:1, 7:4, 7:12, 7:17-20, 7:24, 8:1-2, 8:4-5, 8:6-12, 8:14-16."
+  ],
+  "questions": [
+   {
+    "id": "w04-flood-01-q01",
+    "passage": "w04-flood-01",
+    "type": "LI",
+    "strands": [
+     "TF5.1"
+    ],
+    "stem": "Why did Noah go into the ark?",
+    "options": [
+     {
+      "text": "The Lord told him to, because Noah was righteous",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Noah wanted to see the animals",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The ark was warmer than his house",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Noah was afraid of the rain",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "because"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "because",
+       "righteous"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "because",
+       "righteous"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-flood-01-q02",
+    "passage": "w04-flood-01",
+    "type": "LI",
+    "strands": [
+     "TF5.1"
+    ],
+    "stem": "Why were the mountains covered?",
+    "options": [
+     {
+      "text": "The wind blew the clouds down",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The ark pushed the water up",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The mountains sank into the ground",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The flood water kept getting deeper",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "deeper",
+       "covered"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "covered"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "covered"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-flood-01-q03",
+    "passage": "w04-flood-01",
+    "type": "LI",
+    "strands": [
+     "TF5.1"
+    ],
+    "stem": "What caused the water to go down?",
+    "options": [
+     {
+      "text": "Noah opened the window",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "The ark moved to another sea",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The raven drank the water",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "God sent a wind over the earth",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "As a result"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "so"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "so"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-flood-01-q04",
+    "passage": "w04-flood-01",
+    "type": "LI",
+    "strands": [
+     "TF5.1"
+    ],
+    "stem": "Why did the dove come back the first time?",
+    "options": [
+     {
+      "text": "It was hungry",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It could not find anywhere to land",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Noah called it back",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It wanted an olive leaf",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "because",
+       "land"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "since",
+       "land"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "since",
+       "land"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-flood-01-q05",
+    "passage": "w04-flood-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What had to happen before Noah could leave the ark?",
+    "options": [
+     {
+      "text": "The wind had to stop blowing",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The raven had to return",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The earth had to dry out",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The rain had to start again",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dry",
+       "At last"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dry",
+       "At last"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dry",
+       "At last"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

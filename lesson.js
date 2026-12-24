@@ -1,6 +1,7 @@
 import { loadTexts } from './content.js';
 import { pics, scenes, lineArt } from './config.js';
 import { sceneKey } from './weeks.js';
+import { bold } from './content.js';
 const storyArt = (id, cls) => `<img class="${cls}" src="${scenes[sceneKey(id)]}" alt="" width="800" height="1200">`;
 const DAYS1 = {
   d1: { file: 'w01-d1', head: 'Show what you can do', sub: 'Week 1, Monday. We are showing what we can already do as readers.', how: '<p>Read the story. Answer 5 questions. Check the proof.<br>Then do it again with a report.</p><p><b>I can</b> read a text carefully.<br><b>I can</b> answer questions and show where I found my answer.</p>', read: 'Read aloud once, then give silent reading time. Students read their own level on paper. Do not explain the text, as this is a baseline.' },
@@ -23,7 +24,14 @@ const DAYS3 = {
   d4: { file: 'w03-d4', head: 'Similes, metaphors and personification', sub: 'Week 3, Thursday. We are learning to name figurative language in a poem and say what it shows.', how: '<p>A <b>simile</b> says one thing is <i>like</i> another. A <b>metaphor</b> says it <i>is</i> another. <b>Personification</b> gives a thing human or animal actions. Then ask: what does it show, and what is the mood?</p><p><b>I can</b> name the technique.<br><b>I can</b> explain what it shows.</p>', read: 'Read the poem aloud twice, once for the story and once for the pictures. Then take the three figures of speech one at a time: name it, say what it shows, say what mood it adds.' },
   d5: { file: 'w03-d5', head: 'Poetry questions', sub: 'Week 3, Friday. We are learning how to answer questions about a poem.', how: '<p>Read the poem twice. Find the lines for the question. Say what the poet’s picture shows. Check every option against the lines. Then it is quiz time.</p><p><b>I can</b> find the lines that answer a question.<br><b>I can</b> explain what a poem’s picture shows.</p>', read: 'Ten-minute mini-lesson. Read the poem twice. Model one question: find the lines, say what the picture shows, then rule out each option. Then start Quiz 3.' },
 };
-const DAYS = { 1: DAYS1, 2: DAYS2, 3: DAYS3 };
+const DAYS4 = {
+  d1: { file: 'w04-d1', head: 'Cause and effect', sub: 'Week 4, Monday. We are learning to see how one event causes another, and to work out a missing step.', how: '<p>Circle the signal words: <b>because</b>, <b>so</b>, <b>since</b>, <b>as a result</b>. Find the cause and the effect. If a step is missing, ask what must have happened in between.</p><p><b>I can</b> find a cause and its effect.<br><b>I can</b> say what step is missing.</p>', read: 'Read aloud once. Circle each signal word on the board and draw an arrow from cause to effect. Then ask what had to happen between two events that the text does not connect.' },
+  d2: { file: 'w04-d2', head: 'Reports: headings and topic sentences', sub: 'Week 4, Tuesday. We are learning how a report is organised, and how to classify its facts.', how: '<p>Read the headings first. Then read the topic sentence of each paragraph. Sort each fact under the heading it belongs to.</p><p><b>I can</b> use headings to find facts.<br><b>I can</b> say what a topic sentence tells me.</p>', read: 'Read the headings only, then ask what the report is about. Read once through. Then sort each fact into its heading, using the topic sentence as the guide.' },
+  d3: { file: 'w04-d3', head: 'Procedural texts: put the steps in order', sub: 'Week 4, Wednesday. We are learning to follow a sequence of steps and to say what happens if a step is skipped.', how: '<p>Number the steps. Look for order words: <b>first</b>, <b>next</b>, <b>then</b>, <b>after that</b>, <b>finally</b>. Ask: what depends on this step?</p><p><b>I can</b> put steps in order.<br><b>I can</b> say what a skipped step would change.</p>', read: 'Read aloud once. Number each step on the board, then take one step out and ask what changes. Link the answer to the sentence that shows it.' },
+  d4: { file: 'w04-d4', head: 'Diagrams, captions and bold words', sub: 'Week 4, Thursday. We are learning how visual features help a reader.', how: '<p>Read the caption. Look at the diagram. Then ask: what does it show that the sentences do not? Bold words are key words you may need to understand.</p><p><b>I can</b> say what a diagram shows.<br><b>I can</b> say why a word is in bold.</p>', read: 'Read the report once, then the caption, then study the diagram. Ask the class what the picture adds. Ask why some words are in bold, and what the writer wants the reader to do with them.' },
+  d5: { file: 'w04-d5', head: 'Non-fiction questions', sub: 'Week 4, Friday. We are learning how to answer questions about explanations, reports and procedures.', how: '<p>Work out what kind of text it is. Use the features: headings, order words, signal words, bold words. Find the lines for the question. Then it is quiz time.</p><p><b>I can</b> name the kind of text.<br><b>I can</b> use its features to find an answer.</p>', read: 'Ten-minute mini-lesson. Read the explanation once, name the text type, then answer two questions together, using its signal words. Then start Quiz 4.' },
+};
+const DAYS = { 1: DAYS1, 2: DAYS2, 3: DAYS3, 4: DAYS4 };
 let wk = 1, day = 'd1';
 const img = (name, cls = 'pip') => `<img class="${cls}" src="${pics[name]}" alt="">`;
 let texts, level = 'A', at = 0, step = 0, evidence = true, notes = false, size = 1.6;
@@ -40,7 +48,7 @@ function passage(t, lv, q, shown = 0) {
   const ev = q && shown >= 4 && evidence ? q.evidence[lv] : null;
   const traps = q && shown >= 5 ? q.options.filter(o => !o.correct).flatMap(o => o.text.match(/\w+/g)).filter(w => w.length > 3 && !STOP.test(w)) : [];
   return t.levels[lv].map((p, i) => (t.headings?.[i] ? `<h3>${t.headings[i]}</h3>` : '') + (t.genre === 'poem' ? '<p class="poem">' : '<p>') + p.map(s => {
-    let x = s.text;
+    let x = bold(s.text);
     const hit = ev?.spans.some(sp => sp.sentence === s.id);
     const marks = [...(hit ? ev.clues.map(w => [w, 'clue']) : []), ...traps.map(w => [w, 'trap'])];
     if (marks.length) x = x.replace(new RegExp(`\\b(${marks.map(m => m[0]).join('|')})\\b`, 'gi'),
@@ -126,7 +134,7 @@ function answerSheets() {
   const sent = (t, q, lv) => q.evidence[lv].spans.map(sp => t.levels[lv].flat().find(s => s.id === sp.sentence)).filter(Boolean);
   const key = texts.map(t => `<h3>${t.title}</h3><table><tr><th>#</th><th>Answer</th><th>Type</th><th>Proof (sentence numbers A / B / C) and Level B wording</th><th>Traps</th></tr>${t.questions.map((q, i) => {
     const r = q.options.find(o => o.correct);
-    return `<tr><td>${i + 1}</td><td><b>${r.key}. ${r.text}</b></td><td>${TYPES[q.type]}</td><td>${['A', 'B', 'C'].map(lv => sent(t, q, lv).map(s => s.id.slice(1)).join('+')).join(' / ')}<br><small>${sent(t, q, 'B').map(s => s.text).join(' ')}</small></td><td><small>${q.options.filter(o => !o.correct).map(o => `${o.key}: ${TRAPS[o.trap]}`).join('; ')}</small></td></tr>`;
+    return `<tr><td>${i + 1}</td><td><b>${r.key}. ${r.text}</b></td><td>${TYPES[q.type]}</td><td>${['A', 'B', 'C'].map(lv => sent(t, q, lv).map(s => s.id.slice(1)).join('+')).join(' / ')}<br><small>${sent(t, q, 'B').map(s => bold(s.text)).join(' ')}</small></td><td><small>${q.options.filter(o => !o.correct).map(o => `${o.key}: ${TRAPS[o.trap]}`).join('; ')}</small></td></tr>`;
   }).join('')}</table>`).join('');
   const rows = Array.from({ length: 10 }, (_, i) => `<tr><td>${i + 1}</td><td></td><td></td><td></td></tr>`).join('');
   return `<div class="set" data-set="key"><section><h2>Answers and evidence: Week ${wk} readings</h2><p>Teacher copy. Do not hand out.</p>${key}</section></div>

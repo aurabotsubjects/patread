@@ -1,0 +1,912 @@
+[
+ {
+  "id": "w04-jordan-01",
+  "title": "How the Priests Crossed the Jordan",
+  "genre": "procedural",
+  "scripture": [
+   "Joshua 3:1-17"
+  ],
+  "headings": null,
+  "week": 4,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Joshua and the people camped beside the Jordan",
+   "F2": "The officers told the people to follow the ark carried by the priests, keeping well behind so they could see the way",
+   "F3": "Joshua told the people to make themselves ready for the next day",
+   "F4": "Joshua told the priests to take up the ark and go ahead of the people",
+   "F5": "The priests were to stand still in the Jordan when they reached the edge of the water",
+   "F6": "When the priests’ feet touched the water the river stopped flowing and the water from upstream piled up in a heap",
+   "F7": "The priests stood on dry ground in the middle of the river while all Israel crossed"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Here is how the people of Israel crossed the Jordan River.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "First, Joshua and the people camped beside the river.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Next, the officers gave an order.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"When you see the priests carrying the ark, follow it.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Keep a long way behind, so you can see which way to go.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Then Joshua told the people to get ready.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Tomorrow the Lord will do wonders,\" he said.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "After that, Joshua told the priests to take up the ark.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They walked in front of the people.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "When the priests came to the edge of the water, they had to stand still in the Jordan.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "As soon as their feet touched the water, the river stopped flowing.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The water from upstream piled up in a heap.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Last, the priests stood on dry ground in the middle of the river.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "All the people crossed over.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Here is how the people of Israel crossed the river Jordan, step by step.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "First, early in the morning, Joshua and all the Israelites moved on and camped beside the Jordan.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Next, after three days, the officers went through the camp and gave an order.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"When you see the ark of the covenant being carried by the priests, move out and follow it.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Keep a good distance behind, so that you can see which way to go, because you have never been this way before.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Then Joshua told the people, \"Make yourselves ready, for tomorrow the Lord will do wonders among you.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "After that, Joshua told the priests, \"Take up the ark and pass on ahead of the people.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "So they took it up and walked in front.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "When the priests reached the edge of the water, they had to stand still in the Jordan.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "As soon as their feet touched the water, the river stopped flowing.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The water from upstream stopped and piled up in a heap, a long way off.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Finally, the priests stood firm on dry ground in the middle of the Jordan, and all Israel crossed over on dry ground.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The Jordan River was in flood, so crossing it would not be an easy task, and the Bible records exactly how it was done, one step after another.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "First, early in the morning, Joshua and all the Israelites set out from their camp and came to the Jordan, where they camped beside it.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Next, after three days, the officers went through the camp and gave an order.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"When you see the ark of the covenant being carried by the priests, move out and follow it.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Keep a good distance behind, about two thousand cubits, so that you can see which way to go, because you have never been this way before.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Then Joshua told the people, \"Make yourselves ready, for tomorrow the Lord will do wonders among you.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "After that, Joshua told the priests, \"Take up the ark and pass on ahead of the people.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "So they took it up and walked in front.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Each step depended on the one before it.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "When the priests reached the edge of the water, they had to stand still in the Jordan.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "As soon as their feet touched the water, the river stopped flowing.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The water from upstream stopped and piled up in a heap, a long way off.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "If the priests had stayed on the bank, the people could not have known whether the water would stop, because it stopped only when they stepped in.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Finally, the priests stood firm on dry ground in the middle of the Jordan, and all Israel crossed over on dry ground.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Notice how each step begins with a word such as first, next, then, after that or finally.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "These words tell the reader the order of the steps.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Procedural: the steps follow Joshua 3 in order, marked with First, Next, Then, After that, Last or Finally.",
+   "Hedged or inferred: “If the priests had stayed on the bank, the people could not have known…” is the writer’s reasoning from 3:13-16, shown as a consequence of the order of steps.",
+   "Detail: “about two thousand cubits” is from 3:4. Cubit conversions are not used here.",
+   "Narrator: “The Jordan River was in flood”, “Each step depended on the one before it” comment on the structure. The flood is from 3:15 (“the Jordan overflows all its banks at harvest”)."
+  ],
+  "questions": [
+   {
+    "id": "w04-jordan-01-q01",
+    "passage": "w04-jordan-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did the people follow across the river?",
+    "options": [
+     {
+      "text": "A pillar of fire",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "A line of boats",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The ark carried by the priests",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Joshua’s staff",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ark",
+       "priests"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ark",
+       "priests"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ark",
+       "priests"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-jordan-01-q02",
+    "passage": "w04-jordan-01",
+    "type": "LI",
+    "strands": [
+     "TF5.1"
+    ],
+    "stem": "Why were the people told to keep a long way behind the ark?",
+    "options": [
+     {
+      "text": "Because the priests were slow",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "So they could see which way to go",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Because the ark was dangerous",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Because the water was deep",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "see which way"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "see which way",
+       "good distance"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "see which way",
+       "good distance"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-jordan-01-q03",
+    "passage": "w04-jordan-01",
+    "type": "LI",
+    "strands": [
+     "TF5.1"
+    ],
+    "stem": "What happened as soon as the priests’ feet touched the water?",
+    "options": [
+     {
+      "text": "The river grew wider",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The priests turned back",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The people started to sing",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The river stopped flowing",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stopped flowing",
+       "feet"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stopped flowing",
+       "feet"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stopped flowing",
+       "feet"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-jordan-01-q04",
+    "passage": "w04-jordan-01",
+    "type": "LI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Which step had to come right before the priests stood on dry ground in the middle of the river?",
+    "options": [
+     {
+      "text": "The officers gave an order",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "The river stopped flowing when their feet touched the water",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The people crossed over",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Joshua told the people to get ready",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feet",
+       "dry ground"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feet",
+       "dry ground"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feet",
+       "dry ground"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-jordan-01-q05",
+    "passage": "w04-jordan-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why were the people able to cross on dry ground?",
+    "options": [
+     {
+      "text": "The officers dug a trench",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The priests stepped into the river and the water stopped",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The people built a bridge",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The river was too shallow",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dry ground",
+       "stopped"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dry ground",
+       "stopped"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dry ground",
+       "stopped"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

@@ -372,7 +372,7 @@
     "passage": "w01-quiz-rahab",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "Where did the spies stay in Jericho?",
     "options": [
@@ -446,7 +446,7 @@
     "passage": "w01-quiz-rahab",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "Where did Rahab hide the spies?",
     "options": [
@@ -520,6 +520,7 @@
     "passage": "w01-quiz-rahab",
     "type": "LI",
     "strands": [
+     "CS5.1",
      "CS5.3"
     ],
     "stem": "Why did Rahab tell the king’s men that the spies had gone?",
@@ -614,6 +615,7 @@
     "passage": "w01-quiz-rahab",
     "type": "LI",
     "strands": [
+     "CS5.1",
      "CS5.3"
     ],
     "stem": "Why could Rahab let the spies down through her window?",
@@ -1217,7 +1219,7 @@
     "passage": "w01-quiz-moses",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "How long did the mother hide the baby at home?",
     "options": [
@@ -1306,7 +1308,7 @@
     "passage": "w01-quiz-moses",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "What did the mother make to keep the baby safe?",
     "options": [
@@ -1388,6 +1390,7 @@
     "passage": "w01-quiz-moses",
     "type": "LI",
     "strands": [
+     "CS5.1",
      "CS5.3"
     ],
     "stem": "Why did the baby’s sister stand a little way off?",
@@ -1467,6 +1470,7 @@
     "passage": "w01-quiz-moses",
     "type": "LI",
     "strands": [
+     "CS5.1",
      "CS5.3"
     ],
     "stem": "How did the king’s daughter feel when she saw the crying baby?",
@@ -1576,7 +1580,7 @@
     "passage": "w01-quiz-moses",
     "type": "I&I",
     "strands": [
-     "CS5.3"
+     "CS6.2"
     ],
     "stem": "What is the main idea of this passage?",
     "options": [
@@ -2161,7 +2165,7 @@
     "passage": "w01-quiz-lot",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "Who was Lot?",
     "options": [
@@ -2280,7 +2284,7 @@
     "passage": "w01-quiz-lot",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "How many trained men went with Abram?",
     "options": [
@@ -2364,6 +2368,7 @@
     "passage": "w01-quiz-lot",
     "type": "LI",
     "strands": [
+     "CS5.1",
      "CS5.3"
     ],
     "stem": "Why did Abram take his trained men with him?",
@@ -2528,7 +2533,8 @@
     "passage": "w01-quiz-lot",
     "type": "LI",
     "strands": [
-     "CS5.3"
+     "V5.1",
+     "CS5.1"
     ],
     "stem": "What does the word “attacked” tell us Abram’s men did?",
     "options": [
@@ -2607,7 +2613,7 @@
     "passage": "w01-quiz-lot",
     "type": "I&I",
     "strands": [
-     "CS5.3"
+     "CS6.2"
     ],
     "stem": "What is the main idea of this report?",
     "options": [
@@ -3243,7 +3249,7 @@
     "passage": "w01-quiz-amalek",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "Who went up the hill with Moses?",
     "options": [
@@ -3335,7 +3341,7 @@
     "passage": "w01-quiz-amalek",
     "type": "R",
     "strands": [
-     "CS5.3"
+     "TD1"
     ],
     "stem": "What happened when Moses held up his hand?",
     "options": [
@@ -3424,6 +3430,7 @@
     "passage": "w01-quiz-amalek",
     "type": "LI",
     "strands": [
+     "CS5.1",
      "CS5.3"
     ],
     "stem": "Why did Aaron and Hur hold up Moses’s hands?",
@@ -3528,7 +3535,8 @@
     "passage": "w01-quiz-amalek",
     "type": "LI",
     "strands": [
-     "CS5.3"
+     "V5.1",
+     "CS5.1"
     ],
     "stem": "What does “steady” tell us about Moses’s hands until the sun went down?",
     "options": [

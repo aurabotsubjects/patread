@@ -13,7 +13,7 @@ def T(id,title,genre,scr,facts,A,B,C,ledger,qs,smap=SM,headings=None,**extra):
                 p.append({'id':f's{n}','text':text.strip(),'facts':[f'F{x}' for x in f.split(',') if x]})
             lv[l].append(p)
     out=[]
-    for i,(ty,stem,right,wrong,f,clues) in enumerate(qs,1):
+    for i,(ty,stem,right,wrong,f,clues,*more) in enumerate(qs,1):
         opts=[{'text':right,'correct':True}]+[{'text':a,'trap':b} for a,b in wrong]
         random.Random(f'{id}{i}').shuffle(opts)
         for k,o in zip('ABCD',opts): o['key']=k
@@ -21,7 +21,7 @@ def T(id,title,genre,scr,facts,A,B,C,ledger,qs,smap=SM,headings=None,**extra):
         for l in 'ABC':
             hit=[s for p in lv[l] for s in p if {f'F{x}' for x in f}&set(s['facts'])]
             ev[l]={'spans':[{'sentence':s['id'],'from':0,'to':-1} for s in hit],'clues':[c for c in clues if any(c in s['text'] for s in hit)]}
-        out.append({'id':f'{id}-q{i:02}','passage':id,'type':ty,'strands':smap.get(ty,SM[ty]) if isinstance(smap,dict) else smap,'stem':stem,'options':opts,'evidence':ev,'levelsAvailable':list('ABC')})
+        out.append({'id':f'{id}-q{i:02}','passage':id,'type':ty,'strands':more[0] if more else (smap.get(ty,SM[ty]) if isinstance(smap,dict) else smap),'stem':stem,'options':opts,'evidence':ev,'levelsAvailable':list('ABC')})
     return {'id':id,'title':title,'genre':genre,'scripture':scr,'headings':headings,'week':2,'reviewed':None,'anchorFacts':{f'F{i}':x for i,x in enumerate(facts,1)},'levels':lv,'ledger':ledger,'questions':out,**extra}
 
 G=T('w02-gideon-01','Gideon and the Shrinking Army','narrative',['Judges 7:1-8'],
@@ -211,7 +211,7 @@ For a moment the king was silent.|Then he lifted up his voice and wept. ~8|"You 
 [('R','How many men did Saul take with him to hunt for David?','Three thousand',[('Twenty thousand','not-in-text'),('Three hundred','word-match'),('Thirty','word-match')],[1],['three thousand','Three thousand']),
 ('LI','Why did David feel troubled after he cut the robe?','He felt he should not treat the king that way',[('He had cut his own hand','not-in-text'),('He was afraid Saul had seen him','opposite'),('His men were angry with him','not-in-text')],[4,5],['troubled','must not','forbid']),
 ('LI','Why did David hold up the piece of robe?','To show he could have harmed Saul but did not',[('To prove he was a good tailor','not-in-text'),('To ask Saul to buy it','not-in-text'),('To make his men laugh','not-in-text')],[7],['robe','held up']),
-('LI','What does it show that David would not let his men attack Saul?','He respected Saul as the Lord’s chosen king',[('He was afraid of Saul’s soldiers','not-in-text'),('He wanted to be king himself that day','opposite'),('His men were too tired','not-in-text')],[5,6],['held back','chosen','not allow']),
+('LI','What does “crept” mean in this passage?','Moved slowly and quietly',[('Ran quickly and loudly','opposite'),('Jumped over a wall','not-in-text'),('Stood very still','opposite')],[4],['crept','quietly','with great care'],['V5.1']),
 ('CI','What does Saul’s weeping suggest about how he saw David at the end?','He knew David had treated him better than he deserved',[('He thought David was weak','opposite'),('He was sad that the cave was cold','not-in-text'),('He wanted to hunt David again','opposite')],[7,8],['wept','righteous','better'])],
 {'R':['TD1'],'LI':['CS5.1'],'CI':['CS5.3'],'I&I':['CS6.1']})
 
@@ -307,11 +307,16 @@ It might have ended there, but Naaman had sensible servants.|They came up to him
 That was a question that deserved an answer, and Naaman gave it by going down to the Jordan.|He dipped himself seven times, just as the man of God had said. ~7|And his skin became new, like the skin of a young boy, and he was clean. ~7''',
 ['Narrator: “Naaman had everything that a man could want, except one thing” and “That was a question that deserved an answer” comment on the story.','Sensory: “with his horses and chariots”, “in a rage”.','Not stated: the girl’s feelings about being taken captive. The text only says she was a captive (5:2).','Background note: “skin disease” is used for the condition the older translations call leprosy; this word covers several conditions. [Please verify.]'],
 [('R','Where did Elisha tell Naaman to wash?','In the river Jordan',[('In a spring near the king’s palace','not-in-text'),('In the river of Samaria','word-match'),('In a bowl at his door','not-in-text')],[4],['Jordan','wash']),
-('LI','Why did Naaman go to Israel?','A young girl said a prophet there could heal him',[('The king of Aram wanted to buy land','not-in-text'),('He wanted to see Elisha’s house','not-in-text'),('He was leading his army there','not-in-text')],[2,3],['prophet','heal']),
+('LI','What was a “commander”?','A leader of an army',[('A servant in a house','not-in-text'),('A prophet of Israel','word-match'),('A maker of letters','not-in-text')],[1],['commander','army'],['V5.1']),
 ('LI','Why was Naaman angry at Elisha’s message?','He expected Elisha to come out and make a show of healing him',[('He did not want to be clean','opposite'),('He thought the Jordan was too far away','not-in-text'),('He had not brought any gifts','not-in-text')],[5],['angry','furious','expected','thought']),
 ('LI','What did the servants mean by their question about doing a hard thing?','Washing in the river was easy, so he should do it',[('Naaman should wait for a better prophet','opposite'),('Naaman should go home','opposite'),('Naaman should fight the prophet','not-in-text')],[6],['hard','great thing','easy','Wash']),
 ('CI','What changed Naaman’s mind about washing in the river?','His servants’ advice that the task was easy',[('The king’s letter','true-but-irrelevant'),('The young girl’s story','true-but-irrelevant'),('Elisha coming out to him','opposite')],[5,6,7],['servants','spoke','dipped'])],
 {'R':['TD1'],'LI':['CS5.1'],'CI':['CS5.3'],'I&I':['CS6.1']})
+
+# A question that was swapped after the quiz was in use gets a new id, so results saved earlier stay valid.
+RENAME={'w02-quiz-saul-q04': 'w02-quiz-saul-q04v', 'w02-quiz-naaman-q02': 'w02-quiz-naaman-q02v'}
+for _t in (Q1,Q2,Q3,Q4):
+    for _q in _t['questions']: _q['id']=RENAME.get(_q['id'],_q['id'])
 
 # --- write, validate, review page -----------------------------------------------------------
 traps={'word-match','one-fact','opposite','true-but-irrelevant','wrong-tone','not-in-text','too-extreme'}

@@ -11,6 +11,7 @@ export function apply() {
   b.classList.toggle('calm', prefs.calm); b.classList.toggle('dys', prefs.dys); b.classList.toggle('tint', prefs.tint);
   document.documentElement.style.fontSize = prefs.size + '%';
   document.getElementById('calm')?.setAttribute('aria-pressed', prefs.calm);
+  dispatchEvent(new Event('lr:prefs'));
 }
 export function set(key, value) {
   prefs[key] = value; apply();

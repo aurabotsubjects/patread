@@ -1,0 +1,854 @@
+[
+ {
+  "id": "w04-manna-01",
+  "title": "Manna Every Morning",
+  "genre": "explanation",
+  "scripture": [
+   "Exodus 16:13-31"
+  ],
+  "headings": null,
+  "week": 4,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "In the evening quail came up and covered the camp",
+   "F2": "In the morning dew lay around the camp",
+   "F3": "When the dew lifted, thin flakes like frost lay on the ground",
+   "F4": "The people asked “What is it?” and Moses said it was the bread the Lord gave them",
+   "F5": "Each person was to gather as much as they needed",
+   "F6": "Those who gathered much had nothing left over, and those who gathered little had no lack",
+   "F7": "When the sun grew hot, the manna melted, so it had to be gathered early",
+   "F8": "On the sixth day they gathered twice as much so they would have food for the Sabbath"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "In the evening, quails came up and covered the camp.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "In the morning, dew lay all around the camp.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "When the dew lifted, thin flakes lay on the ground.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "They looked like frost.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The people asked, \"What is it?\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Moses said, \"It is the bread the Lord has given you.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Each person should gather as much as they need,\" said Moses.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Some people gathered a lot.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Some people gathered a little.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "But nobody had too much, and nobody had too little.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When the sun grew hot, the flakes melted.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "So the people had to gather them early in the morning.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "On the sixth day they gathered twice as much.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They did this so they would have food on the Sabbath.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The people called the food manna.",
+      "facts": []
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "That evening, flocks of quail came up and covered the camp.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The next morning, dew lay all around the camp.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "When the dew lifted, thin flakes lay on the desert ground, as fine as frost.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The people had never seen anything like it, so they asked one another, \"What is it?\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Moses told them, \"It is the bread the Lord has given you to eat.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The Lord also gave a rule: each person was to gather as much as they needed.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Some people gathered a lot, and some gathered only a little.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "But when they measured it out, those who gathered much had nothing left over, and those who gathered little did not go short.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The flakes could not be left on the ground all day, because when the sun grew hot they melted.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "So the people had to go out and gather them early in the morning.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "On the sixth day the people gathered twice as much as usual.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "They did this so that they would have food on the Sabbath, the day of rest.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The people called the food manna.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Each step happened because of the one before it.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The Israelites were in a desert, and the way they were fed there is explained in the book of Exodus with a clear chain of events.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "First, in the evening, flocks of quail came up and covered the camp.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "The next morning, dew lay all around the camp.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "When the dew lifted, thin flakes lay on the desert ground, as fine as frost.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The people had never seen anything like it, so they asked one another, \"What is it?\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Moses told them, \"It is the bread the Lord has given you to eat.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Then the Lord gave a rule: each person was to gather as much as they needed.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Some people gathered a lot, and some gathered only a little.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "But when they measured it out, those who gathered much had nothing left over, and those who gathered little did not go short.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The result was that everyone had enough.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The flakes could not be left on the ground all day, because when the sun grew hot they melted.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "That is why the people had to go out and gather them early in the morning.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "There was one more step.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "On the sixth day the people gathered twice as much as usual, so that they would have food on the Sabbath, the day of rest.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The people called the food manna, which in their own language sounded like the question they had first asked, \"What is it?\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Looking at the chain of events, each part has a reason.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "The people could eat because the manna fell.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "They could take only what they needed because the Lord set a rule.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "They had to hurry in the morning because the sun melted the flakes.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "And they gathered twice as much on the sixth day because of the Sabbath.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Explanation: the passage ties each step to its cause (so, because, that is why, the result was).",
+   "Narrator: “The result was that everyone had enough”, “The Israelites were in a desert…” and “There was one more step” comment on the structure.",
+   "Detail: “which in their own language sounded like the question they had first asked” is the writer’s gloss on 16:15 and 16:31, where the name is linked to “What is it?”. [Please verify the wording.]",
+   "Restraint: Sabbath-breaking and the manna that spoiled (16:20, 16:27-28) are left out to keep to the passage’s main chain of events.",
+   "Not stated: how much quail came. The text says it covered the camp (16:13)."
+  ],
+  "questions": [
+   {
+    "id": "w04-manna-01-q01",
+    "passage": "w04-manna-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What lay on the ground when the dew lifted?",
+    "options": [
+     {
+      "text": "Large stones",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Green grass",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Thin flakes, like frost",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Pools of water",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "frost",
+       "flakes"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "frost",
+       "flakes"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "frost",
+       "flakes"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-manna-01-q02",
+    "passage": "w04-manna-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How much was each person told to gather?",
+    "options": [
+     {
+      "text": "Only a handful",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "As much as they needed",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Twice as much as their neighbour",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "A basket each day",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as much as they"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as much as they"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as much as they"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-manna-01-q03",
+    "passage": "w04-manna-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the people gather twice as much on the sixth day?",
+    "options": [
+     {
+      "text": "So they would have food on the Sabbath",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Because they wanted to sell it",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Because the quail had gone",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Because the flakes melted faster",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sixth day",
+       "Sabbath"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sixth day",
+       "Sabbath"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sixth day",
+       "Sabbath"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-manna-01-q04",
+    "passage": "w04-manna-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the people have to gather the manna early in the morning?",
+    "options": [
+     {
+      "text": "It melted when the sun grew hot",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "It grew too heavy to carry",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It blew away in the wind",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It was hidden by the dew",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "melted",
+       "sun",
+       "early"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "melted",
+       "sun",
+       "early"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "melted",
+       "sun",
+       "early"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w04-manna-01-q05",
+    "passage": "w04-manna-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does the passage show about gathering the manna?",
+    "options": [
+     {
+      "text": "The manna lasted all week",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Those who gathered most were rich",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Everyone had enough, however much they gathered",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Only some people were fed",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nothing left over",
+       "did not go short"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nothing left over",
+       "did not go short"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
