@@ -22,19 +22,21 @@ function title(text) {
 }
 
 // The landing hero is a flipbook of 12 frames (art/hero-01.webp to hero-12.webp) that loops without end.
-const HERO_FRAMES = 12, HERO_FPS = 6, HERO_PINGPONG = false;
+// Play order: frame 3 (eyelids half closed) comes just before the closed frames 5 and 6, so the blink is open, half, closed, closed, mostly open, open.
+const HERO_FRAMES = 12, HERO_FPS = 4.5, HERO_PINGPONG = false, HERO_ORDER = [1, 2, 4, 3, 5, 6, 7, 8, 9, 10, 11, 12];
 function startHero() {
   const box = app.querySelector('.hero-anim');
   if (!box) return null;
   const frames = [...box.querySelectorAll('img')];
-  let i = 0, dir = 1, timer = 0, ready = false, seen = true;
+  let i = 0, p = 0, dir = 1, timer = 0, ready = false, seen = true;
   const show = n => { frames[i].classList.remove('on'); i = n; frames[i].classList.add('on'); };
+  const step = n => { p = n; show(HERO_ORDER[p] - 1); };
   const tick = () => {
-    if (HERO_PINGPONG) { if (i + dir < 0 || i + dir >= frames.length) dir = -dir; show(i + dir); } else show((i + 1) % frames.length);
+    if (HERO_PINGPONG) { if (p + dir < 0 || p + dir >= HERO_ORDER.length) dir = -dir; step(p + dir); } else step((p + 1) % HERO_ORDER.length);
   };
   const stop = () => { clearInterval(timer); timer = 0; };
   const play = () => { if (!timer && ready && seen && !document.hidden && !fx.still()) timer = setInterval(tick, 1000 / HERO_FPS); };
-  const sync = () => { if (fx.still()) { stop(); show(0); } else play(); };
+  const sync = () => { if (fx.still()) { stop(); step(0); } else play(); };
   const watcher = new IntersectionObserver(([e]) => { seen = e.isIntersecting; seen ? play() : stop(); });
   watcher.observe(box);
   addEventListener('lr:prefs', sync); document.addEventListener('visibilitychange', sync);
