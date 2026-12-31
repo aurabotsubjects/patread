@@ -1,0 +1,24 @@
+.planbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 16px 10px;border-bottom:var(--line);background:var(--sun);font-size:1rem}
+#planLinks{display:flex;flex-wrap:wrap;gap:8px;flex:1}
+#planLinks [aria-current]{background:var(--ink);color:#fff}
+.sheet{width:min(190mm,calc(100% - 24px));margin:16px auto;padding:7mm;background:#fff;border:var(--line);border-radius:18px;font-size:11pt;line-height:1.35}
+.sheet h1{margin:0;font-size:20pt}
+.sheet .sub{margin:1mm 0 3mm}
+.sheet h2{margin:3mm 0 1mm;font-size:14pt}
+.sheet p{margin:0 0 1mm}
+.sheet ul{margin:0;padding-left:5mm}
+.sheet table{width:100%;border-collapse:collapse}
+.sheet th,.sheet td{border:1px solid var(--ink);padding:.8mm 1.8mm;text-align:left;vertical-align:top}
+.sheet th{background:#fff0bd}
+.sheet .note{margin-top:3mm;font-size:9pt;color:#333}
+.line{height:7mm;border-bottom:1px solid #777}
+@page{size:A4;margin:10mm}
+@media print{
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .planbar{display:none}
+  .sheet{width:auto;margin:0;padding:0;border:0}
+  .sheet tr,.sheet li{break-inside:avoid}
+  .sheet h2{break-after:avoid}
+}
+
+.lesson+.lesson{break-before:page;margin-top:2em}

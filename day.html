@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Story Squad</title>
+<link rel="preload" href="fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/day.css">
+</head>
+<body class="day">
+<nav class="bar">
+  <a class="btn" href="index.html">Home</a>
+  <span class="daytabs" id="dayTabs"></span>
+  <a class="btn" id="planLink" href="plan.html">Lesson plan</a>
+  <span class="switch"><button id="vScreen" aria-pressed="true">Teaching screen</button><button id="vSheet" aria-pressed="false">Printed sheet</button></span>
+  <span class="tools sheetOnly">
+    <label><input type="checkbox" id="line"> Colouring-in</label>
+    <label><input type="checkbox" id="ans"> Answer key</label>
+    <button id="print">Print</button>
+  </span>
+  <span class="tools screenOnly">
+    <button id="smaller" aria-label="Smaller text">A−</button><button id="bigger" aria-label="Bigger text">A+</button>
+    <label><input type="checkbox" id="sound"> Sound</label>
+    <label><input type="checkbox" id="noMotion"> Animations off</label>
+  </span>
+</nav>
+
+<main id="screen">
+  <header class="stage">
+    <img class="buddy" id="buddy" alt="">
+    <h1></h1>
+  </header>
+  <div class="intro" id="secLearn">
+    <button class="snap" id="snap" aria-label="Show the big picture"><img class="pic" alt=""></button>
+    <p class="learn"></p>
+  </div>
+  <div class="cols">
+    <div class="main">
+      <article class="page" id="story"></article>
+      <section class="box" id="secFix">
+        <div class="boxhead"><h2>Fix it</h2><span id="fixCount"></span><button id="nextFix">Next fix</button></div>
+        <p class="tip" hidden></p>
+        <p id="fix"></p>
+      </section>
+      <section class="box" id="secTurn"><h2>Your turn</h2><p class="turn"></p></section>
+    </div>
+    <aside>
+      <div class="score"><strong id="found"></strong><span class="pips" id="pips" aria-hidden="true"></span></div>
+      <div id="keys"></div>
+      <p id="note" aria-live="polite">Pick a key to mark it.</p>
+      <div class="keytools"><button id="hint">Hint</button><button id="all">Show all</button><button id="clear">Clear</button></div>
+    </aside>
+  </div>
+  <footer class="steps">
+    <div class="stepbtns" id="steps"></div>
+    <div class="clock">
+      <output id="time">10:00</output>
+      <button id="timer">Start timer</button>
+      <button id="reset">Reset</button>
+    </div>
+  </footer>
+</main>
+
+<section id="sheet" hidden><div class="a4">
+  <div class="band"><b></b><span>Name ______________ Date ________</span></div>
+  <img class="pic" id="sheetPic" alt="">
+  <p class="learn"></p>
+  <div class="cols">
+    <div class="box"><h2>① Read: <span class="title"></span></h2><div id="paper"></div></div>
+    <div class="box"><h2>② Hunt: highlight and number</h2><ol id="hunt"></ol></div>
+  </div>
+  <div class="box"><h2>③ Fix it! Find 5 mistakes</h2><p class="tip" hidden></p><p id="paperFix"></p><div class="rule"></div><div class="rule"></div></div>
+  <div class="box"><h2>④ Your turn <span>Score ____ / 17</span></h2><p class="turn"></p><div class="rule"></div></div>
+</div></section>
+
+<dialog id="picDialog"><form method="dialog"><img class="pic" alt=""><button>Close picture</button></form></dialog>
+
+<script src="data/t1w01.js"></script>
+<script src="data/t1w02.js"></script>
+<script src="data/t1w03.js"></script>
+<script src="data/t1w04.js"></script>
+<script src="data/t1w05.js"></script>
+<script src="data/t1w06.js"></script>
+<script src="data/t1w07.js"></script>
+<script src="data/t1w08.js"></script>
+<script src="data/t1w09.js"></script>
+<script src="data/t1w10.js"></script>
+<script src="data/t2w01.js"></script>
+<script src="data/t2w02.js"></script>
+<script src="data/t2w03.js"></script>
+<script src="data/t2w04.js"></script>
+<script src="data/t2w05.js"></script>
+<script src="data/t2w06.js"></script>
+<script src="data/t2w07.js"></script>
+<script src="data/t2w08.js"></script>
+<script src="data/t2w09.js"></script>
+<script src="data/t2w10.js"></script>
+<script src="data/t3w01.js"></script>
+<script src="data/t3w02.js"></script>
+<script src="data/t3w03.js"></script>
+<script src="data/t3w04.js"></script>
+<script src="data/t3w05.js"></script>
+<script src="data/t3w06.js"></script>
+<script src="data/t3w07.js"></script>
+<script src="data/t3w08.js"></script>
+<script src="data/t3w09.js"></script>
+<script src="data/t3w10.js"></script>
+<script src="data/t4w01.js"></script>
+<script src="data/t4w02.js"></script>
+<script src="data/t4w03.js"></script>
+<script src="data/t4w04.js"></script>
+<script src="data/t4w05.js"></script>
+<script src="data/t4w06.js"></script>
+<script src="data/t4w07.js"></script>
+<script src="data/t4w08.js"></script>
+<script src="data/t4w09.js"></script>
+<script src="data/t4w10.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/day.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+{
+  "appName": "Story Squad",
+  "characters": [
+    {
+      "id": "tiko",
+      "name": "Tiko",
+      "day": "Monday",
+      "colour": "#f9b800",
+      "ink": "#1d140f",
+      "strength": "Strong verbs and action"
+    },
+    {
+      "id": "boomer",
+      "name": "Boomer",
+      "day": "Tuesday",
+      "colour": "#8e3fa0",
+      "ink": "#ffffff",
+      "strength": "Sound and rhythm"
+    },
+    {
+      "id": "coco",
+      "name": "Coco",
+      "day": "Wednesday",
+      "colour": "#a9d320",
+      "ink": "#1d140f",
+      "strength": "Description and colour"
+    },
+    {
+      "id": "chomp",
+      "name": "Chomp",
+      "day": "Thursday",
+      "colour": "#7d97c2",
+      "ink": "#1d140f",
+      "strength": "Dialogue and humour"
+    },
+    {
+      "id": "major",
+      "name": "Major",
+      "day": "Friday",
+      "colour": "#7a4a28",
+      "ink": "#ffffff",
+      "strength": "Show, don’t tell"
+    }
+  ],
+  "keys": {
+    "1": "Subject",
+    "2": "Verb",
+    "3": "Adjective",
+    "4": "Adverb or adverbial phrase",
+    "5": "Coordinating conjunction",
+    "6": "Subordinating conjunction",
+    "7": "Dependent clause",
+    "8": "Simile",
+    "9": "Metaphor",
+    "10": "Personification",
+    "11": "Alliteration",
+    "12": "Onomatopoeia",
+    "13": "Appositive",
+    "14": "Direct speech",
+    "15": "Idiom",
+    "16": "Short punchy sentence",
+    "17": "Linking word",
+    "18": "Imagery",
+    "19": "Compound sentence",
+    "20": "Complex sentence"
+  },
+  "terms": [
+    {
+      "term": 1,
+      "title": "Meet the Squad",
+      "skill": "Building sentences",
+      "start": "2027-02-02",
+      "end": "2027-04-09",
+      "weeks": [
+        {
+          "keys": "1, 2, 3, 4, 5, 8",
+          "story": "Meeting each character",
+          "editing": "Capitals, spelling"
+        },
+        {
+          "keys": "1, 2",
+          "story": "New school",
+          "editing": "End punctuation"
+        },
+        {
+          "keys": "3, 8",
+          "story": "Treehouse headquarters",
+          "editing": "Commas in lists"
+        },
+        {
+          "keys": "4 (adverbs)",
+          "story": "Sports day",
+          "editing": "Past tense verbs"
+        },
+        {
+          "keys": "4 (phrases)",
+          "story": "Beach trip",
+          "editing": "Comma after an opener"
+        },
+        {
+          "keys": "5",
+          "story": "Baking disaster",
+          "editing": "Comma before but, so"
+        },
+        {
+          "keys": "5, 8",
+          "story": "The class pet",
+          "editing": "Its and it’s"
+        },
+        {
+          "keys": "1, 2, 4",
+          "story": "Farm visit",
+          "editing": "Subject–verb agreement"
+        },
+        {
+          "keys": "3, 4, 5",
+          "story": "Rainy day",
+          "editing": "Apostrophes"
+        },
+        {
+          "keys": "Review 1–5, 8",
+          "story": "Term finale",
+          "editing": "Mixed"
+        }
+      ]
+    },
+    {
+      "term": 2,
+      "title": "The Great School Fair",
+      "skill": "Clauses and voice",
+      "start": "2027-04-27",
+      "end": "2027-07-02",
+      "weeks": [
+        {
+          "keys": "6",
+          "story": "Planning the fair",
+          "editing": "There, their, they’re"
+        },
+        {
+          "keys": "7",
+          "story": "The broken stall",
+          "editing": "Fragments"
+        },
+        {
+          "keys": "6, 7",
+          "story": "Mystery of the missing cake",
+          "editing": "Comma after a dependent clause"
+        },
+        {
+          "keys": "14",
+          "story": "Arguments and apologies",
+          "editing": "Speech marks"
+        },
+        {
+          "keys": "14",
+          "story": "Sales pitches",
+          "editing": "New speaker, new line"
+        },
+        {
+          "keys": "10",
+          "story": "Stormy night",
+          "editing": "Plural or possessive"
+        },
+        {
+          "keys": "11",
+          "story": "Band practice",
+          "editing": "To, too, two"
+        },
+        {
+          "keys": "17",
+          "story": "Building the maze",
+          "editing": "Run-on sentences"
+        },
+        {
+          "keys": "6, 10, 14",
+          "story": "Fair eve",
+          "editing": "Mixed"
+        },
+        {
+          "keys": "Review",
+          "story": "Fair day",
+          "editing": "Mixed"
+        }
+      ]
+    },
+    {
+      "term": 3,
+      "title": "Lost in the High Country",
+      "skill": "Style and impact",
+      "start": "2027-07-19",
+      "end": "2027-09-24",
+      "weeks": [
+        {
+          "keys": "9",
+          "story": "Setting out",
+          "editing": "Your and you’re"
+        },
+        {
+          "keys": "9, 8",
+          "story": "The river crossing",
+          "editing": "Tense consistency"
+        },
+        {
+          "keys": "16",
+          "story": "A noise at night",
+          "editing": "Run-on sentences"
+        },
+        {
+          "keys": "13",
+          "story": "Meeting a guide",
+          "editing": "Commas around appositives"
+        },
+        {
+          "keys": "13, 3",
+          "story": "The old hut",
+          "editing": "Was and were"
+        },
+        {
+          "keys": "19",
+          "story": "Splitting up",
+          "editing": "Comma in compound sentences"
+        },
+        {
+          "keys": "20",
+          "story": "Fog",
+          "editing": "Comma in complex sentences"
+        },
+        {
+          "keys": "19, 20",
+          "story": "Teamwork",
+          "editing": "Fragments"
+        },
+        {
+          "keys": "9, 13, 16",
+          "story": "Finding the way",
+          "editing": "Speech punctuation"
+        },
+        {
+          "keys": "Review",
+          "story": "Home again",
+          "editing": "Mixed"
+        }
+      ]
+    },
+    {
+      "term": 4,
+      "title": "The Squad’s Big Show",
+      "skill": "Writing like an author",
+      "start": "2027-10-11",
+      "end": "2027-12-17",
+      "weeks": [
+        {
+          "keys": "15",
+          "story": "Auditions",
+          "editing": "Commonly confused words"
+        },
+        {
+          "keys": "12",
+          "story": "Sound effects",
+          "editing": "Exclamation and question marks"
+        },
+        {
+          "keys": "18",
+          "story": "Painting the set",
+          "editing": "Commas"
+        },
+        {
+          "keys": "18, 9",
+          "story": "Stage fright",
+          "editing": "Possessive apostrophes"
+        },
+        {
+          "keys": "15, 14",
+          "story": "Rehearsal chaos",
+          "editing": "Speech punctuation"
+        },
+        {
+          "keys": "16, 17",
+          "story": "Everything goes wrong",
+          "editing": "Sentence boundaries"
+        },
+        {
+          "keys": "7, 13, 20",
+          "story": "Major’s secret",
+          "editing": "Grammar"
+        },
+        {
+          "keys": "8, 9, 10, 11, 12",
+          "story": "Opening night",
+          "editing": "Mixed"
+        },
+        {
+          "keys": "All (author’s choice)",
+          "story": "Encore",
+          "editing": "Mixed"
+        },
+        {
+          "keys": "All (showcase)",
+          "story": "Farewell",
+          "editing": "Students write the errors"
+        }
+      ]
+    }
+  ]
+}

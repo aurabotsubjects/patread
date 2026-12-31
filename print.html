@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Print centre</title><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/day.css">
+<style>
+#tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;padding:1rem}
+#pages{overflow-x:auto}.a4.plain{display:block;height:auto;min-height:276mm}
+.plain h1{font-size:18pt;margin:0 0 3mm}.plain table{width:100%;border-collapse:collapse;margin:2mm 0}
+.plain td,.plain th{border:1px solid #777;padding:1.2mm 2mm;text-align:left;vertical-align:middle}.plain img{width:8mm;height:8mm;display:block}
+.a4+.a4{break-before:page}.a4.ans .rule{display:none}
+@media print{#tools{display:none}#pages{overflow:visible}.a4+.a4{margin-top:0}}
+</style></head><body class="day">
+<div id="tools">
+<a class="btn" href="index.html">Home</a>
+<label>Term <select id="term"></select></label> <label>Week <select id="week"></select></label>
+<label>Print <select id="what"><option value="sheets">Student sheets (week)</option><option value="answers">Answer key (week)</option><option value="prompt">Teacher prompt sheet</option><option value="poster">Key poster</option></select></label>
+<label><input type="checkbox" id="line"> Colouring-in pictures</label>
+<button id="go" type="button">Print</button> <a class="btn" id="plans">Lesson plans</a>
+</div>
+<main id="pages"></main>
+<script src="js/fx.js"></script><script src="js/print.js"></script>
+</body></html>
