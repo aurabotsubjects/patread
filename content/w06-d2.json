@@ -1,0 +1,950 @@
+[
+ {
+  "id": "w06-joseph-02",
+  "title": "Joseph: A Profile",
+  "genre": "biography",
+  "scripture": [
+   "Genesis 39-41"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Joseph was taken to Egypt as a slave and served Potiphar, an officer of Pharaoh",
+   "F2": "The Lord was with Joseph, and Potiphar trusted him with everything",
+   "F3": "Joseph refused to do wrong, saying it would be a sin against God and a betrayal of his master",
+   "F4": "He was put in prison although he had not done the wrong he was accused of",
+   "F5": "In prison the keeper put Joseph in charge of the other prisoners",
+   "F6": "Joseph noticed that two prisoners looked sad and said that interpretations belong to God",
+   "F7": "He told Pharaoh that the answer was not in him, but that God would answer",
+   "F8": "He was thirty years old when he stood before Pharaoh and became ruler over Egypt",
+   "F9": "He gathered grain in the years of plenty and opened the storehouses when famine came"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Joseph was a slave in Egypt.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "His master was Potiphar, who served the king.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "The Lord was with Joseph.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Potiphar trusted him with everything.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Potiphar’s wife wanted Joseph to do wrong.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He said no.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"That would be a sin against God,\" he said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He would not cheat his master.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "But she told a lie, and he was put in prison, though he had not done it.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Even there, people trusted him.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "The man who ran the prison put him in charge of the others.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "One day Joseph saw that two men looked sad.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He asked them why.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He said the meaning of dreams belongs to God.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Later the king asked Joseph about a dream.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"It is not in me,\" said Joseph. \"God will answer.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Joseph was thirty years old when he became a ruler in Egypt.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "In the good years he saved grain.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "When hunger came, he opened the storehouses.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Joseph came to Egypt with nothing, not even his freedom.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He was a slave in the house of Potiphar, an officer of Pharaoh who was captain of the guard.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "The text tells us that the Lord was with him, and Potiphar saw it, so he trusted Joseph with everything he owned.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "When Potiphar’s wife tried to lead him into doing wrong, Joseph refused.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "His master had trusted him, he explained, and such a thing would be a great wickedness and a sin against God.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "She accused him anyway, and he was thrown into prison for something he had not done.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "He might have grown bitter and sat in a corner.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Instead, the keeper of the prison soon put him in charge of all the other prisoners.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "One morning Joseph noticed that two of them looked troubled, and he asked what was wrong.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Don’t interpretations belong to God?\" he said, and invited them to tell him their dreams.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "His great moment came when Pharaoh sent for him.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "\"It isn’t in me,\" Joseph told the king. \"God will give Pharaoh an answer of peace.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "He was thirty years old when he became ruler over the land of Egypt.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "During seven years of plenty he gathered grain, and when famine came he opened the storehouses so that people could buy food.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some people are remembered for one brave deed. Joseph is remembered for a long string of ordinary days on which he kept doing what was right when there was little reason to expect a reward.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Sold as a slave, he found himself in Egypt, serving Potiphar, an officer of Pharaoh and captain of the guard.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "The Lord was with him, the account says, and his master saw it, and placed all that he had in Joseph’s care.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Then came a test that nobody else was there to watch.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "Potiphar’s wife urged him to betray her husband, and Joseph would not, saying that his master had held nothing back from him except her, and asking how he could do such great wickedness and sin against God.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His honesty earned him no medal; it cost him almost everything he had gained. Falsely accused, he was locked in the king’s prison for a wrong he had refused to do.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Prison did not change the kind of man he was.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Before long the keeper had handed him charge of the other prisoners.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He still noticed other people’s troubles: seeing two officials looking downcast one morning, he asked why, and reminded them that the interpretation of dreams belongs to God.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "That habit of pointing away from himself held even in the palace.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "When the most powerful man in the land said he had heard that Joseph could explain dreams, he answered, \"It isn’t in me. God will give Pharaoh an answer of peace.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "At thirty years of age the former slave stood as ruler over all Egypt.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He did not squander the seven good years, but piled up grain like the sand of the sea, so that when famine gripped the lands he could open the storehouses.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Biography: built only from Genesis 39-41, plus the fact that he was sold (37).",
+   "Narrator: the opening reflection, “He might have grown bitter”, “nobody else was there to watch” (39:11 says none of the men of the house were inside), “His honesty earned him no medal” and “That habit of pointing away from himself” are comments.",
+   "Restraint: Potiphar’s wife’s demand is described as trying to lead him into wrong; it is not repeated.",
+   "Speech: “It isn’t in me. God will give Pharaoh an answer of peace” follows 41:16 closely (World English Bible, public domain).",
+   "“Piled up grain like the sand of the sea” follows 41:49."
+  ],
+  "questions": [
+   {
+    "id": "w06-joseph-02-q01",
+    "passage": "w06-joseph-02",
+    "type": "CI",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What seemed to matter most to Joseph when he refused to do wrong?",
+    "options": [
+     {
+      "text": "Winning the praise of everyone in the house",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Being paid more by the man he worked for",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Keeping out of prison for as long as he could",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Being true to God and to his master",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sin against God",
+       "master"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sin against God",
+       "wickedness",
+       "trusted",
+       "master"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sin against God",
+       "wickedness",
+       "master"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-02-q02",
+    "passage": "w06-joseph-02",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What can you infer from the keeper putting Joseph in charge?",
+    "options": [
+     {
+      "text": "The keeper had once been a slave in Potiphar’s house",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The keeper did not care what the prisoners were doing",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Joseph was the strongest of all the men in the prison",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Joseph had shown he could be trusted even in prison",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trusted",
+       "in charge",
+       "charge"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trusted",
+       "in charge",
+       "charge"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "charge"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-02-q03",
+    "passage": "w06-joseph-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does Joseph’s question to the two sad men show about him?",
+    "options": [
+     {
+      "text": "He noticed how other people were feeling",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He hoped that they would pay him for his help",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was too unhappy to think about anyone else",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to find out what crimes they had done",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sad"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "troubled",
+       "noticed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "downcast",
+       "noticed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-02-q04",
+    "passage": "w06-joseph-02",
+    "type": "CI",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is alike in the way Joseph spoke in prison and to Pharaoh?",
+    "options": [
+     {
+      "text": "Both times he gave the credit to God",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Both times he said dreams mean nothing",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Both times he boasted about his own skill",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Both times he asked to be set free at once",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-02-q05",
+    "passage": "w06-joseph-02",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "CS6.2"
+    ],
+    "stem": "Which sentence best sums up what drove Joseph?",
+    "options": [
+     {
+      "text": "He wanted to rule Egypt from the day he arrived there",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He did his best only when someone was watching him",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He kept trusting God and doing right in hard places",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He worked to save grain so that he could become rich",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lord",
+       "God",
+       "trusted"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lord",
+       "God",
+       "trusted"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lord",
+       "God"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

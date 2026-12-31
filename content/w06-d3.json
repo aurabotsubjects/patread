@@ -1,0 +1,1563 @@
+[
+ {
+  "id": "w06-peace-01",
+  "title": "Peace, Be Still",
+  "genre": "poem",
+  "scripture": [
+   "Mark 4:35-41"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "At evening Jesus said, \"Let us go over to the other side,\" and they set out in the boat",
+   "F2": "A great windstorm arose and waves beat into the boat until it was filling",
+   "F3": "Jesus was asleep in the stern on a cushion",
+   "F4": "They woke him and asked if he did not care that they were dying",
+   "F5": "He woke, rebuked the wind and said to the sea, \"Peace! Be still!\"",
+   "F6": "The wind stopped and there was a great calm",
+   "F7": "He asked why they were so afraid and had no faith",
+   "F8": "In awe they asked who this was, that even the wind and sea obeyed him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The day was done, the light was low.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"Let’s cross the lake,\" said he.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "They pushed the boat out from the shore",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "and sailed out quietly.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "A great wind roared across the lake.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The waves jumped like wild goats.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "They splashed and crashed inside the boat",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "until it filled with water.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "But Jesus slept there at the back,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "his head upon a pillow.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The storm could shout, the storm could shake,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "he did not stir at all.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "They woke him up. \"Teacher!\" they cried.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Do you not care? We die!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He stood and told the wind to stop.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He said, \"Peace! Be still!\" to the sea.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "The wind lay down like a tired dog.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The lake was smooth and flat.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Why are you so afraid?\" he asked.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "\"Where is your faith?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "They looked at him with shaking hearts.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "\"Who is this man?\" they said.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "\"The wind and waves do what he says!\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The sun slipped down behind the hills,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "the evening air grew cool.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Let us go over to the other side,\"",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "he said, and they set out.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then down there rushed a mighty wind",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "that howled like hungry wolves,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "and wave on wave leapt over the side",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "until the boat was filling.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Yet in the stern, upon a cushion,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "the Teacher lay asleep,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "as quiet as a child at home",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "while all the dark was roaring.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "They shook him by the shoulder then.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Teacher!\" their voices broke,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"do you not care that we are dying?\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The black waves slapped the boards.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "He rose. He spoke into the gale,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "he spoke against the foam:",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Peace!\" to the wind, and to the sea",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "two quiet words, \"Be still.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "The wind lay down like a weary dog,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "the water smoothed its face,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "and where the thunder of it had been",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "there was a great, wide calm.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "\"Why are you so afraid?\" he asked.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "\"How is it you have no faith?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s27",
+      "text": "They feared him more than they feared the storm,",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "and whispered, man to man,",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s29",
+      "text": "\"Who then is this? The very wind",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "and sea obey his voice.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Evening folded the hills away",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "and laid a purple hush on the water,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "when the Teacher, weary from the crowds, said,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Let us go over to the other side.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "So out they pushed, with other boats beside them,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "and not one person aboard suspected",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "what the night was about to bring down on them,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "the sail flapping, the ropes creaking,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "the shore shrinking to a thin dark line.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Then the wind came down like an army",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "with no warning and no mercy,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "and the waves stood up and hurled themselves aboard",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "till the little boat sat heavy, swallowing the lake.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "And he slept.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "In the stern, on a cushion, he slept,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "while the sky tore itself to rags above him",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "while grown men feared for their lives.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "\"Teacher!\" It was half a cry and half a complaint.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Do you not care that we are dying?\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "He woke. He did not snatch an oar.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "He did not bail a single drop.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "He rebuked the wind as a master calls off a hound,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "and to the heaving sea he said, \"Peace! Be still!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s24",
+      "text": "And the wind ceased.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "It did not fade by slow degrees.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "The waves forgot what they had been doing.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "A great calm spread from rim to rim,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "so very still that they could hear the water drip from their sleeves.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "\"Why are you so afraid?\" he asked them.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "\"How is it that you have no faith?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s31",
+      "text": "The storm was over, yet they trembled still,",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "their clothes clinging, their arms aching,",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s33",
+      "text": "for something greater than a storm sat with them in the boat.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s34",
+      "text": "\"Who then is this,\" they asked each other,",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "\"that even the wind and the sea obey him?\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Poem: an original poem on Mark 4:35-41. The poem, not Scripture, carries the figurative language.",
+   "Poet’s figures: waves like wild goats (A), wind like hungry wolves (B) or an army (C), wind lying down like a dog, the water’s “face”, the sky torn “to rags”.",
+   "Added: shaking him by the shoulder (B).",
+   "Sensory: purple evening, cool air, creaking ropes, drips from sleeves. “Weary from the crowds” is inferred from 4:1-36 and his sleeping.",
+   "Added: “He did not snatch an oar. He did not bail” and “half a cry and half a complaint” are the poet’s comments; the verses do not say the men bailed or rowed.",
+   "“They feared him more than they feared the storm” (B) and “something greater than a storm” (C) interpret 4:41, which says they were greatly afraid.",
+   "Depicting Jesus: by words and actions only."
+  ],
+  "questions": [
+   {
+    "id": "w06-peace-01-q01",
+    "passage": "w06-peace-01",
+    "type": "CI",
+    "strands": [
+     "CS6.2",
+     "TF5.2"
+    ],
+    "stem": "How do the images of the wind change from the storm to the calm?",
+    "options": [
+     {
+      "text": "From something cold and icy to something burning hot",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "From something small and weak to something strong",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "From something gentle and kind to something cruel",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "From something wild and fierce to something at rest",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "roared",
+       "lay down",
+       "smooth"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "howled",
+       "lay down",
+       "calm",
+       "smooth"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "army",
+       "ceased",
+       "calm"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-peace-01-q02",
+    "passage": "w06-peace-01",
+    "type": "LI",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "Why does the poet set the sleeping beside the roaring storm?",
+    "options": [
+     {
+      "text": "To show that the boat was a comfortable place to rest",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "To show how calm he was while others were in danger",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To show that he had not noticed where the boat was going",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To show that the storm was too quiet to wake anyone",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "slept",
+       "roared",
+       "storm"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "roaring"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "slept"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-peace-01-q03",
+    "passage": "w06-peace-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What do the words “Do you not care” tell us about the men?",
+    "options": [
+     {
+      "text": "They were too busy to notice how bad the waves were",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They were angry because he had taken their cushion",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "They were so frightened that they felt forgotten",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "They were sure that he would soon stop the storm",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "care",
+       "die"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "care",
+       "dying"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "care",
+       "dying"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-peace-01-q04",
+    "passage": "w06-peace-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does the way the Teacher speaks to the wind and sea show?",
+    "options": [
+     {
+      "text": "He could give them orders",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He was waiting for them to tire themselves out",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was frightened of what they might do",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He was asking them politely for help",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stop",
+       "Be still"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Be still",
+       "spoke"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Be still",
+       "rebuked"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-peace-01-q05",
+    "passage": "w06-peace-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "Why were the men still shaken after the sea was calm?",
+    "options": [
+     {
+      "text": "Their boat was still full of cold water",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "They had seen wind and sea obey him",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He had told them that the boat would sink",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They thought a second storm was on its way",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "do what he says",
+       "Who"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "obey",
+       "Who"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "obey",
+       "Who"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,922 @@
+[
+ {
+  "id": "w06-joseph-03",
+  "title": "Joseph in Prison",
+  "genre": "narrative",
+  "scripture": [
+   "Genesis 40"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Pharaoh was angry with his chief cupbearer and chief baker and put them in the prison where Joseph was",
+   "F2": "Both men dreamed in one night, and in the morning Joseph saw they were sad",
+   "F3": "Joseph said that interpretations belong to God and asked to hear the dreams",
+   "F4": "The cupbearer dreamed of a vine with three branches, and he pressed the grapes into Pharaoh’s cup",
+   "F5": "Joseph said that in three days Pharaoh would give the cupbearer his job back",
+   "F6": "Joseph asked the cupbearer to remember him, because he had done nothing to deserve the dungeon",
+   "F7": "The baker dreamed of three baskets on his head, with birds eating from the top one, and Joseph said he would be put to death in three days",
+   "F8": "On the third day, Pharaoh’s birthday, it happened just as Joseph had said",
+   "F9": "The chief cupbearer did not remember Joseph but forgot him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The king of Egypt was angry with two of his servants.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "One carried his cup and one baked his bread.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He put them in the prison where Joseph was.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "One night both men had a dream.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "In the morning Joseph saw that they were sad.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"God knows what dreams mean,\" he said. \"Tell me.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The cupbearer said, \"I saw a vine with three branches.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "I squeezed its grapes into the king’s cup.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"In three days you will have your job back,\" said Joseph.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Please remember me. I did nothing to deserve this dungeon.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When the baker heard this good news, he spoke too.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"I had three baskets on my head, and birds ate from the top one.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Joseph told him sad news: in three days he would be put to death.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Three days later it was the king’s birthday.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Everything happened just as Joseph had said.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "But the cupbearer did not remember Joseph.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "He forgot him.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Two important servants had offended Pharaoh: his chief cupbearer and his chief baker.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The king was so angry that he locked them up in the very prison where Joseph was held, and Joseph was given the job of looking after them.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "One night each man had a dream.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "When Joseph came in next morning, he could see at once from their faces that they were sad.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Don’t interpretations belong to God?\" he said. \"Please tell it to me.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The cupbearer went first.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "He had seen a vine with three branches that budded, blossomed and grew ripe grapes, which he pressed into Pharaoh’s cup and handed to the king.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Joseph told him that the three branches were three days, and that Pharaoh would soon give him his old job back.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"But remember me,\" he pleaded, \"for I have done nothing that they should put me into the dungeon.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Encouraged, the baker described three baskets of white bread on his head, with birds eating the food out of the top one.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Joseph did not soften the truth: in three days Pharaoh would have him put to death.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The third day was Pharaoh’s birthday.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He made a feast, and everything happened exactly as Joseph had said.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Yet the chief cupbearer did not remember Joseph.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Back in the bright palace, he forgot him.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Kings have long memories for insults. When his chief cupbearer and his chief baker offended him, Pharaoh flung them both into the prison where Joseph was confined, and the captain of the guard put them in Joseph’s care.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "There came a night on which each of them dreamed.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "By morning their faces were so downcast that Joseph, who had troubles enough of his own, noticed and asked the reason.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Don’t interpretations belong to God?\" he said. \"Please tell it to me.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The cupbearer described a vine with three branches, which budded, burst into blossom and hung heavy with ripe clusters; he took the grapes, pressed them into Pharaoh’s cup and placed it in the king’s hand.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Within three days, Joseph told him, Pharaoh would lift up his head and restore him to his office.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then came the one favour he asked: \"Remember me when it goes well with you, for I was stolen away from my own land, and here too I have done nothing to deserve this dungeon.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The baker, hearing such a hopeful answer, hurried to tell of three baskets of white bread upon his head, and of birds that ate from the uppermost one.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "This time there was no comfort to give, and Joseph told him honestly that within three days he would be put to death.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "On the third day Pharaoh held a birthday feast, and each man’s fate unfolded precisely as Joseph had foretold.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "One would think that nobody could forget such a thing.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "The cupbearer, however, with his own troubles over and at the king’s elbow, did not remember Joseph; he forgot him completely, and for poor Joseph the dungeon door stayed firmly shut.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Genesis 40 in the order of the verses.",
+   "Narrator: “Kings have long memories for insults”, “who had troubles enough of his own”, “This time there was no comfort to give” and “One would think that nobody could forget such a thing” are comments.",
+   "Added wording: “bright palace”, “at the king’s elbow” and “the dungeon door stayed shut” are imagery.",
+   "Hedged: “Encouraged” follows 40:16, which says the baker saw that the interpretation was good.",
+   "Restraint: the baker’s death (40:19, 22) is stated as “put to death” without its details."
+  ],
+  "questions": [
+   {
+    "id": "w06-joseph-03-q01",
+    "passage": "w06-joseph-03",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Joseph ask the two men what was wrong?",
+    "options": [
+     {
+      "text": "Pharaoh had told him to question them both",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He had dreamed the same dream as they had",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He wanted them to leave the prison sooner",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He could see that they looked sad",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sad"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sad"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "downcast"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-03-q02",
+    "passage": "w06-joseph-03",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What can you infer about Joseph from his words “Remember me”?",
+    "options": [
+     {
+      "text": "He hoped the man would help him get out",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He wanted the man to stay in prison with him",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He was afraid the man would forget his dream",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "He was happy to stay in the dungeon for ever",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "remember",
+       "dungeon"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "remember",
+       "dungeon"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Remember",
+       "dungeon"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-03-q03",
+    "passage": "w06-joseph-03",
+    "type": "CI",
+    "strands": [
+     "CS6.1",
+     "CS5.3"
+    ],
+    "stem": "Why might the baker have been eager to tell his dream?",
+    "options": [
+     {
+      "text": "Joseph had promised to help him to escape",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He already knew that his dream meant danger",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The king had asked to hear it at his feast",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The cupbearer had just been given good news",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "job back",
+       "three days"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "job back",
+       "Encouraged",
+       "three days"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "restore",
+       "hopeful",
+       "three days"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-03-q04",
+    "passage": "w06-joseph-03",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What shows that Joseph’s words about the dreams could be trusted?",
+    "options": [
+     {
+      "text": "Joseph was the person looking after the two servants",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "On the third day both things happened as he said",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The baker asked him to explain what his dream meant",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "The cupbearer told him that the vine had three branches",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Three days",
+       "just as"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "third day",
+       "exactly"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "third day",
+       "precisely"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-03-q05",
+    "passage": "w06-joseph-03",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "How would Joseph most likely have felt as the days went by?",
+    "options": [
+     {
+      "text": "Let down, because no help came",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Pleased, because he had been set free",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Relieved, because the baker had returned",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Proud, because the king sent him gifts",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgot",
+       "remember"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgot",
+       "remember"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgot",
+       "remember"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

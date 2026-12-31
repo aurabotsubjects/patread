@@ -1,0 +1,4373 @@
+[
+ {
+  "id": "w06-quiz-sun",
+  "title": "The Day the Sun Stood Still",
+  "genre": "narrative",
+  "scripture": [
+   "Joshua 10:1-14"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The king of Jerusalem and four other Amorite kings attacked Gibeon because Gibeon had made peace with Israel",
+   "F2": "The men of Gibeon sent to Joshua asking him to come quickly and save them",
+   "F3": "The Lord told Joshua not to fear them, for he had given them into his hands",
+   "F4": "Joshua marched all night from Gilgal and came on them suddenly",
+   "F5": "As the enemy fled, the Lord threw great hailstones from the sky, which killed more than the swords did",
+   "F6": "Joshua asked in front of Israel for the sun to stand still and the moon to stay",
+   "F7": "The sun stayed in the middle of the sky and did not hurry to set for about a whole day",
+   "F8": "There was no day like it, when the Lord listened to a man, for the Lord fought for Israel"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The people of Gibeon had made peace with Israel.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "This made the king of Jerusalem very afraid.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He and four other kings went to attack Gibeon.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The men of Gibeon sent a message to Joshua.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Come quickly and save us!\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The Lord said to Joshua, \"Do not be afraid of them. I have given them into your hands.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Joshua and his army marched all night.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "They came on the enemy by surprise.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The enemy ran away.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Then the Lord sent huge hailstones from the sky.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The hail killed more of them than the swords did.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then Joshua spoke to the Lord where all Israel could hear.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Sun, stand still! Moon, stay where you are!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "And the sun stood still in the middle of the sky.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "It was delayed. It did not go down for about a whole day.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "There was never another day like it.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The Lord listened to a man, for the Lord was fighting for Israel.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The city of Gibeon had made peace with Israel, and when the king of Jerusalem heard of it he was alarmed.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He joined with four other Amorite kings, and together they marched against Gibeon.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "The people of Gibeon quickly sent word to Joshua at his camp in Gilgal.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Don’t abandon us,\" they begged. \"Come up quickly and save us!\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The Lord told Joshua, \"Don’t fear them, for I have delivered them into your hands. Not one of them will stand against you.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Joshua did not wait for morning.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "He marched all night from Gilgal and fell upon the five armies before they expected him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The enemy broke and fled.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "As they ran, the Lord hurled great hailstones down from the sky, and more of them died from the hail than by the swords of Israel.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Daylight was precious, and there was still work to do.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Joshua spoke to the Lord, and in the sight of all Israel he said, \"Sun, stand still on Gibeon! Moon, stop in the valley of Aijalon!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The sun stayed in the middle of the sky, delayed, and did not hurry to set for about a whole day.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "There has been no day like it, before or since, when the Lord listened to the voice of a man; for the Lord fought for Israel.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A promise can be tested very soon after it is made. Gibeon had only just made peace with Israel when the king of Jerusalem, alarmed at the news, called on four other Amorite kings, and the five of them brought their armies against the city.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Surrounded, the men of Gibeon sent an urgent plea to Joshua at Gilgal: \"Don’t abandon your servants! Come up to us quickly and save us!\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Before he met them, the Lord gave Joshua his assurance: \"Don’t fear them, for I have delivered them into your hands.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Joshua acted on it at once, marching through the whole night, uphill from Gilgal, so that he burst upon the five armies when they least expected him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "In one single moment the whole picture was turned about, and the besiegers turned into fugitives.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "As they streamed away down the slopes, the Lord cast great stones of hail upon them from the sky, so that the hail claimed more lives than the swords of Israel did.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Yet a victory half won may be lost again in the dark, when even a badly beaten army can slip away, gather itself and return.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Then Joshua spoke to the Lord and, in the hearing of all his people, uttered words that no general had any right to expect an answer to: \"Sun, stand still on Gibeon; and you, moon, in the valley of Aijalon!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "And the sun halted in the midst of the sky and delayed its going down for about a whole day.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The writer pauses in wonder to say that there was no day like it before or after, when the Lord heeded the voice of a man, for the Lord himself was fighting for Israel.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Joshua 10:1-14 in the order of the verses.",
+   "Narrator: “A promise can be tested…”, “Joshua did not wait for morning”, “Daylight was precious”, “a victory half won may be lost again in the dark” and “no general had any right to expect” are comments. The verses do not give Joshua’s reason for asking.",
+   "Added wording: “uphill” and “down the slopes” come from the lie of the land and “the descent of Beth Horon” (10:11). Background note: source needed for “uphill”.",
+   "Restraint: the killing is stated only through the comparison of hail and swords.",
+   "Note: readers understand what happened to the sun in different ways. The retelling reports what the text says and does not explain it.",
+   "10:13 also mentions the book of Jashar; this is left out."
+  ],
+  "questions": [
+   {
+    "id": "w06-quiz-sun-q01",
+    "passage": "w06-quiz-sun",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Who asked Joshua to come and save them?",
+    "options": [
+     {
+      "text": "The army camped at Gilgal",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "The four Amorite kings",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "The king of Jerusalem",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "The people of Gibeon",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Gibeon",
+       "save us"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Gibeon",
+       "save us"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Gibeon",
+       "save us"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-sun-q02",
+    "passage": "w06-quiz-sun",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the five kings attack Gibeon?",
+    "options": [
+     {
+      "text": "It had refused to help the five kings",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It had made peace with Israel",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "It had asked the sun to stand still",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "It had attacked Jerusalem first",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "peace",
+       "afraid",
+       "Gibeon"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "peace",
+       "alarmed",
+       "Gibeon"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "peace",
+       "alarmed",
+       "Gibeon"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-sun-q03",
+    "passage": "w06-quiz-sun",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does it mean to say that the sun “delayed” going down?",
+    "options": [
+     {
+      "text": "Night came far sooner than anyone expected",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Thick clouds hid the sun from the whole army",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The sun rose later than usual that morning",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It stayed up much longer than usual",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "delayed",
+       "go down",
+       "whole day"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurry",
+       "delayed",
+       "whole day"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "delayed",
+       "whole day"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-sun-q04",
+    "passage": "w06-quiz-sun",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why could Joshua be confident as he set out?",
+    "options": [
+     {
+      "text": "The Lord had told him he would win",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "His army had rested well all night",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He knew that hail was going to fall",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The five kings had already run away",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "given"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fear",
+       "delivered"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fear",
+       "delivered"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-sun-q05",
+    "passage": "w06-quiz-sun",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is the main message of this story?",
+    "options": [
+     {
+      "text": "Hail can be more dangerous than a sharp sword",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Cities should not make peace with their neighbours",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "A night march is a good way to surprise an enemy",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "The Lord fought for Israel in a way like no other",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lord",
+       "never another day"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lord",
+       "no day like it"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Lord",
+       "no day like it"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w06-quiz-oil",
+  "title": "The Widow and the Jar of Oil",
+  "genre": "narrative",
+  "scripture": [
+   "2 Kings 4:1-7"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "A widow of one of the prophets’ men told Elisha that her husband had died",
+   "F2": "A man she owed money to was coming to take her two sons as slaves",
+   "F3": "Elisha asked what she had in the house, and she had only a pot of oil",
+   "F4": "Elisha told her to borrow many empty jars from her neighbours",
+   "F5": "She shut the door and poured oil while her sons brought the jars",
+   "F6": "When all the jars were full, the oil stopped",
+   "F7": "Elisha told her to sell the oil, pay her debt and live on the rest"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A woman came to Elisha.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"My husband has died,\" she said.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"He loved the Lord.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Now my creditor, a man I owe money, is coming to take my two boys as slaves.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"What do you have in your house?\" asked Elisha.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Nothing,\" she said, \"but one pot of oil.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Go to your neighbours,\" said Elisha. \"Borrow empty jars. Get lots of them!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Then shut the door and pour oil into all those jars.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "She went home and shut the door.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Her sons brought the jars to her, and she poured.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The oil kept coming.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "One jar was full, then another, and another.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"Bring me one more,\" she said.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"There are no more,\" said her son.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Then the oil stopped.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "She went and told Elisha.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "\"Go and sell the oil,\" he said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"Pay what you owe. You and your sons can live on the rest.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "One day a widow cried out to the prophet Elisha for help.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Her husband, one of the group who followed the prophets, had died, although he had honoured the Lord.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Now her creditor, the man to whom she owed money, was coming to take her two children as slaves.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"What can I do for you?\" said Elisha. \"Tell me, what do you have in the house?\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "She answered sadly that she had nothing at all in the whole house except one pot of oil.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Go around to all your neighbours,\" he told her, \"and borrow empty jars. Don’t just borrow a few.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Then go in, shut the door, and pour oil into all those containers.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "So she did just as she had been told. She went home, shut the door behind herself and her sons, and began to pour.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The boys kept bringing jars, and she kept filling them, setting each full one aside.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "At last she said, \"Bring me another jar.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"There isn’t another one,\" her son replied. And the oil stopped flowing.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "She hurried back to the man of God with her news.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "\"Go, sell the oil and pay your debt,\" said Elisha, \"and you and your sons can live on what is left.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Trouble does not always wait politely for grief to finish before it knocks at the door. A widow whose husband had belonged to the company of the prophets came crying to Elisha: her husband, who had feared the Lord, was dead.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Worse still, the creditor to whom money was owed now meant to seize her two children and make them his slaves.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Elisha’s reply was a surprising one.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Instead of speaking about money, he asked what she had in the house, and she could name only one thing, a single pot of oil.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "It can hardly have seemed much to set against a debt that might cost her both her sons.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "His instruction was stranger still: she was to go to her neighbours and borrow empty containers, and not merely a few of them.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then, he said, she was to shut the door and pour oil into all of them. The account records no argument or complaint from her.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Imagine the neighbours’ faces as jar after jar left their houses, empty, and perhaps a few questions followed her down the street.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Behind a shut door, with no crowd to watch, she tipped her little pot while her sons carried the vessels to her and set the full ones aside.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "One vessel filled, and then another, and still the little pot went on giving more.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The stream did not fail while there was anywhere for it to go.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Only when her son told her that not one empty jar remained did the oil stop.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "When she brought the news to the man of God, he told her to sell the oil, settle her debt, and support herself and her sons on the remainder.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: 2 Kings 4:1-7 in the order of the verses.",
+   "Narrator: “Trouble does not always wait…”, “Elisha’s reply was a surprising one”, “Imagine the neighbours’ faces” and “The stream did not fail while there was anywhere for it to go” are comments.",
+   "Added wording: “with no crowd to watch” follows from the shut door.",
+   "Level A says “a man I owe money” for “creditor”; the debt is the family’s."
+  ],
+  "questions": [
+   {
+    "id": "w06-quiz-oil-q01",
+    "passage": "w06-quiz-oil",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What was the only thing the widow had in her house?",
+    "options": [
+     {
+      "text": "Many empty jars",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "A pot of oil",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A bag of money",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "A jar of flour",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "oil"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "oil"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "oil"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-oil-q02",
+    "passage": "w06-quiz-oil",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What is a “creditor”, like the man who was coming for the boys?",
+    "options": [
+     {
+      "text": "Someone who follows a prophet",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Someone who is owed money",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Someone who borrows empty jars",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Someone who gives away gifts",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "owe",
+       "creditor"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "owe",
+       "owed",
+       "creditor",
+       "debt"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "owe",
+       "owed",
+       "creditor",
+       "debt"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-oil-q03",
+    "passage": "w06-quiz-oil",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why was it important to borrow many jars?",
+    "options": [
+     {
+      "text": "The creditor had asked to be paid with empty jars",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The more jars she had, the more oil she could get",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Her own pot was broken and could not hold the oil",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The neighbours wanted to get rid of their old jars",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lots",
+       "jars",
+       "stopped",
+       "stop"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "few",
+       "jars",
+       "stopped",
+       "stop"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "few",
+       "stop"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-oil-q04",
+    "passage": "w06-quiz-oil",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How did the oil solve the widow’s problem?",
+    "options": [
+     {
+      "text": "Giving it to the creditor would free her husband",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Sharing it with neighbours would repay their jars",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Keeping it in jars would stop the man finding her",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Selling it would pay the debt and feed her family",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sell",
+       "Pay",
+       "live"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sell",
+       "pay",
+       "debt",
+       "live"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sell",
+       "debt"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-oil-q05",
+    "passage": "w06-quiz-oil",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does the widow’s action show about her trust in Elisha?",
+    "options": [
+     {
+      "text": "She waited to see the oil before borrowing any jars",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "She asked her neighbours whether his idea was sensible",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "She did what he said, though it may have seemed odd",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "She sold her pot of oil before she went to see him",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Borrow",
+       "poured",
+       "pour"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrow",
+       "pour"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "borrow"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w06-quiz-anoint",
+  "title": "The Youngest Son",
+  "genre": "narrative",
+  "scripture": [
+   "1 Samuel 16:1-13"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The Lord told Samuel to fill his horn with oil and go to Jesse, for he had chosen a king from among Jesse’s sons",
+   "F2": "Samuel was afraid Saul would kill him, and was told to take a heifer and offer a sacrifice",
+   "F3": "When Samuel saw Eliab he thought this must be the chosen one",
+   "F4": "The Lord said that people look at the outward appearance but the Lord looks at the heart",
+   "F5": "Seven of Jesse’s sons passed before Samuel and none was chosen",
+   "F6": "The youngest son was out keeping the sheep, and Samuel said they would not sit down until he came",
+   "F7": "The Lord said to anoint him, and Samuel anointed David among his brothers",
+   "F8": "The Spirit of the Lord came mightily on David from that day"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The Lord said to Samuel, \"Fill your horn with oil.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Go to Jesse. I have chosen one of his sons to be king.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Samuel was afraid. \"If King Saul hears of it, he will kill me,\" he said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The Lord told him to take a young cow and make an offering to God.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Samuel saw Jesse’s oldest son, Eliab.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"This must be the one!\" he thought.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "But the Lord said, \"No. People look at the outside. I look at the heart.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Seven sons walked past Samuel.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The Lord did not choose any of them.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Are these all your sons?\" asked Samuel.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"There is still the youngest,\" said Jesse. \"He is looking after the sheep.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "\"Send for him,\" said Samuel. \"We will not sit down until he comes.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "When David came, the Lord said, \"Anoint him. He is the one.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Samuel poured oil on David in front of his brothers.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "From that day the Spirit of the Lord was with David in power.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "\"Fill your horn with oil and go to Jesse of Bethlehem,\" the Lord told Samuel, \"for I have provided a king for myself among his sons.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Samuel hesitated, because if Saul heard of it he would kill him.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "So the Lord told him to take a heifer with him and offer a sacrifice.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "In Bethlehem, Samuel invited Jesse and his sons.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "As soon as he saw Eliab, the eldest, he thought, \"Surely this is the one the Lord will anoint.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "But the Lord said, \"Don’t look on his face or how tall he is. Man looks at the outward appearance, but the Lord looks at the heart.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "One after another, seven of Jesse’s sons passed before the prophet, and each time the answer was the same: not this one.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Are all your children here?\" Samuel asked.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "There was still the youngest, Jesse said, who was out keeping the sheep.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Send and get him,\" said Samuel, \"for we will not sit down until he comes.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When the boy arrived, fresh from the fields, the Lord said, \"Arise, anoint him, for this is he.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "There among his brothers, Samuel poured the oil on David, and from that day the Spirit of the Lord came powerfully upon him.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Samuel was still grieving over Saul when the Lord sent him on a new errand: he was to fill his horn with oil and go to Jesse the Bethlehemite, among whose sons God had provided himself a king.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "It was a dangerous errand, for, as Samuel pointed out, Saul would kill him if he heard of it, and so he was told to take a heifer and go to offer a sacrifice.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "When Jesse’s sons came in, Eliab, the eldest, caught the prophet’s eye at once, as an eldest son with a fine bearing might well do, and Samuel was privately certain that here stood the Lord’s anointed.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "He was mistaken.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"Don’t look on his face, or on the height of his stature,\" said the Lord, \"for man looks at the outward appearance, but the Lord looks at the heart.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Abinadab came next, then Shammah, until seven sons had passed by, and not one of them had been chosen.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The old man, we may imagine, watched each of his fine sons go by and wondered more and more what the Lord could still be waiting for, with so fine a row of sons before him.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Was that all? Jesse admitted, almost as an afterthought, that there remained the youngest, who was minding the sheep.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Samuel would not so much as sit down to eat until the lad had been fetched.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "At last, with everyone still waiting, in he came, ruddy from the open air, with fine eyes, and the word came: \"Arise, anoint him, for this is he.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "So the shepherd was anointed in the midst of his elder brothers, and from that day forward the Spirit of the Lord rushed mightily upon David.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: 1 Samuel 16:1-13 in the order of the verses.",
+   "Narrator: “It was a dangerous errand”, “He was mistaken”, “Was that all?” and “almost as an afterthought” are comments; the last is an inference from Jesse not bringing David in.",
+   "Added wording: what Jesse was wondering, and “every one still waiting”, are imagined.",
+   "Added wording: “fresh from the fields” and “ruddy from the open air”: the text says he was ruddy, not why.",
+   "Simplified: the elders of Bethlehem trembling (16:4-5) is left out.",
+   "Translation point: “we will not sit down” (16:11); “to eat” in Level C explains it."
+  ],
+  "questions": [
+   {
+    "id": "w06-quiz-anoint-q01",
+    "passage": "w06-quiz-anoint",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Who did Samuel first think would be chosen?",
+    "options": [
+     {
+      "text": "Eliab",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Jesse",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "David",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Saul",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Eliab"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Eliab"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Eliab"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-anoint-q02",
+    "passage": "w06-quiz-anoint",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does it mean to “anoint” someone in this story?",
+    "options": [
+     {
+      "text": "To give them a horn that they can blow loudly",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "To pour oil on them to show they are chosen",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To invite them to sit down and eat with a prophet",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To send them out into the fields to mind sheep",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "oil"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "oil",
+       "anoint"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "oil",
+       "anoint"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-anoint-q03",
+    "passage": "w06-quiz-anoint",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why was David not there when his brothers met Samuel?",
+    "options": [
+     {
+      "text": "He was out looking after the sheep",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He had gone to buy oil for the prophet",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "He was hiding from the king’s soldiers",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He did not want to be chosen as king",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sheep",
+       "youngest"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sheep",
+       "youngest"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sheep",
+       "youngest"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-anoint-q04",
+    "passage": "w06-quiz-anoint",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why was Samuel wrong about Eliab?",
+    "options": [
+     {
+      "text": "He did not know that Eliab was Jesse’s son",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He thought that Eliab was the youngest son",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He chose before Eliab had walked into the room",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He judged by what he could see on the outside",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "outside",
+       "heart"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "outward",
+       "face",
+       "tall",
+       "heart"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "outward",
+       "face",
+       "height",
+       "heart"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-anoint-q05",
+    "passage": "w06-quiz-anoint",
+    "type": "CI",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What does the choice of David show?",
+    "options": [
+     {
+      "text": "The eldest son in a family is always chosen",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "A prophet can always tell who will be chosen",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Only people who keep sheep can become kings",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "God’s choice may not be the one people expect",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heart",
+       "youngest",
+       "Anoint"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heart",
+       "youngest",
+       "anoint"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heart",
+       "youngest",
+       "anoint"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w06-quiz-bart",
+  "title": "The Man by the Jericho Road",
+  "genre": "poem",
+  "scripture": [
+   "Mark 10:46-52"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Bartimaeus, a blind beggar, sat by the road as Jesus was leaving Jericho with a great crowd",
+   "F2": "When he heard it was Jesus, he cried out, \"Jesus, son of David, have mercy on me!\"",
+   "F3": "Many told him to be quiet, but he shouted much more",
+   "F4": "Jesus stopped and told them to call him",
+   "F5": "He threw off his cloak, jumped up and came to Jesus",
+   "F6": "Jesus asked what he wanted, and he said he wanted to see again",
+   "F7": "Jesus said his faith had made him well, and at once he could see and followed him on the road"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A blind man sat beside the road.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "His name was Bartimaeus.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He begged there every day.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The road led out of Jericho.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He heard the feet, he heard the noise:",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "a crowd was passing by.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"It is Jesus!\" someone said.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "And then he gave a cry:",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"Jesus, son of David, hear!",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Have mercy now on me!\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Be quiet!\" many people said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He shouted all the more.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Then Jesus stopped upon the road.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Call him here,\" said he.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The man threw off his old warm coat",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "and jumped up eagerly.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "\"What do you want?\" asked Jesus.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"Teacher, I want to see.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Your faith has made you well,\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "he said. \"Go on your way.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "At once the dark was gone away.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "He saw the sky, the sand.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "He did not stay beside the road.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "He followed, glad and new.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Where the road runs out of Jericho",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "and dust lies soft and deep,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "blind Bartimaeus sat and begged",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "with little he could keep.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "He held his cloak about his knees",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "against the morning air,",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "and waited for a kindly coin",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "from someone stopping there.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "He could not see the passing crowd,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "he only heard its tread,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "and when he learned that Jesus came,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "he lifted up his head.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"Son of David!\" loud he called,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"have mercy, Lord, on me!\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Hush!\" said many, \"hold your tongue!\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "But louder still cried he.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "The footsteps halted on the stones.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The chatter dropped and fled.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Call him,\" Jesus said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "The beggar flung aside his cloak",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "and sprang up from his bed of dust.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s22",
+      "text": "\"What would you have me do for you?\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "The answer came out plain:",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "\"Rabboni, what I long for most",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "is that I see again.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s26",
+      "text": "\"Go your way. Your faith,\" he said,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "\"has made you well.\" And light",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "came pouring in like morning",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s29",
+      "text": "at the ending of the night.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s30",
+      "text": "He did not wander home alone",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "or sit where he had been,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "but followed Jesus up the road,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s33",
+      "text": "the first road he had seen.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Outside the walls of Jericho,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "where travellers come and go,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "sat Bartimaeus, blind, who begged",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "from voices passing low.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He kept his cloak about his knees,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "he held his hand out wide,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "and listened for the clink of coins",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "from strangers passing by his side.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He knew the mornings by their warmth,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "the evenings by their chill,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "and all the faces he never saw",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "went by him, as they will.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "But on that day the road was loud,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "a river of a throng,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "and someone let the name fall out,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "and something in him, strong",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "as any spring beneath a rock,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "broke upward in a shout:",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"O Son of David, pity me!",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "Have mercy!\" he cried out.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "The many turned and hissed at him",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "to hold his noisy tongue,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "as if a beggar had no right",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "to call to anyone.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s25",
+      "text": "He would not let the moment pass,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "he would not be subdued;",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "the more they tried to stifle him,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "the louder he pursued.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "And Jesus stood. The river stopped.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "The dust hung in the morning air.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "Of all the voices on that road",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "he chose the beggar’s prayer.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s33",
+      "text": "\"Go, call him,\" was the word.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s34",
+      "text": "He cast away the cloak he wore",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "the instant that he heard,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s36",
+      "text": "and leapt, and came with outstretched hands.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s37",
+      "text": "\"What shall I do for you?\" \"I plead,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s38",
+      "text": "Rabboni, let me see again.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s39",
+      "text": "He named his deepest need.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s40",
+      "text": "\"Go on your way; your faith,\" said he,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s41",
+      "text": "\"has made you whole.\" And then",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s42",
+      "text": "the colours rushed upon his eyes,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s43",
+      "text": "the sky, the road, the men.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s44",
+      "text": "And though he had been told to go,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s45",
+      "text": "the way he chose to wend",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s46",
+      "text": "was on the road that Jesus walked,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s47",
+      "text": "a follower and friend.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Poem: an original poem on Mark 10:46-52.",
+   "Added: that he begged there “every day” (A).",
+   "Poet’s imagery: “a river of a throng”, strength like a spring under a rock, light “like morning”, “colours rushed upon his eyes”.",
+   "Sensory and hedged: dust, warmth and chill; “as if a beggar had no right” is the poet’s reading of the rebuke.",
+   "Added: “friend” (C) goes beyond the text, which says he followed. “Again” reflects “that I may see again” (10:51).",
+   "Depicting Jesus: by words and actions only."
+  ],
+  "questions": [
+   {
+    "id": "w06-quiz-bart-q01",
+    "passage": "w06-quiz-bart",
+    "type": "LI",
+    "strands": [
+     "TF5.2"
+    ],
+    "stem": "What do the pictures of light or colour near the end of the poem show?",
+    "options": [
+     {
+      "text": "The crowd had waited there all night",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "The man could see after being blind",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The man had just woken from a sleep",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "A lamp had been lit beside the road",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dark"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "light",
+       "morning"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s42",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s43",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s44",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s45",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s46",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s47",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "colours"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-bart-q02",
+    "passage": "w06-quiz-bart",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What do the man’s louder shouts show about him?",
+    "options": [
+     {
+      "text": "He was determined not to miss his chance",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He was angry that nobody had given him money",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He did not hear the people telling him to hush",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to make the crowd go away home",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "more",
+       "shouted",
+       "shout"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "louder"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "more",
+       "louder",
+       "shout"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-bart-q03",
+    "passage": "w06-quiz-bart",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the man throw off his cloak and jump up?",
+    "options": [
+     {
+      "text": "He had become too hot sitting in the sun",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He wanted to give the coat to the crowd",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was trying to hide from the people there",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He was eager to get to Jesus quickly",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "jumped",
+       "eagerly"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sprang",
+       "flung"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leapt",
+       "instant",
+       "cast"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-bart-q04",
+    "passage": "w06-quiz-bart",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is the main idea of this poem?",
+    "options": [
+     {
+      "text": "People who cannot see should stay away from roads",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "A man’s faith would not be hushed, and he was healed",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A beggar should be careful not to lose his cloak",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "A crowd walking out of a city can be very noisy",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "faith",
+       "mercy",
+       "quiet"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "faith",
+       "mercy",
+       "Hush"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s42",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s43",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s44",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s45",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s46",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s47",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "faith",
+       "mercy"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-quiz-bart-q05",
+    "passage": "w06-quiz-bart",
+    "type": "C&E",
+    "strands": [
+     "TF5.3"
+    ],
+    "stem": "Why does the poet give us the man’s cry in his own words?",
+    "options": [
+     {
+      "text": "To make the crowd sound kinder than it really was",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To explain where the city of Jericho can be found",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To show that he was not really sure whom to call",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To let the reader hear how strongly he needed help",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "mercy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "mercy"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "mercy"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

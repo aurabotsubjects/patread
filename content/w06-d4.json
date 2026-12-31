@@ -1,0 +1,947 @@
+[
+ {
+  "id": "w06-lake-01",
+  "title": "The Storm on the Lake",
+  "genre": "narrative",
+  "scripture": [
+   "Mark 4:35-41"
+  ],
+  "headings": null,
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "After teaching all day, when evening came, Jesus said they should cross to the other side",
+   "F2": "They left the crowd and took him in the boat, and other small boats went too",
+   "F3": "A great windstorm arose and waves broke into the boat so that it was filling",
+   "F4": "Jesus was asleep on a cushion in the stern",
+   "F5": "The disciples woke him and asked if he did not care that they were dying",
+   "F6": "He rebuked the wind and told the sea to be still, and there was a great calm",
+   "F7": "He asked why they were so afraid and had no faith",
+   "F8": "They were greatly afraid and asked who this was, that wind and sea obeyed him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Jesus had been teaching all day.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "When evening came, he said, \"Let’s go over to the other side.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "His friends left the crowd and took him in the boat.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Some other small boats went too.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then a big storm blew up.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The wind was very strong.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Waves came over the side, and the boat began to fill with water.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Where was Jesus?",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "He was at the back of the boat, fast asleep on a cushion.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The men woke him.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Teacher!\" they said. \"Don’t you care that we are about to die?\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Jesus woke up.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He told the wind to stop.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Peace! Be still!\" he said to the sea.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The wind stopped, and everything was calm.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then he asked them, \"Why are you so afraid? Do you still have no faith?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "The men were very afraid.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"Who is this?\" they asked each other. \"Even the wind and the sea obey him!\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "All day long Jesus had been teaching a huge crowd beside the lake.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "When evening came he said to his disciples, \"Let us go over to the other side.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "So they left the crowd behind and took him with them in the boat, just as he was, and a few other small boats set out as well.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Out on the open water, a great windstorm swept down.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Waves beat against the boat and broke over the side, until it was nearly swamped.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "And what was Jesus doing?",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "He was in the stern, the back of the boat, sound asleep on a cushion.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The disciples, several of whom were fishermen, shook him awake.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Teacher,\" they cried, \"don’t you care that we are dying?\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "He got up, rebuked the wind and said to the sea, \"Peace! Be still!\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "At once the wind dropped, and there was a great calm.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then he turned to them.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "\"Why are you so afraid?\" he asked. \"How is it that you have no faith?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "They should have felt nothing but relief.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Instead they were filled with a great fear, and said to one another, \"Who then is this, that even the wind and the sea obey him?\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It had been a long day. So great was the crowd by the lake that Jesus had taught them from a boat, and as evening fell he said to his disciples, \"Let us go over to the other side.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Leaving the multitude on the shore, they took him along in the boat just as he was, without stopping to prepare, and other small boats followed.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "A furious squall came down upon them, and the waves crashed into the boat so violently that it was already filling.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Picture the boat riding lower with every wave, and water slopping about their ankles.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Meanwhile, in the stern, with his head on a cushion, Jesus slept.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Perhaps only a man who was utterly worn out, or utterly at peace, could have slept through such a din; perhaps he was both.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Either way, the contrast is hard to miss: everything around him was in uproar, and he was still.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The disciples, among them men who had worked these waters for years, could bear it no longer.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "They woke him with a question that was more reproach than request: \"Teacher, don’t you care that we are dying?\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "He rose and rebuked the wind, and he spoke to the sea as though it could hear him: \"Peace! Be still!\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The wind ceased, and a great calm settled where the chaos had been.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "His next words were not about the weather.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "\"Why are you so afraid?\" he asked. \"How is it that you have no faith?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Strangely, the calm did not comfort them straight away.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "A deeper fear took hold, and they asked one another, \"Who then is this, that even the wind and the sea obey him?\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Mark 4:35-41 in the order of the verses.",
+   "Sensory: “riding lower” and “slopping about their ankles” (C) picture the filling boat.",
+   "Narrator: “Where was Jesus?”, “They should have felt nothing but relief”, “His next words were not about the weather” and “as though it could hear him” are comments.",
+   "Hedged: “Perhaps only a man who was utterly worn out…”.",
+   "From elsewhere: teaching from a boat is in Mark 4:1; several disciples being fishermen is in Mark 1:16-20. These are not in 4:35-41.",
+   "Added wording: “without stopping to prepare” reads “just as he was”; “more reproach than request” is the writer’s reading of their question.",
+   "Translation point: 4:40 reads “How is it that you have no faith?” (World English Bible); other versions read “Have you still no faith?” (Level A).",
+   "Depicting Jesus: by words and actions only."
+  ],
+  "questions": [
+   {
+    "id": "w06-lake-01-q01",
+    "passage": "w06-lake-01",
+    "type": "CI",
+    "strands": [
+     "CS6.1",
+     "IC5.2"
+    ],
+    "stem": "A student says the storm was a bad one. Which clue supports this best?",
+    "options": [
+     {
+      "text": "Some other small boats set out across the lake too",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "He was lying with his head resting on a cushion",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "It was evening when they left the crowd behind",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Even men who were with him thought they would die",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "die",
+       "fill"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dying",
+       "swamped"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dying",
+       "fill",
+       "filling"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-lake-01-q02",
+    "passage": "w06-lake-01",
+    "type": "CI",
+    "strands": [
+     "CS6.1",
+     "CS5.3"
+    ],
+    "stem": "Which inference about Jesus is best supported by his sleeping?",
+    "options": [
+     {
+      "text": "He was too ill to get up from the cushion",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was not troubled by the storm",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He wanted the disciples to be frightened",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He did not know that there was a boat",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "afraid"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "afraid"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "slept",
+       "afraid"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-lake-01-q03",
+    "passage": "w06-lake-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does the question “don’t you care” suggest the disciples felt?",
+    "options": [
+     {
+      "text": "Pleased that he was getting some rest",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Sure that the boat was perfectly safe",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Upset that he was not helping them",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Sorry that they had woken him too soon",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "care",
+       "die"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "care",
+       "dying"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "care",
+       "dying",
+       "reproach"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-lake-01-q04",
+    "passage": "w06-lake-01",
+    "type": "CI",
+    "strands": [
+     "CS6.1",
+     "IC5.2"
+    ],
+    "stem": "Someone says, “The disciples already knew who Jesus was.” What best challenges this?",
+    "options": [
+     {
+      "text": "In the storm they call him by the name Teacher",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "In the evening they leave the crowd on the shore",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "At the end they ask one another who he is",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "At the start they take him with them in the boat",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Who"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Who"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Who"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-lake-01-q05",
+    "passage": "w06-lake-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why were the disciples afraid even after the wind had stopped?",
+    "options": [
+     {
+      "text": "He had told them that a worse storm was coming",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They had seen a power they could not explain",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The calm made it too hard for them to row home",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They thought the other boats had all gone under",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "obey",
+       "afraid"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "obey",
+       "fear"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "obey",
+       "fear"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

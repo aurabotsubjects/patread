@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "w06-joseph-01",
+  "title": "How Joseph Went from the Pit to the Palace",
+  "genre": "explanation",
+  "scripture": [
+   "Genesis 37",
+   "Genesis 39-41"
+  ],
+  "headings": [
+   "At home: from favourite son to the pit",
+   "In Egypt: from slave to prisoner",
+   "At last: from prison to the palace"
+  ],
+  "week": 6,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Jacob loved Joseph more than his other sons and gave him a special coat, so his brothers hated him",
+   "F2": "Joseph told dreams in which his family bowed to him, and his brothers hated him even more",
+   "F3": "His brothers threw him into a pit and then sold him for twenty pieces of silver, and he was taken to Egypt",
+   "F4": "In Potiphar’s house the Lord was with Joseph, and Potiphar put him in charge of everything",
+   "F5": "Potiphar’s wife told a lie about Joseph, and Potiphar put him in prison",
+   "F6": "In prison Joseph explained the cupbearer’s dream, and it came true, but the cupbearer forgot him",
+   "F7": "Two years later Pharaoh had dreams nobody could explain, and the cupbearer remembered Joseph",
+   "F8": "Joseph said God would give the answer, explained the dreams and advised storing grain",
+   "F9": "Pharaoh put Joseph in charge of all Egypt"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Jacob loved his son Joseph more than his other sons.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He gave him a coat of many colours.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "So his brothers hated him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Then Joseph told them his dreams, where his family bowed down to him.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The brothers hated him even more.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They threw him into a pit.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then they sold him for twenty pieces of silver, and he was taken to Egypt.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "In Egypt, a man named Potiphar bought him.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "The Lord was with Joseph, so his work went well.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Potiphar put him in charge of everything.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "But Potiphar’s wife told a lie about him.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Potiphar was angry and put Joseph in prison.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "There Joseph explained a dream for the king’s cupbearer.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The dream came true, but the cupbearer forgot Joseph.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Two years later, the king of Egypt had strange dreams.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "No one could explain them.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Then the cupbearer remembered Joseph.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"God will give the answer,\" said Joseph.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "He said a great hunger was coming, so grain must be saved.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "The king put Joseph in charge of all Egypt.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "How does a boy at the bottom of a pit come to rule a country? Follow the chain, one link at a time.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "It began at home. Jacob loved Joseph more than all his other sons and gave him a coat of many colours, so his brothers hated him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Joseph then told them dreams in which his family bowed down to him, and they hated him all the more.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "As a result, they threw him into an empty pit and later sold him for twenty pieces of silver, and so he was carried to Egypt.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "There a man named Potiphar bought him.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Because the Lord was with Joseph, everything he did went well, and Potiphar put him in charge of his whole house.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then Potiphar’s wife told a lie about him, and her angry husband locked him in prison.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "There Joseph explained a dream for Pharaoh’s cupbearer, the servant who brought the king his drink.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "It came true exactly, but once the cupbearer was free, he forgot all about Joseph.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Two whole years passed.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Then Pharaoh, the king of Egypt, had two dreams that none of his wise men could explain, and at last the cupbearer remembered.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Joseph was hurried out of the dungeon.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "He said that the answer would come from God, explained that seven years of famine would follow seven years of plenty, and advised Pharaoh to store grain.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Pharaoh was so impressed that he put Joseph in charge of all Egypt.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A pit and a palace seem as far apart as two places can be. Yet in Joseph’s story each step leads on to the next, rather like stones across a river.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The first cause lay in his own family, for Jacob loved Joseph more than any of his other sons and made him a coat of many colours, and the brothers, seeing this, hated him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "His dreams, in which first sheaves of grain and then the sun, moon and stars bowed down to him, fed that hatred until it grew.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The result was terrible: they stripped him of his coat, threw him into a dry pit and sold him for twenty pieces of silver to traders who carried him off to Egypt.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "One might expect his story to end there, with a slave forgotten in a foreign land.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Instead, the Lord was with him, and his master Potiphar, noticing how everything prospered in his hands, trusted him with all that he had.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then came another fall, for Potiphar’s wife accused him falsely, and he was thrown into prison although he had done nothing to deserve it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Even there a door opened a crack: he explained the dream of the king’s cupbearer, who was soon restored to his post, just as Joseph had said, and promptly forgot him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "For two full years nothing seemed to happen.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "But when Pharaoh was troubled by dreams that not one of his magicians could explain, the cupbearer’s memory woke, and Joseph was fetched from the dungeon.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Refusing to take the credit, Joseph said that God would give the answer, explained that seven years of plenty would be swallowed by seven years of famine, and proposed that grain be stored while there was plenty.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Pharaoh, who had heard many clever men and been helped by none, set this prisoner over the whole land of Egypt.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Explanation: Genesis 37 and 39-41 told as a chain of causes. Genesis 38 is about Judah and is not used.",
+   "Narrator: the opening questions and images (“stones across a river”, “a door opened a crack”, “memory woke”), “One might expect his story to end there” and “Pharaoh, who had heard many clever men and been helped by none” are comments.",
+   "Cause links: the text states that the brothers hated him for the coat and the dreams (37:4, 37:8). “So” and “As a result” joining later events are the explanation’s own reading.",
+   "Restraint: Potiphar’s wife’s demand (39:7-12) is summed up only as a lie told about him.",
+   "Translation point: the “coat of many colours” may also be read as a long coat with sleeves.",
+   "Note: 37:28 can be read as the brothers or as passing Midianites drawing Joseph out of the pit and selling him; 45:4 has Joseph say his brothers sold him. This retelling follows 45:4."
+  ],
+  "questions": [
+   {
+    "id": "w06-joseph-01-q01",
+    "passage": "w06-joseph-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "TF5.1"
+    ],
+    "stem": "What started the chain of events that took Joseph to Egypt?",
+    "options": [
+     {
+      "text": "A famine in the land where he lived",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "His brothers’ hatred of him",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Potiphar’s need for a new slave",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "His wish to see Egypt for himself",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hated",
+       "sold"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hated",
+       "sold"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hated",
+       "hatred",
+       "sold"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-01-q02",
+    "passage": "w06-joseph-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "TF5.1"
+    ],
+    "stem": "Why did Potiphar put Joseph in charge of his house?",
+    "options": [
+     {
+      "text": "He saw that Joseph’s work went well",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "His wife told him to trust the new slave",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Joseph asked him for an important job",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Joseph had explained a dream for him",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "went well",
+       "in charge"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "went well",
+       "in charge"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "prospered",
+       "trusted"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-01-q03",
+    "passage": "w06-joseph-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "TF5.1"
+    ],
+    "stem": "How did being in prison help lead Joseph to Pharaoh?",
+    "options": [
+     {
+      "text": "He was freed for working hard and walked to the palace",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He met a man who later told Pharaoh about him",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He wrote down his own dreams for Pharaoh to read",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He met Pharaoh when the king visited the prison",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cupbearer",
+       "remembered"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cupbearer",
+       "remembered"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cupbearer",
+       "memory"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-01-q04",
+    "passage": "w06-joseph-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Pharaoh put Joseph in charge of Egypt?",
+    "options": [
+     {
+      "text": "Joseph explained the dreams and gave a plan",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Joseph asked Pharaoh to pay him for waiting",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Joseph was the only man who had stored any grain",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Joseph had been the king’s cupbearer before",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dreams",
+       "grain",
+       "saved"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dreams",
+       "grain",
+       "store"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dreams",
+       "grain",
+       "store"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w06-joseph-01-q05",
+    "passage": "w06-joseph-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.2",
+     "TF5.1"
+    ],
+    "stem": "Which sentence best explains how this text is organised?",
+    "options": [
+     {
+      "text": "It compares the life of Joseph with that of Pharaoh",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It gives reasons why dreams should not be shared",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "It lists facts about Egypt under different topics",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It follows one cause and its result to the next",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "So",
+       "so",
+       "Then"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "so",
+       "Then",
+       "result"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "so",
+       "Then",
+       "result",
+       "cause"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
