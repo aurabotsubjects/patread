@@ -1,0 +1,848 @@
+[
+ {
+  "id": "w07-joseph-03",
+  "title": "Joseph’s Brothers Come Home",
+  "genre": "recount",
+  "scripture": [
+   "Genesis 45:16-28",
+   "Genesis 46:1-7",
+   "Genesis 46:28-30"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Pharaoh was pleased to hear that Joseph’s brothers had come, and said to bring their father, using wagons from Egypt",
+   "F2": "Joseph gave them wagons and food for the journey and told them not to quarrel on the way",
+   "F3": "They told Jacob that Joseph was still alive, and at first he did not believe them",
+   "F4": "When Jacob heard Joseph’s words and saw the wagons, his spirit revived",
+   "F5": "Jacob said he would go and see his son before he died",
+   "F6": "At Beersheba God told Jacob not to be afraid, and promised to go down to Egypt with him",
+   "F7": "Jacob’s whole family travelled to Egypt with their children and their animals",
+   "F8": "Joseph went in his chariot to Goshen to meet his father and wept on his neck for a long time"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The king of Egypt heard that Joseph’s brothers had come.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He was pleased. \"Bring your father here,\" he said. \"Take wagons for the journey.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Joseph gave his brothers wagons and food.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Do not quarrel on the way,\" he told them.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The brothers went home to their father, Jacob.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"Joseph is still alive!\" they said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Jacob could not believe it. For many years he had thought his son was dead.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then he heard what Joseph had said, and he saw the wagons.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "His spirit revived, and his heart was strong again.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"My son is alive!\" he said. \"I will go and see him before I die.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "On the way, Jacob stopped at Beersheba.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "God spoke to him at night. \"Do not be afraid to go to Egypt,\" God said. \"I will go with you.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "So the whole family went, with their children and their animals.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Joseph rode in his chariot to meet his father.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He hugged him and cried for a long time.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "News travels fast in a palace.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "When Pharaoh heard that Joseph’s brothers had come, he was pleased, and he told Joseph to send them for their father and to let them take wagons from Egypt for the little ones and their mothers.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Joseph gave them the wagons, food for the road and new clothes, with extra gifts for Benjamin.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "As they set off he gave them one piece of advice: \"See that you don’t quarrel on the way.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "They came to Jacob in the land of Canaan and told him, \"Joseph is still alive, and he is ruler over all Egypt!\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Jacob’s heart went faint, for he did not believe them.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "For many long years he had believed that his son was dead.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "But then they told him everything Joseph had said, and he saw the wagons that had been sent to carry him, and his spirit revived.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"It is enough,\" he said. \"Joseph my son is still alive. I will go and see him before I die.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "On the way he stopped at Beersheba to offer sacrifices.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "There God spoke to him in a vision of the night: \"Don’t be afraid to go down into Egypt, for I will make of you a great nation there. I will go down with you.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then the wagons rolled on.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Jacob went with his sons, his daughters, his grandchildren and all their animals.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Joseph made his chariot ready and went up to Goshen to meet his father.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He fell on his neck and wept there a good while.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The last part of a long story is often the part we have been waiting for without quite daring to expect it.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The report that Joseph’s brothers had arrived soon reached Pharaoh, who was delighted, and who commanded that wagons be taken out of Egypt so that the old father, the wives and the little ones might be carried there in comfort.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Joseph supplied the wagons, provisions for the journey and changes of clothing, and sent his father donkeys loaded with good things.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "His parting words were wonderfully practical: \"See that you don’t quarrel on the way.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Back in Canaan the brothers broke the news: \"Joseph is still alive, and he is ruler over all the land of Egypt.\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "One might expect shouts of joy, but Jacob’s heart fainted, because he could not believe them.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He had mourned that son for many years, and perhaps he hardly dared to hope again.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "It was when he had heard all that Joseph said, and had seen with his own eyes the wagons sent to carry him, that the spirit of the old man revived.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"It is enough,\" said Israel, for that was Jacob’s other name. \"Joseph my son is still alive. I will go and see him before I die.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Yet leaving home is no small thing for an old man.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "At Beersheba he offered sacrifices to the God of his father Isaac, and in the night God spoke to him: \"Don’t be afraid to go down into Egypt, for there I will make of you a great nation. I will go down with you, and I will also surely bring you up again.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "So the whole household set out, sons and daughters and grandchildren, with their livestock and their goods, with Jacob, the wives and the little ones riding in Pharaoh’s wagons.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Joseph did not wait in the palace to receive them.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "He made ready his chariot and drove up to Goshen, and when he met his father he fell on his neck and wept there a good while.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Recount: Genesis 45:16-28, 46:1-7 and 46:28-30. Speech follows the World English Bible closely or in plain words.",
+   "Added background: that Jacob had long believed Joseph dead comes from Genesis 37:33-35, outside this passage.",
+   "Narrator: the opening remark, “News travels fast”, “wonderfully practical”, “Yet leaving home is no small thing” and “did not wait in the palace” are comments.",
+   "Hedged: “perhaps he hardly dared to hope again”. “Rolled on” and “in comfort” are added description.",
+   "Restraint: the list and number of family members (46:8-27) is left out."
+  ],
+  "questions": [
+   {
+    "id": "w07-joseph-03-q01",
+    "passage": "w07-joseph-03",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did God promise Jacob at Beersheba?",
+    "options": [
+     {
+      "text": "To make him the ruler of Egypt",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "To go down to Egypt with him",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To bring Joseph back to Canaan",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To send wagons to carry him",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "go with you"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "go down with you"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "go down with you"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-03-q02",
+    "passage": "w07-joseph-03",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does it mean that Jacob’s spirit “revived”?",
+    "options": [
+     {
+      "text": "He became tired and needed to rest",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He became unsure what he should do",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He became hopeful and strong again",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He became angry with all of his sons",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "strong again",
+       "revived"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "revived"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "revived"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-03-q03",
+    "passage": "w07-joseph-03",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What helped Jacob to believe that Joseph was alive?",
+    "options": [
+     {
+      "text": "The new clothes that Benjamin was given",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Joseph’s words and the wagons he saw",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A vision that came to him at Beersheba",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "A letter that Pharaoh had written to him",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe",
+       "wagons",
+       "said"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe",
+       "wagons",
+       "said"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe",
+       "wagons",
+       "said"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-03-q04",
+    "passage": "w07-joseph-03",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is the main idea of this recount?",
+    "options": [
+     {
+      "text": "A king was generous with his wagons",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "An old man did not wish to leave his home",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "A family long parted was brought together",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Brothers should not quarrel on a journey",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father",
+       "Joseph",
+       "meet"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father",
+       "Joseph",
+       "meet"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father",
+       "Joseph"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-03-q05",
+    "passage": "w07-joseph-03",
+    "type": "I&I",
+    "strands": [
+     "IC6.3"
+    ],
+    "stem": "Why might God’s words at Beersheba have mattered to Jacob?",
+    "options": [
+     {
+      "text": "They gave him courage to leave his home",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "They warned him to turn back to Canaan",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They showed him which road led to Goshen",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They told him that Joseph was still alive",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

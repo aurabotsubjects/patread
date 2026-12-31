@@ -1,0 +1,883 @@
+[
+ {
+  "id": "w08-speech-01",
+  "title": "Nehemiah’s Speech on the Wall",
+  "genre": "persuasive",
+  "scripture": [
+   "Nehemiah 4:13-20"
+  ],
+  "headings": null,
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Nehemiah set guards in family groups with their weapons at the low, open places",
+   "F2": "Nehemiah looked, rose up and spoke to the nobles, the rulers and the people",
+   "F3": "He said, “Don’t be afraid of them!”",
+   "F4": "He said, “Remember the Lord, who is great and awesome”",
+   "F5": "He said to fight for their brothers, sons, daughters, wives and houses",
+   "F6": "He said the work was great and they were far apart on the wall",
+   "F7": "He said to rally to him at the sound of the trumpet",
+   "F8": "He said, “Our God will fight for us”"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The enemies of the Jews were planning to attack.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Nehemiah put families with swords, spears and bows behind the low parts of the wall.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Then he looked, stood up and spoke to all the people.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"Do not be afraid of them!\" he said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Remember the Lord, who is great and awesome.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Fight for your brothers, your sons and daughters, your wives and your homes.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Later he said, \"The work is big, and we are far apart.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "When you hear the trumpet, rally to us there.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Our God will fight for us.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "How did his words help?",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "First, he named their fear and told them to stop it.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Next, he told them to remember someone greater than their enemies.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Then he named the people they loved.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "That gave them a reason to be brave.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "He also used the words \"we\" and \"us\".",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "He was not sending them alone.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "He was in it with them.",
+      "facts": []
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Trouble was coming, and the people on the wall knew it.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "So Nehemiah placed them in family groups, with swords, spears and bows, in the low and open places behind the wall.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Then he looked things over, rose up and spoke to the nobles, the rulers and the people.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"Don't be afraid of them!\" he cried.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Remember the Lord, who is great and awesome,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "and fight for your brothers, your sons, your daughters, your wives and your houses!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Afterwards he added, \"The work is great and large, and we are separated on the wall.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Wherever you hear the sound of the trumpet, rally there to us.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Our God will fight for us.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Now notice how the speech works. This part is our comment, not Scripture.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "It opens with a command that is short and strong.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Next it turns their eyes away from the enemy and towards the Lord.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Then comes a list: brothers, sons, daughters, wives, houses.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Each word puts another face or place in the listener's mind, until running away seems unthinkable.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Finally, listen for \"we\" and \"us\".",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Nehemiah does not speak like a man watching from far off.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "He speaks like one who shares the danger.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "There are moments when a wall is not enough, and what people need most is a reason to stand behind it.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "With enemies plotting an attack, Nehemiah set the people in family groups, armed with swords, spears and bows, in the lowest and most exposed places.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Having looked things over, he rose and addressed the nobles, the rulers and the rest of the people.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "We are not told that he spoke for long, and the words that are recorded are few.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Don't be afraid of them!\" he said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Remember the Lord, who is great and awesome,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "and fight for your brothers, your sons, your daughters, your wives, and your houses.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "He also warned them, \"The work is great and large, and we are separated on the wall, far from one another.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Wherever you hear the sound of the trumpet, rally there to us.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Our God will fight for us.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "So much for what Nehemiah said. What follows is commentary on how he said it, and it is not part of Scripture.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "His first words go straight to the fear, as if he had read it in their faces.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "He does not pretend that there is no enemy; instead he sets beside the enemy someone far greater, so that the danger shrinks by comparison.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Notice, too, the steady march of the list, from brothers to houses.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "A general word such as \"everything\" would have passed by their ears, but each named person tugs at the heart.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Most telling of all are the little words \"we\", \"us\" and \"our\".",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "A leader could easily have said \"you\" and stayed out of it.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "They turn a crowd of frightened families, strung out along the stones, into one company, with their leader inside it and not above it.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Quoted speech: Nehemiah 4:14 and 4:19-20 in the World English Bible (public domain). No new words are put in Nehemiah’s mouth.",
+   "Commentary on the speech is marked as the writer’s own and is not Scripture.",
+   "Narrator or added: “Trouble was coming…”, “as if he had read it in their faces”, “frightened families”.",
+   "Order: the guards are in 4:13 and the first words in 4:14. The trumpet words (4:19-20) come later, after the work had restarted."
+  ],
+  "questions": [
+   {
+    "id": "w08-speech-01-q01",
+    "passage": "w08-speech-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "Why does Nehemiah list brothers, sons, daughters, wives and houses?",
+    "options": [
+     {
+      "text": "To show which families must go home first",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "To count how many people were on the wall",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To remind people of all they have to protect",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To tell the builders who owned each house",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "brothers",
+       "daughters",
+       "wives",
+       "homes"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "brothers",
+       "daughters",
+       "wives",
+       "houses"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "brothers",
+       "daughters",
+       "wives",
+       "houses"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-speech-01-q02",
+    "passage": "w08-speech-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "What is the effect of the words “we” and “us”?",
+    "options": [
+     {
+      "text": "The people feel that only the rulers matter",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The people think Nehemiah will do all the work",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The people believe the enemy is on their side",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The people feel their leader is with them",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "we",
+       "us",
+       "Our"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "we",
+       "us",
+       "Our"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "we",
+       "us",
+       "Our"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-speech-01-q03",
+    "passage": "w08-speech-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "Why does Nehemiah tell them to remember the Lord?",
+    "options": [
+     {
+      "text": "To make them forget that they have any enemies",
+      "trap": "too-extreme",
+      "key": "A"
+     },
+     {
+      "text": "To stop them from building until they have prayed",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To explain why the wall had been broken before",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To show there is someone greater than the enemy",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "great",
+       "awesome"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "great",
+       "awesome"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "great",
+       "awesome"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-speech-01-q04",
+    "passage": "w08-speech-01",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does the word “rally” mean in “rally there to us”?",
+    "options": [
+     {
+      "text": "Blow hard",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Lie down",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Come together",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Run away",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trumpet",
+       "far apart"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trumpet",
+       "separated"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trumpet",
+       "separated"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-speech-01-q05",
+    "passage": "w08-speech-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "CA5.1"
+    ],
+    "stem": "What was the main purpose of Nehemiah’s words to the people?",
+    "options": [
+     {
+      "text": "To entertain them while they rested from work",
+      "trap": "wrong-tone",
+      "key": "A"
+     },
+     {
+      "text": "To teach them how to shape and lay the stones",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To give them courage to stand and defend",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To inform the enemy of how long the wall was",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "fight"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "fight"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "fight"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

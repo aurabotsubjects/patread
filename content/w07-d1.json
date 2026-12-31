@@ -1,0 +1,912 @@
+[
+ {
+  "id": "w07-elisha-01",
+  "title": "Elisha and the Hidden Army",
+  "genre": "narrative",
+  "scripture": [
+   "2 Kings 6:8-17"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The king of Aram was at war with Israel and planned where to camp",
+   "F2": "Elisha, the man of God, warned the king of Israel more than once",
+   "F3": "The king of Aram was troubled and asked which of his men was helping Israel",
+   "F4": "A servant said that Elisha tells the king of Israel what is said in the bedroom",
+   "F5": "By night a great army with horses and chariots surrounded the city of Dothan",
+   "F6": "Elisha’s servant saw the army early in the morning and asked what they should do",
+   "F7": "Elisha said not to be afraid, because those with them were more",
+   "F8": "Elisha prayed, and the servant saw the mountain full of horses and chariots of fire"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The king of Aram was at war with Israel.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He made secret plans about where to camp.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "But Elisha, a man of God, warned the king of Israel.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Do not go past that place,\" he said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "This happened again and again.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The king of Aram was upset.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Which of you is helping Israel?\" he asked his men.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"None of us,\" said one. \"It is Elisha. He can tell the king what you say in your bedroom!\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "So the king sent horses, chariots and a big army.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "They came at night and went all around the city of Dothan, where Elisha was.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Early next morning, Elisha’s servant went out.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He saw the army!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Oh, my master! What shall we do?\" he cried.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "\"Do not be afraid,\" said Elisha. \"There are more with us than with them.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Then Elisha prayed, \"Lord, open his eyes so that he can see.\"",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The Lord opened the young man’s eyes.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The mountain was full of horses and chariots of fire, all around Elisha!",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Imagine making a secret plan and finding that your enemy already knows it.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "That was the trouble facing the king of Aram, who was at war with Israel and kept choosing hidden places for his camp.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Each time, Elisha the man of God sent word to the king of Israel: beware of that place, for the Arameans are coming down there.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "It happened not once or twice, but many times over.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The king of Aram was deeply troubled.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Will you not show me which of us is on the side of Israel?\" he demanded.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"None of us, my lord,\" one servant answered. \"Elisha the prophet tells the king of Israel the very words you speak in your bedroom.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "So the king sent horses, chariots and a great army to seize one man.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They crept up by night and surrounded the city of Dothan.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "When Elisha’s servant rose early and stepped outside, there they were, ringing the city like a fence of spears.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Alas, my master!\" he cried. \"What shall we do?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Elisha did not reach for a weapon.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "\"Don’t be afraid,\" he said, \"for those who are with us are more than those who are with them.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "More? There were only the two of them to be seen.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Then Elisha prayed, \"Lord, please open his eyes, that he may see.\"",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The Lord opened the young man’s eyes, and he saw the mountain full of horses and chariots of fire all around Elisha.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "There are two ways of being wrong about how many people are on your side, and the more frightening one is to count only what you can see.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The story begins with a king and his maps. The king of Aram, at war with Israel, would consult his officers and settle on a place to lie in camp.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Yet again and again the man of God, Elisha, sent a warning to the king of Israel, so that Israel’s king was on his guard and slipped out of the trap.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Such luck could not be luck.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "Troubled to the heart, the king of Aram rounded on his own men and demanded to know which of them was betraying him to Israel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"None, my lord,\" said one of them, \"but Elisha, the prophet in Israel, tells the king of Israel the words that you speak in your bedroom.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The king’s answer was to send horses, chariots and a great army against a single man, and they came by night and closed around the city of Dothan.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Dawn brought no comfort.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "The servant of the man of God, rising early, found the city encircled, and the sight drove every hopeful thought from his head.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Alas, my master!\" he cried. \"What shall we do?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Elisha’s reply must have sounded very strange indeed.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "\"Don’t be afraid,\" he said, \"for those who are with us are more than those who are with them.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "He did not argue, and he did not point to any soldier. Instead he prayed that the young man might see.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "And the Lord opened his eyes, and there, where there had seemed to be only bare hillside, the mountain was full of horses and chariots of fire round about Elisha.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The army of fire had not just arrived in answer to a shout; what changed, so far as the story tells us, was what the servant was able to see.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: 2 Kings 6:8-17 in order; speech follows the World English Bible (public domain) closely or in plain words.",
+   "Narrator: the opening remarks, the king’s “maps”, “Such luck could not be luck” and “Dawn brought no comfort” are comments.",
+   "Added pictures: “like a fence of spears”, “bare hillside”, “crept up”.",
+   "Hedged: “must have sounded very strange”.",
+   "Inference: that the fiery army was already there (C, last sentence) is a reading of 6:16-17, not a stated fact."
+  ],
+  "questions": [
+   {
+    "id": "w07-elisha-01-q01",
+    "passage": "w07-elisha-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where was Elisha when the army came?",
+    "options": [
+     {
+      "text": "In the palace of Israel’s king",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "In the camp of the Arameans",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "In the city of Dothan",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "In the king of Aram’s bedroom",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Dothan"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Dothan"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Dothan"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-elisha-01-q02",
+    "passage": "w07-elisha-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the king of Aram question his own men?",
+    "options": [
+     {
+      "text": "He thought they were too afraid to fight Israel",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He wanted one of them to become the new prophet",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He wanted their ideas for where to put the camp",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "He thought one of them was giving away his plans",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "warned",
+       "upset"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "troubled"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "warning",
+       "betraying"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-elisha-01-q03",
+    "passage": "w07-elisha-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does the servant’s cry show about how he felt?",
+    "options": [
+     {
+      "text": "He was angry that Elisha had slept late",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was sure that Elisha’s side would win",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He was pleased that visitors had arrived",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He was frightened and saw no way out",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "What shall we do"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Alas",
+       "What shall we do"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Alas",
+       "What shall we do"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-elisha-01-q04",
+    "passage": "w07-elisha-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "CS6.2"
+    ],
+    "stem": "What is the main idea of this story?",
+    "options": [
+     {
+      "text": "God’s help can be there even when it is not seen",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "A large army will always beat two people",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "A king should keep his war plans very secret",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "A servant should get up early to keep watch",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "more",
+       "see",
+       "eyes"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "more",
+       "see",
+       "eyes"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "more",
+       "see",
+       "eyes"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-elisha-01-q05",
+    "passage": "w07-elisha-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.2"
+    ],
+    "stem": "Why is “the Hidden Army” a fitting title?",
+    "options": [
+     {
+      "text": "The army of fire was seen only when eyes were opened",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "The king of Israel hid his soldiers in a camp",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The army of Aram stayed hidden inside the city",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The servant hid from the chariots until morning",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "eyes",
+       "see"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "eyes",
+       "see"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "eyes",
+       "see"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

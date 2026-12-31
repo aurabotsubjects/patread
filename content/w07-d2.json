@@ -1,0 +1,922 @@
+[
+ {
+  "id": "w07-joseph-01",
+  "title": "Joseph Tests His Brothers",
+  "genre": "narrative",
+  "scripture": [
+   "Genesis 42-44"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "In the famine Jacob sent ten of Joseph’s brothers to buy grain, but kept Benjamin at home",
+   "F2": "The brothers bowed down to Joseph; he knew them, but they did not know him",
+   "F3": "Joseph called them spies and said they must bring their youngest brother",
+   "F4": "The brothers said they were guilty for how they had treated Joseph, and Joseph turned away and wept",
+   "F5": "Joseph had his silver cup hidden in Benjamin’s sack",
+   "F6": "The cup was found in Benjamin’s sack, and they tore their clothes and went back",
+   "F7": "Judah said that their father would die if the boy did not come home",
+   "F8": "Judah asked to stay as a slave in place of Benjamin"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "There was no food in the land of Canaan.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Jacob sent ten of his sons to Egypt to buy grain.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He kept Benjamin, the youngest, at home.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The brothers bowed down to the ruler of Egypt.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "It was Joseph!",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "He knew them, but they did not know him.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"You are spies!\" he said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Bring your youngest brother to me.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The brothers said to each other, \"We are guilty. We would not listen when our brother begged us.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Joseph understood. He turned away and wept.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Joseph kept one brother there and sent the others home.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Later they came back with Benjamin.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Joseph told his servant to hide his silver cup in Benjamin’s sack.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The brothers set off for home, but the servant stopped them.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "He found the cup in Benjamin’s sack.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The brothers tore their clothes and went back.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Then Judah stepped forward.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "\"If the boy does not come home, our father will die,\" he said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Please let me stay as your slave instead of him. Let the boy go home.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "A great famine had come, and in Canaan the food was running out.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "So Jacob sent ten of Joseph’s brothers to Egypt to buy grain, but he would not let Benjamin go, for fear that harm might come to him.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "In Egypt the ten men bowed with their faces to the ground before the governor, who was Joseph himself.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Joseph knew them at once, but they had no idea who he was.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He spoke roughly to them.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"You are spies!\" he said, and he told them that to prove their words they must bring their youngest brother to him.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The brothers began to talk among themselves.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"We are certainly guilty about our brother,\" they said. \"We saw how upset he was when he begged us, and we would not listen.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They did not know that Joseph understood every word, and he turned away from them and wept.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "He kept Simeon behind and sent the others home.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "In time the food ran out again, and they returned, this time with Benjamin.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Joseph gave them a meal.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Then he secretly told his steward to put his silver cup into the mouth of Benjamin’s sack.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The brothers had not gone far when the steward caught up with them.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "He searched from the oldest to the youngest, and the cup was in Benjamin’s sack.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "They tore their clothes in grief and went back to the city.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Judah came near to Joseph.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "\"If we go to our father without the boy, he will die,\" he said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Please let your servant stay as your slave instead of the boy, and let him go up with his brothers.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Can people who once did a great wrong become different? Joseph’s brothers were about to face some very hard moments.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The famine that Joseph had foretold reached Canaan, and Jacob sent ten of his sons down to Egypt to buy grain, holding back Benjamin, the youngest, because he feared that some harm might come to him.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "And so it happened that the brothers bowed to the earth before the governor of the land, who was the very boy they had once sold.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Joseph recognised them, but in his Egyptian splendour he was a stranger to them.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Instead of telling them who he was, he spoke roughly, accused them of being spies, and insisted that they prove their story by bringing their youngest brother to him.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Cornered and frightened, the brothers remembered an old wrong.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"We are certainly guilty concerning our brother,\" they said to one another, \"for we saw the distress of his soul when he begged us, and we would not listen.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "They imagined that the governor could not follow them, since he spoke to them through an interpreter; but Joseph understood, and he turned away and wept.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Simeon was held in Egypt while the others went home.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Only when hunger forced them did Jacob let Benjamin go, and the brothers returned.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Joseph feasted them, and then set his last and hardest test.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He ordered his steward to hide his own silver cup in the mouth of Benjamin’s sack.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "They were scarcely out of the city when the steward overtook them.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Sack by sack he searched, from the eldest to the youngest, until there, among Benjamin’s grain, shone the cup.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The brothers tore their clothes and turned back, every one of them.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then Judah stepped closer and pleaded.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "His father’s life, he explained, was bound up in the boy’s life, and if they returned without him the old man would die of sorrow.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"Please let your servant stay instead of the boy as my lord’s slave,\" he said, \"and let the boy go up with his brothers.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Genesis 42-44, much shortened. The money returned in the sacks, Reuben’s offers and most of the meal are left out or only touched on. Speech follows the World English Bible closely or in plain words.",
+   "Narrator: the opening question (C), “set his last and hardest test” and “Sack by sack” are comments. Calling the episode a test follows Joseph’s words in 42:15; the cup is not called a test in the text. “Joseph had foretold” (Genesis 41) and “the very boy they had once sold” (Genesis 37) come from outside this passage.",
+   "Added pictures: “Egyptian splendour”, “shone the cup”, “Cornered and frightened”.",
+   "Detail: the interpreter is in 42:23. “Every one of them” reflects 44:13-14.",
+   "Restraint: Judah’s speech (44:18-34) is summarised."
+  ],
+  "questions": [
+   {
+    "id": "w07-joseph-01-q01",
+    "passage": "w07-joseph-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What of Joseph’s was found in Benjamin’s sack?",
+    "options": [
+     {
+      "text": "The ring from his hand",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "His long coloured coat",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "His silver drinking cup",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The chain from his neck",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cup"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cup"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cup"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-01-q02",
+    "passage": "w07-joseph-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Joseph turn away and weep?",
+    "options": [
+     {
+      "text": "He was sad that Egypt had so little grain left",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was upset that they had come to buy grain",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was afraid that they would know who he was",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was moved to hear that they were sorry",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "guilty",
+       "listen",
+       "wept"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "guilty",
+       "listen",
+       "wept"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "guilty",
+       "listen",
+       "wept"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-01-q03",
+    "passage": "w07-joseph-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why might Joseph have had the cup put in Benjamin’s sack?",
+    "options": [
+     {
+      "text": "To punish Benjamin for stealing from his house",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To give Benjamin a present to take back home",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "To see if they would leave a brother behind",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To make sure they paid for all of their grain",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cup",
+       "instead"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cup",
+       "instead"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cup",
+       "instead"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-01-q04",
+    "passage": "w07-joseph-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What do Judah’s words show he cared about most just then?",
+    "options": [
+     {
+      "text": "Getting home before the food ran out",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Proving that they were not real spies",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "Saving his father from a terrible grief",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Keeping the grain they had paid for",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father",
+       "die"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father",
+       "die"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father",
+       "die"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-01-q05",
+    "passage": "w07-joseph-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What does Judah’s offer tell us about him?",
+    "options": [
+     {
+      "text": "He would give up his freedom for Benjamin",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He hoped to get a fine job serving in Egypt",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He thought Benjamin had earned a punishment",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to stay away from his old father",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "instead",
+       "slave"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "instead",
+       "slave"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "instead",
+       "slave"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

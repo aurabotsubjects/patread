@@ -1,0 +1,984 @@
+[
+ {
+  "id": "w09-philippi-01",
+  "title": "Midnight at Philippi",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 16:22-34"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Paul and Silas were beaten and thrown into prison",
+   "F2": "The jailer put their feet in the stocks in the inner prison",
+   "F3": "At midnight they prayed and sang, and the prisoners listened",
+   "F4": "A great earthquake opened the doors and loosened the chains",
+   "F5": "The jailer was afraid the prisoners had escaped",
+   "F6": "Paul shouted that they were all still there",
+   "F7": "The jailer fell trembling and asked what he must do to be saved",
+   "F8": "He washed their wounds, fed them and was baptised with his household"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "It was dark in the deepest part of the prison.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Paul and Silas had been beaten. Their backs were sore.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "The jailer had trapped their feet in wooden stocks.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "They could not move away.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "What would you do?",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "At midnight, they sang!",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "They prayed and sang songs to God.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The other prisoners listened.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Suddenly the ground shook.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "CRASH went the doors. They all swung open!",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Every chain came loose.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The jailer woke up with a jump.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "He saw the open doors. His heart sank.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He was sure the prisoners had run away.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"We are all here!\" Paul shouted.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "The jailer called for a light.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "He rushed in and fell down, shaking.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"What must I do to be saved?\" he asked.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "\"Believe in the Lord Jesus,\" they said.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "That same night the jailer gently washed their sore backs.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "He and his family were baptised.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "He gave his guests a meal, and his house was full of joy.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Down in the inner prison of Philippi, the night was black and close.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Paul and Silas lay there with aching backs, for they had been beaten with rods.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Their feet were clamped fast in the stocks.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "If ever two men had reason to groan, it was these two.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Instead, at about midnight, they were praying and singing hymns to God, and the other prisoners were listening.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Suddenly the earth heaved.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The foundations shuddered, every door flew open and everyone’s chains came loose.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Jolted from sleep, the jailer stared at the gaping doors.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "His blood ran cold.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "His prisoners, he supposed, had fled into the night, and he would have to answer for it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Then a loud voice rang out of the darkness.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"We are all here!\" cried Paul.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The jailer called for lights, sprang inside and fell trembling before the two men.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Sirs,\" he said, \"what must I do to be saved?\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "They told him to believe in the Lord Jesus.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "What a change came over that night!",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "The man who had locked their feet in the stocks now washed their wounds.",
+      "facts": [
+       "F2",
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "He and all his household were baptised.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "He brought them up into his house, set food before them and rejoiced.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "There is a darkness that belongs only to the middle of a prison, where no window lets in so much as a star.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Into that darkness the jailer had thrust Paul and Silas, bruised from a public beating, and had locked their feet in the stocks.",
+      "facts": [
+       "F1",
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Nobody would have blamed them for moaning, or for nursing their anger in silence.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Yet at about midnight a different sound crept along the passages: two voices praying and singing hymns to God, while the other prisoners listened.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "It is hard to imagine a stranger sound in such a place.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Without warning the ground bucked beneath them.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The very foundations groaned, door after door burst wide, and chains slithered from wrists and ankles.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The jailer lurched out of sleep to the sight that every jailer dreads.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The doors gaped like open mouths, and beyond them there was only blackness.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Surely every captive had slipped away, and surely he would be made to pay for it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Despair had all but swallowed him when a voice cut through the gloom.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"We are all here!\" Paul cried.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Calling for lights, he sprang in and crumpled, trembling, at the feet of the men he had so lately chained there.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Only moments before, these had been two numbers in his care; now he knelt to them.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"Sirs, what must I do to be saved?\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"Believe in the Lord Jesus Christ,\" they answered.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Before the night was over, hands that had fastened the stocks were tenderly washing wounds.",
+      "facts": [
+       "F2",
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The jailer and his whole household were baptised.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Upstairs in his own home he spread a table for his former prisoners, and he and all his household were filled with great joy.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Events follow Acts 16:22-34, World English Bible (public domain), closely or in plain words.",
+   "Left out: the jailer drawing his sword to harm himself (16:27) and Paul’s first words to stop him (16:28). The teacher may add this for older students if they judge it right.",
+   "Sensory: the darkness, the sounds in the passages and the doors like open mouths (C). The text says only that it was the inner prison at midnight.",
+   "Narrator: \"What would you do?\" (A) and the remarks about groaning or anger (B, C).",
+   "\"And he would have to answer for it\" is inferred from the jailer’s charge to keep them safely (16:23); hedged as his supposition.",
+   "\"Two numbers in his care\" and \"he knelt\" (C) are narrator touches; 16:29 says he fell down before them.",
+   "\"The sight that every jailer dreads\" (C) is the narrator."
+  ],
+  "questions": [
+   {
+    "id": "w09-philippi-01-q01",
+    "passage": "w09-philippi-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.2",
+     "TF5.2"
+    ],
+    "stem": "The writer says what the doors did, instead of just \"the doors opened\". What does this add?",
+    "options": [
+     {
+      "text": "A feeling that the doors opened slowly and gently",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "A clear idea of what kind of wood the doors were",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "A feeling that the opening was sudden and forceful",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "A hint that the jailer had unlocked them himself",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "CRASH",
+       "swung"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heaved",
+       "flew"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bucked",
+       "burst"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-philippi-01-q02",
+    "passage": "w09-philippi-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.2"
+    ],
+    "stem": "What mood do the words about the jailer seeing the doors create?",
+    "options": [
+     {
+      "text": "Sudden dread, as though everything has gone wrong",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Sleepy calm, as though it were an ordinary night",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Great joy, as though he had been set free himself",
+      "trap": "wrong-tone",
+      "key": "C"
+     },
+     {
+      "text": "Mild surprise, as though little harm had been done",
+      "trap": "wrong-tone",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sank"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gaping",
+       "cold",
+       "fled"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dreads",
+       "gaped",
+       "blackness"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-philippi-01-q03",
+    "passage": "w09-philippi-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "Why does the writer set the washing of wounds beside the earlier prison scene?",
+    "options": [
+     {
+      "text": "To explain why the stocks were made out of wood",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To show that the jailer was still doing his job",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "To suggest that Paul had forgotten his beating",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To show how completely the jailer has changed",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stocks",
+       "washed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stocks",
+       "washed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stocks",
+       "washing"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-philippi-01-q04",
+    "passage": "w09-philippi-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why is it surprising that Paul and Silas sang?",
+    "options": [
+     {
+      "text": "The other prisoners had told them that they must be quiet",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They were hurt and locked up, with little to sing about",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They did not know any songs that could be sung at night",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They had just been told that they could go home at once",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "beaten",
+       "stocks",
+       "sang"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "beaten",
+       "stocks",
+       "singing"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "beating",
+       "stocks",
+       "singing"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-philippi-01-q05",
+    "passage": "w09-philippi-01",
+    "type": "CI",
+    "strands": [
+     "CS6.3",
+     "CS5.3"
+    ],
+    "stem": "What does the whole story suggest about Paul and Silas?",
+    "options": [
+     {
+      "text": "They trusted God and cared about others, even in trouble",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "They sang so loudly that they made the prison walls fall",
+      "trap": "too-extreme",
+      "key": "B"
+     },
+     {
+      "text": "They planned the earthquake as a way to trick the jailer",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They stayed only because their feet were still held fast",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sang",
+       "here",
+       "joy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "singing",
+       "here",
+       "washed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "singing",
+       "here"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,836 @@
+[
+ {
+  "id": "w08-wall-01",
+  "title": "The Wall Is Finished",
+  "genre": "recount",
+  "scripture": [
+   "Nehemiah 4:15-23",
+   "Nehemiah 6:15-16"
+  ],
+  "headings": null,
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "When the enemies’ plan came to nothing, everyone returned to work on the wall",
+   "F2": "Half of Nehemiah’s servants worked and half held weapons",
+   "F3": "Builders and load carriers worked with a weapon close by, and each builder wore a sword",
+   "F4": "The trumpeter stayed by Nehemiah and the people were to rally to the sound",
+   "F5": "They worked from dawn until the stars appeared",
+   "F6": "People stayed in Jerusalem at night to guard, and did not take off their clothes",
+   "F7": "The wall was finished in fifty-two days",
+   "F8": "The surrounding nations were afraid and saw that the work was done by God"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The enemies found out that the Jews knew their plan.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "God stopped the plan, and everyone went back to work on the wall.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "From then on, half of Nehemiah’s servants worked.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "The other half held spears, shields and bows.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The builders wore swords at their sides.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "People who carried loads kept a weapon in one hand.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "A man with a trumpet stayed by Nehemiah.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "If he blew it, the people would run there.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "They worked from early morning until the stars came out.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "At night, people stayed inside Jerusalem to keep guard.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Nehemiah and his men did not even take off their clothes.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "At last the wall was finished!",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "It took only fifty-two days.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "When their enemies heard, they were afraid.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "They could see that God had helped do this work.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The enemies had hoped to take the builders by surprise, but their secret was out.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "God brought their plan to nothing, and every worker returned to the wall.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Life there did not go back to normal.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "From that day half of Nehemiah's servants did the building, while the other half held spears, shields, bows and coats of mail.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Every builder worked with his sword at his side,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "and those who carried loads did the work with one hand and held a weapon in the other.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The man who blew the trumpet stayed beside Nehemiah, ready to call everyone to any spot where trouble came.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The days were long.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "They laboured from the first light of morning until the stars appeared.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Even the nights brought little rest.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Workers lodged inside Jerusalem to stand guard, and Nehemiah and his men did not take off their clothes.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then came the great day.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "On the twenty-fifth of the month of Elul, the wall was finished, after just fifty-two days.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "When the surrounding nations heard, they were afraid and lost their confidence, for they saw that this work had been done with the help of God.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A plan that depends on surprise is not much of a plan once everybody knows it.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "When Israel's enemies learned that their scheme had been discovered, and God had brought it to nothing, the builders all went back to the wall, each to his own task.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Imagine the relief of picking up a familiar stone again after days of rumour.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Still, nobody behaved as though the danger had passed.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "Half of Nehemiah's servants carried on the work, while half stood equipped with spears, shields, bows and coats of mail.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The builders wore their swords even as they laid the stones,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "and the carriers, stooped under their burdens, managed the load with one hand and gripped a weapon with the other.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "It cannot have been comfortable work, and it was certainly not quick to do with one hand occupied.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Beside Nehemiah stood the trumpeter, for a single blast could gather a scattered workforce to whatever place was threatened.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "From the rising of the morning until the stars came out they toiled.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Few of them, one imagines, needed to be told when to sleep.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Nor did darkness release them.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "The people stayed within the city to keep watch by night and labour by day, and neither Nehemiah nor those with him so much as took off their clothes.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "And then, almost suddenly it must have seemed, it was done: on the twenty-fifth day of Elul, fifty-two days after the work began, the wall stood finished.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The news travelled.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "The nations round about, who had expected to watch a failure, grew afraid and were humbled, for they understood that this work had been accomplished with the help of their God.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "A wall of stone was all they could see, yet it told them far more than that.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Recount: Nehemiah 4:15-23, then 6:15-16. Chapters 5 and 6:1-14 come between and are not told here.",
+   "Narrator: the opening remark (C), “Life there did not go back to normal”, “The days were long”, “Then came the great day” and “The news travelled” are comments.",
+   "Added or hedged: “stooped under their burdens”, “almost suddenly it must have seemed”, “who had expected to watch a failure” (compare 4:2-3).",
+   "Translation note: 4:17 and 4:23 are read in different ways. “Fifty-two days after the work began” follows 6:15."
+  ],
+  "questions": [
+   {
+    "id": "w08-wall-01-q01",
+    "passage": "w08-wall-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How long did it take to finish the wall?",
+    "options": [
+     {
+      "text": "Fifty-two weeks",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Twenty-five days",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "Fifty-two days",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Forty-two days",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fifty-two"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fifty-two"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fifty-two"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-wall-01-q02",
+    "passage": "w08-wall-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the trumpeter stay close to Nehemiah?",
+    "options": [
+     {
+      "text": "So that the enemy would think it was a feast",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "So that workers could be called to danger quickly",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "So that he could play music while they rested",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "So that Nehemiah could learn to blow the horn",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trumpet",
+       "run"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trumpet",
+       "call"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trumpet",
+       "trumpeter",
+       "gather"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-wall-01-q03",
+    "passage": "w08-wall-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.2",
+     "IC6.3"
+    ],
+    "stem": "What is the main idea of this recount?",
+    "options": [
+     {
+      "text": "Hard, watchful work got the wall built",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "The nations nearby wanted to help build",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "A trumpet is a useful thing on a wall",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Builders should never change their clothes",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "work"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "work",
+       "finished"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "work",
+       "finished",
+       "toiled"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-wall-01-q04",
+    "passage": "w08-wall-01",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "TF6.2"
+    ],
+    "stem": "Why does the writer tell us they did not take off their clothes?",
+    "options": [
+     {
+      "text": "To show the nights in Jerusalem were cold",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To show they had no other clothes to wear",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To show how ready for danger they stayed",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To show they had stopped caring about work",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "clothes",
+       "guard"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "clothes",
+       "guard"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "clothes",
+       "watch"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-wall-01-q05",
+    "passage": "w08-wall-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "TF5.1"
+    ],
+    "stem": "Why is the ending about the nations a good way to finish?",
+    "options": [
+     {
+      "text": "It begins a new story about a different city",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It explains why the trumpet was made of horn",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It tells us how each stone was put into place",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "It shows what the finished wall meant to others",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

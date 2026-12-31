@@ -1,8 +1,8 @@
 // Per-week settings shared by every screen.
 export const pad = w => 'w' + String(w).padStart(2, '0');
 // Which story picture a text uses.
-export const sceneKey = id => /joseph/.test(id) ? (/w06-joseph-01/.test(id) ? 'joseph-pit' : 'joseph-forgives') : /w06-(peace|lake)/.test(id) ? 'peace-be-still' : /furnace/.test(id) ? 'furnace' : /voyage|w05-storm|wreck/.test(id) ? 'storm-at-sea' : /flood/.test(id) ? 'flood' : /jonah/.test(id) ? 'jonah' : /jordan/.test(id) ? 'jordan' : /ark-/.test(id) ? 'ark-inside' : /manna/.test(id) ? 'red-sea' : /sea-|walls/.test(id) ? 'red-sea' : /carmel|fire-/.test(id) ? 'carmel' : /jericho/.test(id) ? 'jericho' : /gideon|jars/.test(id) ? 'gideon' : /daniel/.test(id) ? 'daniel' : 'goliath';
-export const OPEN_WEEKS = 6;
+export const sceneKey = id => /w09-(peter|escapes)/.test(id) ? 'peter-prison' : /w09-philippi/.test(id) ? 'philippi' : /w09-(haman|esther|banquet)/.test(id) ? 'esther' : /w08-(nehemiah|speech|wall)/.test(id) ? 'rebuilding-wall' : /w08-(purpose|singers)/.test(id) ? 'singers' : /elisha|chariots/.test(id) ? 'fiery-chariots' : /joseph/.test(id) ? (/w06-joseph-01/.test(id) ? 'joseph-pit' : 'joseph-forgives') : /w06-(peace|lake)/.test(id) ? 'peace-be-still' : /furnace/.test(id) ? 'furnace' : /voyage|w05-storm|wreck/.test(id) ? 'storm-at-sea' : /flood/.test(id) ? 'flood' : /jonah/.test(id) ? 'jonah' : /jordan/.test(id) ? 'jordan' : /ark-/.test(id) ? 'ark-inside' : /manna/.test(id) ? 'red-sea' : /sea-|walls/.test(id) ? 'red-sea' : /carmel|fire-/.test(id) ? 'carmel' : /jericho/.test(id) ? 'jericho' : /gideon|jars/.test(id) ? 'gideon' : /daniel/.test(id) ? 'daniel' : 'goliath';
+export const OPEN_WEEKS = 9;
 export const WEEKS = {
   1: { stories: [['goliath', 'David and Goliath', 'David stands with his sling while Goliath towers behind him.'], ['jericho', 'The Fall of Jericho', 'Priests blow rams’ horns beside the walls of Jericho.']],
     days: [['d1', 'Mon', 'Show what you can do'], ['d2', 'Tue', 'Find what the text says'], ['d3', 'Wed', 'Headings and captions'], ['d4', 'Thu', 'Word parts'], ['d5', 'Fri', 'Prove it, then Quiz 1']] },
@@ -16,4 +16,10 @@ export const WEEKS = {
     days: [['d1', 'Mon', 'Follow the clue chain'], ['d2', 'Tue', 'Sum it up in three sentences'], ['d3', 'Wed', 'How a character changes'], ['d4', 'Thu', 'The one-fact trap'], ['d5', 'Fri', 'Put the clues together, then Quiz 5']] },
   6: { stories: [['joseph-pit', 'Joseph: From Pit to Palace', 'A young man in a striped coat stands at the edge of a pit while camels approach across the desert.'], ['peace-be-still', 'Peace, Be Still', 'A small boat on a stormy lake, with a figure seen from behind raising one hand.']],
     days: [['d1', 'Mon', 'Cause chains'], ['d2', 'Tue', 'What drove Joseph?'], ['d3', 'Wed', 'Pictures that change'], ['d4', 'Thu', 'Defend it or challenge it'], ['d5', 'Fri', 'Near and far clues, then Quiz 6']] },
+  7: { stories: [['fiery-chariots', 'Elisha and the Chariots of Fire', 'A servant looks up at a mountain filled with horses and chariots of fire.'], ['joseph-forgives', 'Joseph and His Brothers', 'A ruler in fine robes embraces his brothers in a grand hall.']],
+    days: [['d1', 'Mon', 'Topic, main idea, detail'], ['d2', 'Tue', 'Relationships and motives'], ['d3', 'Wed', 'Messages in old stories'], ['d4', 'Thu', 'Themes and two proofs'], ['d5', 'Fri', 'Whole-story questions, then Quiz 7']] },
+  8: { stories: [['rebuilding-wall', 'Nehemiah and the Wall', 'Builders work on a half-finished city wall at dawn, each with a trowel and a sword.'], ['singers', 'Singers Before the Army', 'A choir in bright robes marches ahead of an army across a golden plain.']],
+    days: [['d1', 'Mon', 'Fact or opinion?'], ['d2', 'Tue', 'Words that move people'], ['d3', 'Wed', 'What is the text for?'], ['d4', 'Thu', 'Why did the writer do that?'], ['d5', 'Fri', 'Meaning and purpose, then Quiz 8']] },
+  9: { stories: [['peter-prison', 'Two Prison Escapes', 'A man walks out through an iron gate at night, led by a shining messenger.'], ['esther', 'Esther Before the King', 'A queen in a patterned robe steps into a great throne room as a golden sceptre is held out to her.']],
+    days: [['d1', 'Mon', 'Why this order?'], ['d2', 'Tue', 'Words that make a mood'], ['d3', 'Wed', 'Compare two escapes'], ['d4', 'Thu', 'What is left out?'], ['d5', 'Fri', 'How the story works, then Quiz 9']] },
 };

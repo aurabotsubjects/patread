@@ -1,0 +1,3552 @@
+[
+ {
+  "id": "w07-quiz-arrows",
+  "title": "The Sign of the Arrows",
+  "genre": "narrative",
+  "scripture": [
+   "1 Samuel 20"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "David told Jonathan that King Saul wanted to kill him",
+   "F2": "Jonathan did not believe it at first, because his father told him everything",
+   "F3": "David was to stay away from the king’s feast and hide in a field",
+   "F4": "Jonathan would shoot arrows, and calling that they were beyond the boy would mean David must go",
+   "F5": "Jonathan and David made a solemn promise to each other",
+   "F6": "Saul was angry and threw his spear, and Jonathan knew his father was determined to kill David",
+   "F7": "Jonathan shot an arrow beyond the boy and called to him, but the boy knew nothing",
+   "F8": "David and Jonathan wept together, and Jonathan told him to go in peace"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "David was in danger.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"Your father wants to kill me,\" he told his friend Jonathan.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"No!\" said Jonathan. \"My father tells me everything.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "So they made a plan.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "David would not go to the king’s feast. He would hide in a field.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Jonathan would shoot arrows.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "If he told his boy, \"The arrows are beyond you,\" David must run away.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The two friends made a promise to each other.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "At the feast, David’s seat was empty.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "King Saul was very angry. He threw his spear at his own son!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Now Jonathan knew that his father was determined to kill David.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "In the morning Jonathan went to the field with a boy.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "He shot an arrow past him.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "\"The arrow is beyond you!\" he called.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The boy did not know what it meant.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "When the boy had gone, David came out.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "The friends cried together.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"Go in peace,\" said Jonathan.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "David was running for his life.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"What have I done?\" he asked Jonathan, the king’s son. \"Why does your father want to kill me?\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Jonathan could not believe it.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "\"My father does nothing without telling me first,\" he said.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "But David was sure, so they made a plan.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "David would miss the king’s feast and hide in a field until Jonathan had found out the truth.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then Jonathan would come out to shoot arrows.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "If he called to his boy that the arrows were beyond him, David would know that he had to go.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Before they parted, the two friends made a solemn promise to be loyal to each other and to each other’s families.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "On the second day of the feast, Saul asked why David’s place was empty.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "When Jonathan spoke up for his friend, the king flew into a rage and threw his spear at his own son.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Then Jonathan knew that his father was determined to put David to death.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Next morning Jonathan went to the field with a young boy.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "As the boy ran, Jonathan shot an arrow past him and shouted, \"Isn’t the arrow beyond you? Hurry!\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The boy picked it up. He had no idea what the words meant.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "When the boy had gone back to the city, David came out of hiding.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "The friends wept together, and Jonathan said, \"Go in peace.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "What can a friend do when the danger comes from his own father?",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "David came to Jonathan in great distress, saying that King Saul was seeking his life and that there was only a step between him and death.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Jonathan found this very hard to accept, for his father, he said, did nothing great or small without telling him.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "They agreed upon a way to discover the truth.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "David would be absent from the king’s feast at the new moon and would lie hidden in a field, beside a stone that both of them knew.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Jonathan would later come out to shoot arrows near that stone, with a boy to fetch them.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "If he called out that the arrows lay beyond the boy, David would understand that he must flee.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "And the two of them swore a solemn covenant, for Jonathan loved David as he loved his own soul.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The first day of the feast passed quietly.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "On the second, when Jonathan offered a reason for his friend’s empty seat, Saul’s anger blazed, and he hurled his spear at his own son.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "There could be no more doubt: Jonathan now knew that his father was determined to put David to death.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "In the morning he went out to the field, sent the boy running and shot an arrow past him.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "\"Isn’t the arrow beyond you?\" he cried. \"Go fast! Hurry! Don’t delay!\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "The boy gathered it up, suspecting nothing, for only Jonathan and David knew what had passed between them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "As soon as the boy was gone, David rose from his hiding place.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "They wept together, and Jonathan sent him away in peace, reminding him of the promise they had made.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: 1 Samuel 20 shortened. The oaths, David’s bows and Saul’s insult (20:30) are left out or summarised. In the text the boy is sent after arrows; the signal is shortened to the words “beyond you”.",
+   "Narrator: the opening question and “There could be no more doubt” are comments.",
+   "Restraint: Saul’s spear is stated without detail.",
+   "Added: “flew into a rage”, “blazed”."
+  ],
+  "questions": [
+   {
+    "id": "w07-quiz-arrows-q01",
+    "passage": "w07-quiz-arrows",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where did David agree to hide?",
+    "options": [
+     {
+      "text": "At the king’s feast",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "In Jonathan’s house",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Inside the city",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Out in a field",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "field"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "field"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "field"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-arrows-q02",
+    "passage": "w07-quiz-arrows",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Jonathan find it hard to believe David at first?",
+    "options": [
+     {
+      "text": "David often told stories that were not true",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He had never heard his father speak of David",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The king had just given David a great feast",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "His father did not usually hide things from him",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "father"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-arrows-q03",
+    "passage": "w07-quiz-arrows",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "The text says Saul was “determined” to kill David. What does this mean?",
+    "options": [
+     {
+      "text": "He had firmly made up his mind",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He had been told to do it by others",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He felt sorry about what he planned",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was still not sure what to do",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "determined",
+       "angry"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "determined",
+       "rage"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "determined",
+       "anger"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-arrows-q04",
+    "passage": "w07-quiz-arrows",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What did David learn when Jonathan shot past the boy and called out?",
+    "options": [
+     {
+      "text": "That Jonathan wanted help to find the arrow",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "That he was in danger and had to leave",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "That it was safe to go back to the feast",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "That the boy now knew where he was hiding",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "beyond"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "beyond"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "beyond"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-arrows-q05",
+    "passage": "w07-quiz-arrows",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What is the main message of this story?",
+    "options": [
+     {
+      "text": "A true friend stays loyal even when it is costly",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Children should always agree with their parents",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Practising with arrows is a very useful skill",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "It is rude to miss a feast given by a king",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "promise",
+       "peace",
+       "spear"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "promise",
+       "peace",
+       "spear"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "promise",
+       "covenant",
+       "peace",
+       "spear"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w07-quiz-food",
+  "title": "Daniel and the King’s Food",
+  "genre": "narrative",
+  "scripture": [
+   "Daniel 1"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The king of Babylon took Daniel and other young men from Judah to be trained for three years",
+   "F2": "They were to be given food and wine from the king’s own table",
+   "F3": "Daniel resolved not to make himself unclean with the king’s food",
+   "F4": "The official was afraid they would look worse than the others and that he would be in danger",
+   "F5": "Daniel asked for a ten-day test with only vegetables and water",
+   "F6": "After ten days they looked healthier than those who ate the king’s food",
+   "F7": "God gave the four young men knowledge and skill, and Daniel understood visions and dreams",
+   "F8": "The king found them ten times better than all his magicians"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The king of Babylon took young men from Judah to his palace.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "One of them was Daniel. He would be trained for three years.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "The king gave them food and wine from his own table.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "But Daniel resolved, or firmly decided, not to eat it.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "It would make him unclean before God.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The man in charge was worried.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"If you look thin and weak, the king will blame me,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Daniel had an idea. He spoke to the servant who looked after them.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"Test us for ten days,\" he said. \"Give us only vegetables to eat and water to drink.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "After ten days, Daniel and his three friends looked healthier than all the others.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "So they could keep eating vegetables.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "God helped the four friends to learn many things.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Daniel could understand dreams.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "When the king met them, he found them ten times better than all his magicians.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Far from home, Daniel stood in the palace of Babylon.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He was one of the young men whom King Nebuchadnezzar had brought from Judah to be trained for three years in the language and learning of his new land.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "The king ordered that they should eat his own rich food and drink his wine every day.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "But Daniel resolved that he would not make himself unclean with it, and he asked to be excused.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The chief official liked Daniel, yet he was afraid.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"If the king sees you looking worse than the other young men,\" he said, \"my head will be in danger.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Daniel did not argue.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Instead he made an offer to the steward who looked after him: \"Please test us for ten days. Give us vegetables to eat and water to drink, and then compare us with the others.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The steward agreed.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "When the ten days were over, Daniel and his three friends looked healthier and better fed than any who had eaten the king’s food.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "God gave these four young men knowledge and skill in all kinds of learning, and Daniel could understand visions and dreams.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "At the end of the three years the king talked with them, and in every question of wisdom he found them ten times better than all the magicians in his kingdom.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It is not only in great dangers that a person’s faithfulness is tried; sometimes the test is set out on a dinner table.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "After Nebuchadnezzar, king of Babylon, had besieged Jerusalem, he had a number of gifted young men of Judah brought to his court, to be taught the language and learning of the Chaldeans for three years.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Among them were Daniel and his friends Hananiah, Mishael and Azariah.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The king appointed for them a daily share of his own delicacies and of the wine that he drank.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "It was a generous gift, and refusing it might have looked both foolish and rude.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Yet Daniel resolved in his heart that he would not defile himself with it, and he respectfully asked permission to go without.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The chief official felt kindly towards him, but he was frightened.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Should the king notice that these youths looked worse than the rest, it was the official who would pay for it, perhaps with his head.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "It was no small worry, and a wise young man would not brush it aside.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Daniel therefore proposed something that could be tried without much risk: ten days of nothing but vegetables and water, after which the steward could judge with his own eyes.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When the ten days had passed, the four looked healthier and sturdier than all the young men who had dined from the royal table, and the steward let them continue.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Their reward went far beyond rosy cheeks.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "God gave them knowledge and skill in all learning and wisdom, and to Daniel an understanding of visions and dreams.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "When at last they stood before the king, he questioned them and found them ten times better than all the magicians and enchanters in his realm.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Daniel 1. The new names (1:7) are left out.",
+   "Narrator: the opening remark, “It was a generous gift…” and “Their reward went far beyond rosy cheeks” are comments. The last of these treats the learning as a reward, which the text does not say in those words. “A wise young man would not brush it aside” is comment.",
+   "Added: “Far from home”, “sturdier”, “rosy cheeks”.",
+   "Note: why the food would defile Daniel is not explained in the text, so no reason is given. “Unclean before God” (A) is a plain gloss of “defile”."
+  ],
+  "questions": [
+   {
+    "id": "w07-quiz-food-q01",
+    "passage": "w07-quiz-food",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "For how long did Daniel ask to be tested?",
+    "options": [
+     {
+      "text": "For ten years",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "For ten days",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "For four days",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "For three years",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ten days",
+       "ten"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ten days",
+       "ten"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ten days",
+       "ten"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-food-q02",
+    "passage": "w07-quiz-food",
+    "type": "LI",
+    "strands": [
+     "V6.1",
+     "CS5.1"
+    ],
+    "stem": "What does it mean that Daniel “resolved” not to eat the food?",
+    "options": [
+     {
+      "text": "He made a firm decision",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He forgot to eat his meal",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was not able to choose",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He found the food tasteless",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "resolved"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "resolved"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "resolved"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-food-q03",
+    "passage": "w07-quiz-food",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the official care how the young men looked?",
+    "options": [
+     {
+      "text": "He had to eat whatever food they refused",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He hoped they would be sent back to Judah",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He wanted them to win a contest for him",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He would be blamed if they looked unwell",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "blame"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "danger",
+       "head"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "head"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-food-q04",
+    "passage": "w07-quiz-food",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "Why was a ten-day test a wise idea?",
+    "options": [
+     {
+      "text": "It meant that the king would have to change his laws",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It showed that the official did not matter to Daniel",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "It let Daniel stay faithful and eased the man’s fear",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "It gave Daniel time to get used to the king’s food",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "resolved"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "resolved",
+       "test",
+       "danger"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "resolved"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-food-q05",
+    "passage": "w07-quiz-food",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What is the main idea of this story?",
+    "options": [
+     {
+      "text": "Young men took three years to learn a language",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Daniel stayed true to God, and God helped him",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Kings should not share food with their servants",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Vegetables are the one food a person needs",
+      "trap": "too-extreme",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God",
+       "resolved",
+       "healthier"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God",
+       "resolved",
+       "healthier"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God",
+       "resolved",
+       "healthier"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w07-quiz-samuel",
+  "title": "The Voice in the Night",
+  "genre": "narrative",
+  "scripture": [
+   "1 Samuel 3"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The boy Samuel served the Lord with Eli, at a time when messages from the Lord were rare",
+   "F2": "Eli’s eyes were growing weak, and Samuel lay down where the ark of God was",
+   "F3": "The Lord called Samuel, and he ran to Eli",
+   "F4": "It happened again, and Samuel did not yet know the Lord",
+   "F5": "The third time, Eli understood that the Lord was calling the boy",
+   "F6": "Eli told Samuel to answer, “Speak, Lord; for your servant hears”",
+   "F7": "The Lord said he would judge Eli’s family, because Eli had not stopped his sons doing wrong",
+   "F8": "Samuel was afraid to tell Eli, but told him everything",
+   "F9": "Samuel grew, the Lord was with him, and all Israel knew he was a prophet"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A boy named Samuel helped an old priest named Eli serve the Lord.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "In those days, messages from God were rare.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Eli could not see well.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "One night Samuel lay down near the ark of God.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The Lord called, \"Samuel!\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Here I am!\" said Samuel, and he ran to Eli.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"I did not call you,\" said Eli. \"Lie down.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "It happened again. Samuel did not yet know the Lord’s voice.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The third time, Eli understood. The Lord was calling the boy!",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Go and lie down,\" he said. \"If he calls, say, ‘Speak, Lord. Your servant is listening.’\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The Lord called, and Samuel answered.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "God said that he would judge Eli’s family. Eli’s sons did wrong, and Eli had not stopped them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "In the morning Samuel was afraid to tell Eli.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "But Eli asked him, and Samuel told him everything.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Samuel grew up, and God was with him.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "All Israel knew he was a prophet.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Young Samuel lived at the house of the Lord, where he served under an old priest named Eli, in days when a word from the Lord was very rare.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Eli’s eyes had grown so dim that he could hardly see.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "One night, while the lamp of God was still burning, Samuel was lying down near the ark.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Suddenly the Lord called him.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"Here I am!\" cried Samuel, and he ran to Eli.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"I didn’t call,\" said the old man. \"Lie down again.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The voice came a second time, and again the boy hurried to Eli, for he did not yet know the Lord.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "When it happened a third time, Eli understood that it was the Lord who was calling the child.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Go and lie down,\" he said, \"and if he calls you, say, ‘Speak, Lord; for your servant hears.’\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The Lord came and called, \"Samuel! Samuel!\"",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "And when the boy answered, he heard hard news: God was going to judge Eli’s family, because Eli’s sons had done evil and he had not stopped them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Samuel lay there until morning, afraid to tell Eli what he had heard.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "But Eli insisted, so Samuel told him every bit and hid nothing.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"It is the Lord,\" said Eli. \"Let him do what seems good to him.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Samuel grew, and the Lord was with him, and all Israel came to know that he was a prophet.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Have you ever been woken in the night, quite certain that someone had spoken your name?",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "It happened to the boy Samuel, who served the Lord under the priest Eli, in a time when the word of the Lord was rare and visions were few.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Eli had grown old, and his eyes were so dim that he could not see.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "The lamp of God had not yet gone out, and Samuel was lying down in the house of the Lord, where the ark of God was.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "When a voice called him, he did what any dutiful boy might do: he ran straight to Eli and said, \"Here I am; for you called me.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Eli had not called, and sent him back to bed.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Once more the voice came, and once more Samuel went to Eli, for he did not yet know the Lord, and no word of the Lord had ever been revealed to him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "At the third call the old priest, dim as his eyes were, saw what was happening before the boy did: it was the Lord who was calling.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "So he taught Samuel what to say: \"Speak, Lord; for your servant hears.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The Lord called once more, and Samuel answered as he had been taught.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "The message, when it came, was a heavy one.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "The Lord would judge the house of Eli, because Eli knew the wickedness of his sons and had not restrained them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Imagine lying awake until daybreak with such a thing to tell the very man who had cared for you.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Samuel was afraid; yet when Eli pressed him, he told him everything and hid nothing.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The old man answered humbly, \"It is the Lord. Let him do what seems good to him.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "As the years went by Samuel grew, the Lord was with him, and from one end of Israel to the other people knew that he was established as a prophet.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: 1 Samuel 3. Speech follows the World English Bible closely or in plain words.",
+   "Narrator: the opening question and “Imagine lying awake…” are comments.",
+   "Hedged or added: “what any dutiful boy might do”, “the very man who had cared for you” (compare 1 Samuel 1-2), “saw what was happening before the boy did”.",
+   "Restraint: the judgement on Eli’s house (3:11-14) is stated briefly without detail."
+  ],
+  "questions": [
+   {
+    "id": "w07-quiz-samuel-q01",
+    "passage": "w07-quiz-samuel",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Samuel run to Eli when he heard his name?",
+    "options": [
+     {
+      "text": "He wanted to tell Eli that the lamp was out",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "He knew that the Lord wanted Eli to come",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He thought the old priest had called him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He was frightened of the dark in the room",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Eli",
+       "call",
+       "called"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Eli",
+       "call"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Eli",
+       "call",
+       "called"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-samuel-q02",
+    "passage": "w07-quiz-samuel",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why was Samuel afraid to tell Eli the message?",
+    "options": [
+     {
+      "text": "The Lord had told him to keep it a secret",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Eli had told him never to speak of dreams",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He could not remember what had been said",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "It was bad news about Eli’s own family",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "judge",
+       "afraid",
+       "family"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "judge",
+       "afraid",
+       "family"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "judge",
+       "afraid"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-samuel-q03",
+    "passage": "w07-quiz-samuel",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How did Eli help Samuel?",
+    "options": [
+     {
+      "text": "He told the boy to take no notice of the voice",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He stayed awake and answered the voice for him",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He knew who was calling and taught the boy to reply",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He lit the lamp so that Samuel could see who spoke",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Speak",
+       "understood",
+       "calling"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Speak",
+       "understood",
+       "calling"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Speak",
+       "calling"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-samuel-q04",
+    "passage": "w07-quiz-samuel",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What does it show that Samuel hid nothing from Eli?",
+    "options": [
+     {
+      "text": "He did not care how the old priest might feel",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He was hoping to take over Eli’s job that day",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He enjoyed bringing bad news to other people",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He could be trusted to pass on even hard words",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "everything"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "nothing"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "everything",
+       "nothing"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-samuel-q05",
+    "passage": "w07-quiz-samuel",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What is the main idea of this story?",
+    "options": [
+     {
+      "text": "Children should not get up once they are in bed",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "A boy learned to listen to God and speak truthfully",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "An old man with weak eyes needed help at night",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "A lamp should be kept burning until the morning",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Speak",
+       "told",
+       "prophet"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Speak",
+       "told",
+       "prophet"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Speak",
+       "told",
+       "prophet"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w07-quiz-zac",
+  "title": "The Man in the Tree",
+  "genre": "narrative",
+  "scripture": [
+   "Luke 19:1-10"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Jesus was passing through Jericho",
+   "F2": "Zacchaeus was a chief tax collector and was rich",
+   "F3": "He wanted to see Jesus but could not because he was short and there was a crowd",
+   "F4": "He ran ahead and climbed a sycamore tree",
+   "F5": "Jesus looked up and told him to hurry down, because he must stay at his house",
+   "F6": "Zacchaeus came down quickly and welcomed Jesus with joy",
+   "F7": "The people grumbled that Jesus had gone to stay with a sinner",
+   "F8": "Zacchaeus said he would give half his goods to the poor and pay back four times what he had wrongly taken",
+   "F9": "Jesus said salvation had come to that house, and that he came to seek and save the lost"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "One day Jesus was walking through the town of Jericho.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "A man named Zacchaeus lived there.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He was a chief tax collector, and he was rich.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Zacchaeus wanted to see Jesus.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "But he was short, and there was a big crowd.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "So he ran ahead and climbed up a sycamore tree.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Jesus came to the tree and looked up.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"Zacchaeus, hurry and come down,\" he said. \"I must stay at your house today.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Zacchaeus came down fast. He welcomed Jesus with joy.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The people were not happy.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "\"He has gone to stay with a sinner!\" they grumbled.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Zacchaeus stood up. \"Lord,\" he said, \"I will give half of what I own to the poor.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "If I have cheated anyone, I will pay back four times as much.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Jesus said, \"Today salvation has come to this house.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "I came to look for the lost and save them.\"",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "When Jesus passed through Jericho, the streets were packed.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "In that town lived a man called Zacchaeus.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He was a chief tax collector, and he had become very rich.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "He badly wanted to see who Jesus was, but he had a problem: he was short, and he could not see past the crowd.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "So this important man did something surprising.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "He ran on ahead and scrambled up a sycamore tree beside the road.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "When Jesus reached the spot, he looked up.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"Zacchaeus,\" he said, \"hurry and come down, for today I must stay at your house.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Zacchaeus did not need to be asked twice.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "He hurried down and welcomed Jesus joyfully.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "But the people who saw it began to mutter and grumble.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "\"He has gone to stay with a man who is a sinner,\" they said.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Then Zacchaeus stood up.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "\"Look, Lord,\" he said, \"I am giving half of my goods to the poor.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "And if I have taken anything from anyone unfairly, I will pay back four times as much.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Jesus said to him, \"Today salvation has come to this house, because he also is a son of Abraham.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "For the Son of Man came to seek and to save that which was lost.\"",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Of all the places to find one of the richest men in town, the branches of a tree must surely be among the last.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Jesus was passing through Jericho when this happened.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Zacchaeus was no ordinary citizen.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "He was a chief tax collector and a wealthy one, the sort of man whom people might obey but were not likely to love.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He was eager to see who Jesus was, and he was not a man to give up easily.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "He was short, however, and money could not make him any taller, so over the heads of the crowd he could see nothing at all.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Caring little, it seems, how it would look, he ran on ahead and climbed into a sycamore tree that stood where Jesus was going to pass.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "A chief tax collector perched among the leaves must have been a curious sight.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "He meant to do the looking.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Instead he found that he was the one being looked at, for Jesus stopped, gazed up and called him by name: \"Zacchaeus, hurry and come down, for today I must stay at your house.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Down he came in haste, and received him with joy.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Not everyone shared it.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "A murmur ran through the onlookers that Jesus had gone to lodge with a man who was a sinner.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Zacchaeus did not argue with them.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "He stood and declared, \"Behold, Lord, half of my goods I give to the poor; and if I have wrongfully taken anything from anyone, I restore four times as much.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then Jesus answered, \"Today salvation has come to this house, because he also is a son of Abraham.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "For the Son of Man came to seek and to save that which was lost.\"",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Luke 19:1-10. Speech follows the World English Bible closely or in plain words.",
+   "Narrator: the opening remark, “Money, however, could not make him any taller”, “He meant to do the looking…” and “did not argue with them” are comments.",
+   "Hedged: “the sort of man whom people might obey but were not likely to love”, “Caring little, it seems”, “must have been a curious sight”. “Not a man to give up easily” is an inference from his running ahead and climbing. “The streets were packed” and “this important man did something surprising” are added. How people saw him rests on Luke 19:7.",
+   "Depicting Jesus: by words and actions only."
+  ],
+  "questions": [
+   {
+    "id": "w07-quiz-zac-q01",
+    "passage": "w07-quiz-zac",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Zacchaeus climb the tree?",
+    "options": [
+     {
+      "text": "He was hiding so no one would find him",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He could not see over the people",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He wanted to pick fruit for his guest",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He had been told to wait up there",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crowd",
+       "short",
+       "tree"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crowd",
+       "short",
+       "tree"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crowd",
+       "short",
+       "tree"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-zac-q02",
+    "passage": "w07-quiz-zac",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the people grumble when Jesus went to his house?",
+    "options": [
+     {
+      "text": "They thought Jesus should have stayed up the tree",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They were upset that Zacchaeus was giving money away",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They thought Zacchaeus did not deserve a visit",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "They had wanted to climb the tree themselves",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sinner",
+       "tax"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sinner",
+       "tax"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sinner",
+       "tax"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-zac-q03",
+    "passage": "w07-quiz-zac",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What do Zacchaeus’s words to Jesus show?",
+    "options": [
+     {
+      "text": "He hoped the crowd would give to him as well",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He wanted to put right what he had done",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He was proud of how much money he had saved",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to be paid for giving the meal",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "poor",
+       "four times",
+       "half"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "poor",
+       "four times",
+       "half"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "poor",
+       "four times",
+       "half"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-zac-q04",
+    "passage": "w07-quiz-zac",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What is the main message of this story?",
+    "options": [
+     {
+      "text": "A tree is a good place to get a better view",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Rich people are always kinder than poor people",
+      "trap": "too-extreme",
+      "key": "B"
+     },
+     {
+      "text": "Short people should arrive early to see a parade",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Jesus reaches out to people others look down on",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lost",
+       "sinner",
+       "house"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lost",
+       "sinner",
+       "house"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lost",
+       "sinner",
+       "house"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-quiz-zac-q05",
+    "passage": "w07-quiz-zac",
+    "type": "C&E",
+    "strands": [
+     "TF5.3"
+    ],
+    "stem": "Why does the writer end with the words about seeking the lost?",
+    "options": [
+     {
+      "text": "To show that Zacchaeus could not find his way",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "To show that the crowd had been right all along",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "To explain why Jesus chose to visit this man",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To tell the reader where Jericho can be found",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lost",
+       "sinner"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lost",
+       "sinner"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lost",
+       "sinner"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1020 @@
+[
+ {
+  "id": "w09-peter-01",
+  "title": "The Night Peter Walked Out of Prison",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 12:1-19"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "King Herod put Peter in prison with soldiers to guard him",
+   "F2": "The church prayed earnestly to God for Peter",
+   "F3": "Peter slept between two soldiers, bound with two chains",
+   "F4": "An angel woke him, the chains fell off and he was told to follow",
+   "F5": "Peter thought he was seeing a vision",
+   "F6": "The iron gate opened by itself",
+   "F7": "Rhoda was so glad she ran in without opening the gate",
+   "F8": "The people did not believe her until they saw Peter",
+   "F9": "In the morning the soldiers could not tell where Peter had gone"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Two chains.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Two soldiers.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "And Peter, fast asleep between them!",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "King Herod had locked him in prison.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Guards stood at the door.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "But Peter’s friends were praying hard for him.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Suddenly a light shone in the cell.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "An angel tapped Peter on the side.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Get up quickly!\" the angel said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The chains fell off.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Put on your sandals and your cloak. Follow me.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Peter thought he was dreaming.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "They walked past one guard, then another.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "The big iron gate opened all by itself!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "They went down one street. Then the angel was gone.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Now Peter knew it was real.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "He ran to a house where his friends were praying.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "Knock, knock!",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "A girl named Rhoda knew his voice.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "She was so happy that she forgot to open the door!",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "\"Peter is here!\" she told them.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "\"You are out of your mind,\" they said.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "Peter kept on knocking.",
+      "facts": []
+     },
+     {
+      "id": "s24",
+      "text": "At last they opened the door. They were amazed!",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "In the morning the soldiers were in a great fuss. Where was Peter?",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Picture a prisoner who could not possibly get away.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "King Herod had arrested Peter and set squads of soldiers to guard him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "On the night before he was to be brought out, Peter lay asleep between two soldiers, bound with two chains, while more guards watched the door.",
+      "facts": [
+       "F3",
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Across the city, however, the church was praying to God for him without stopping.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "All at once an angel of the Lord stood there, and light filled the cell.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He struck Peter on the side.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Stand up quickly!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The chains dropped from his hands.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Get dressed,\" said the angel, \"put on your sandals and your cloak, and follow me.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Peter obeyed, but he thought he must be seeing a vision.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They passed the first guard. They passed the second.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Then they reached the iron gate that led into the city, and it swung open by itself.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "They walked along one street, and suddenly the angel left him.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Only then did Peter understand that the Lord had truly rescued him.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "He hurried to Mary’s house, where many people were praying.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "When he knocked, a servant girl called Rhoda recognised his voice.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "She was so overjoyed that she ran inside without opening the gate.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"You’re crazy!\" they told her.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "She insisted. Meanwhile, poor Peter went on knocking.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "When at last they opened and saw him, they were astonished.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "When day came, there was no small stir among the soldiers. What had become of Peter?",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some doors are locked so thoroughly that only a fool would expect them to open.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "King Herod, having seized Peter, handed him to four squads of soldiers and meant to bring him before the people after the Passover.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "On the very night before that was to happen, the prisoner slept between two soldiers, fastened with two chains, while sentries kept watch outside.",
+      "facts": [
+       "F3",
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "There was, it seemed, nothing left to try, except the one thing his friends were already doing: the church was praying to God for him earnestly and without pause.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then light burst into the cell.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "An angel of the Lord struck the sleeper on the side and roused him.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Stand up quickly!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Off fell the chains.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Patiently, as one might coax a drowsy child, the angel told him to dress, to tie on his sandals, to wrap his cloak about him and to follow.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Peter did as he was told, half convinced that he was only seeing a vision.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Past the first guard they went, and past the second, until the iron gate to the city loomed ahead of them and opened of its own accord.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "One street further on, the angel vanished, and Peter, standing alone in the night, came to himself at last. The Lord had rescued him.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "He made for the house of Mary, where a crowd was at prayer.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "A servant girl named Rhoda answered his knock, knew his voice, and was so filled with joy that she raced indoors, leaving him standing outside the gate.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"You are out of your mind,\" they said, although this was the very man they had been praying about.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Peter, who had passed through an iron gate without touching it, now had to hammer on a friendly one.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "When they finally opened it, they were amazed.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "Morning brought uproar among the soldiers, for not one of them could say what had become of Peter.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Events follow Acts 12:1-19, World English Bible (public domain), closely or in plain words.",
+   "Left out: the deaths of James (12:2) and of the guards (12:19).",
+   "Narrator: the openings of all three levels, the drowsy-child comparison (C) and the contrast between the two gates (C).",
+   "Added: \"Knock, knock!\" (A) and \"poor Peter\" (B). \"Tapped\" (A) softens \"struck\" (12:7).",
+   "\"Ran\" (A) and \"hurried\" (B) to the house are added; 12:12 says he came to it."
+  ],
+  "questions": [
+   {
+    "id": "w09-peter-01-q01",
+    "passage": "w09-peter-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "TF5.1"
+    ],
+    "stem": "Why does the writer begin by drawing attention to how firmly Peter was held?",
+    "options": [
+     {
+      "text": "To explain how soldiers were trained to use their chains",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To make his escape seem impossible, and so more amazing",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To show that Peter deserved to be locked up by the king",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To tell the reader how long Peter had been asleep there",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "chains",
+       "soldiers",
+       "Guards"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "possibly",
+       "soldiers",
+       "chains"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thoroughly",
+       "soldiers",
+       "chains"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-peter-01-q02",
+    "passage": "w09-peter-01",
+    "type": "C&E",
+    "strands": [
+     "TF5.1"
+    ],
+    "stem": "Why does the writer mention the friends’ praying before the angel arrives?",
+    "options": [
+     {
+      "text": "So the reader thinks the friends opened the iron gate",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "So the reader learns the words that the friends used",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "So the reader has it in mind when the rescue comes",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "So the reader sees that the friends had stopped hoping",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "praying",
+       "light"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "praying",
+       "angel"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "praying",
+       "light"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-peter-01-q03",
+    "passage": "w09-peter-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "TF6.2"
+    ],
+    "stem": "What is the effect of Rhoda leaving Peter outside?",
+    "options": [
+     {
+      "text": "It adds a funny delay just when he seems to be safe",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "It shows that Rhoda did not want Peter to come inside",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "It proves that the soldiers had followed Peter there",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It explains why the angel left Peter in the street",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "happy",
+       "knocking"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "overjoyed",
+       "knocking"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "joy",
+       "hammer"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-peter-01-q04",
+    "passage": "w09-peter-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "TD1"
+    ],
+    "stem": "Why did the people at first not believe Rhoda?",
+    "options": [
+     {
+      "text": "Rhoda did not know the sound of Peter’s voice",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They had seen Peter go off down another street",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They were too busy opening the gate to listen",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "It seemed impossible that Peter could be there",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "prison",
+       "Guards",
+       "mind"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "soldiers",
+       "chains",
+       "crazy"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "soldiers",
+       "chains",
+       "mind"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-peter-01-q05",
+    "passage": "w09-peter-01",
+    "type": "C&E",
+    "strands": [
+     "TF5.1",
+     "TF6.1"
+    ],
+    "stem": "The story ends with the soldiers in a fuss. Why is this a good ending?",
+    "options": [
+     {
+      "text": "It shows the soldiers were glad that Peter was free",
+      "trap": "wrong-tone",
+      "key": "A"
+     },
+     {
+      "text": "It shows nobody guarding him could explain the escape",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "It tells the reader where Peter went to live next",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It shows that Peter was caught and locked up again",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "soldiers",
+       "Where"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "soldiers",
+       "What"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "soldiers",
+       "not"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

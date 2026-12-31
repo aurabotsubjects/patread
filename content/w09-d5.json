@@ -1,0 +1,916 @@
+[
+ {
+  "id": "w09-banquet-01",
+  "title": "The Banquet",
+  "genre": "narrative",
+  "scripture": [
+   "Esther 5:9-14",
+   "Esther 6:1-14",
+   "Esther 7:1-10"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Haman boasted but was angry that Mordecai would not stand",
+   "F2": "Haman had a gallows made for Mordecai",
+   "F3": "The king could not sleep and learned that Mordecai had not been rewarded",
+   "F4": "Haman thought the king meant to honour him",
+   "F5": "Haman had to lead Mordecai through the city",
+   "F6": "At the banquet Esther asked for her life and her people",
+   "F7": "Esther named Haman",
+   "F8": "Haman was hanged on the gallows he had made"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Haman went home from the first feast feeling grand.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Then he saw Mordecai, who would not stand up for him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"All my riches mean nothing while I see him!\" said Haman.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "So he had a tall gallows made for Mordecai.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "That night the king could not sleep.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His records were read to him.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Long ago, Mordecai had saved the king’s life, and he had never been rewarded!",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "In came Haman.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"What should be done for a man I wish to honour?\" asked the king.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "\"He must mean me!\" thought Haman.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Give him your robe and your horse,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Good,\" said the king. \"Do that for Mordecai.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "So Haman had to lead Mordecai through the city.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "At the next feast, the king asked Esther what she wanted.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"Please give me my life, and the lives of my people,\" she said.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"Who would dare to harm you?\" cried the king.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "\"This wicked Haman!\" said Esther.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "Haman shook with fear.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "He was put to death on the very gallows he had made.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Haman left Esther’s first banquet glowing with pride.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He boasted to his friends of his riches and his high place.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Yet all of it, he grumbled, was worth nothing while Mordecai sat at the gate and would not rise.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "On their advice he had a gallows built, fifty cubits high.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "That very night the king could not sleep.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "While the royal records were being read, he heard how Mordecai had once uncovered a plot against him, and had received no reward.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Just then Haman arrived.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"What should be done for the man the king delights to honour?\" the king asked.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Haman was sure the man was himself.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Dress him in royal robes,\" he said, \"and lead him on the king’s horse through the city.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Hurry,\" replied the king, \"and do all that for Mordecai.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Imagine Haman’s face as he led his enemy through the square!",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "At the second banquet the king asked again for Esther’s request.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "\"Let my life be given me,\" she said, \"and my people.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Who has dared to do this?\" demanded the king.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "\"An adversary and an enemy, even this wicked Haman!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Haman, who had swaggered in, was now terrified.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "Before the day was over he had been hanged on the gallows he built for another.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Haman walked out of Esther’s first banquet as if on air.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He summoned his friends and wife and counted over his riches, his many children and his promotions; had the queen not invited him, and him alone, to dine with the king?",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "And yet one seated figure at the gate, who neither stood nor stirred for him, turned it all to ashes.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "A gallows fifty cubits high was the remedy his friends proposed, and he ordered it built.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Sleep, that night, deserted the king.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Listening to the royal records, he came upon the day Mordecai had exposed a plot against his life, and learned that nothing had been done to repay him.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Who should arrive at that moment, hoping to have Mordecai hanged, but Haman himself.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Asked how a man the king delighted to honour should be treated, Haman could think of only one man who deserved it.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Lavishly he described the royal robe, the royal horse and the herald crying aloud.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Hurry,\" said the king, \"and do this for Mordecai the Jew.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "So the proud man led his enemy through the city, proclaiming the very honour he had designed for himself.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Then Mordecai went quietly back to the gate, while Haman hurried home with his head covered, and even his wife warned him that he was going to fall.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "At the second banquet Esther spoke at last: she asked for her life, and for her people, who had been sold to be destroyed.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Who is he?\" thundered the king.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"An adversary and an enemy, even this wicked Haman!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Terror took hold of the man who had arrived as guest of honour.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The gallows he had raised for Mordecai stood waiting, and it was on those gallows that Haman was hanged.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retells Esther 5:9-14, 6:1-14 and 7:1-10, World English Bible (public domain).",
+   "Death is stated plainly and briefly (7:10), as the story turns on it. No detail is added.",
+   "Narrator: \"as if on air\", \"Imagine Haman’s face\" (B) and \"Who should arrive... but Haman himself\" (C).",
+   "\"Turned it all to ashes\" (C) is a figure of speech for 5:13.",
+   "Mordecai’s uncovering of the plot is from Esther 2:21-23.",
+   "C adds the return home from Esther 6:12-13.",
+   "\"Before the day was over\" (B) is inferred: the banquet and the hanging follow each other (7:8-10)."
+  ],
+  "questions": [
+   {
+    "id": "w09-banquet-01-q01",
+    "passage": "w09-banquet-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "TF5.1"
+    ],
+    "stem": "Why is it clever to tell about the gallows before the king’s sleepless night?",
+    "options": [
+     {
+      "text": "The reader learns that the king has ordered Haman to be hanged",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The reader can tell that the king built the gallows himself",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The reader knows Mordecai is in danger while the king reads",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The reader is sure that Mordecai already knows he is quite safe",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gallows",
+       "sleep"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gallows",
+       "sleep"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gallows",
+       "Sleep",
+       "hanged"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-banquet-01-q02",
+    "passage": "w09-banquet-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why does Haman suggest such grand honours?",
+    "options": [
+     {
+      "text": "He wants to thank Mordecai for saving the king",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He hopes the king will give the horse to Esther",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He knows the king has not slept and needs cheer",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "He believes he is the one who will get them",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "me",
+       "robe"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "himself",
+       "robes"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "deserved",
+       "royal"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-banquet-01-q03",
+    "passage": "w09-banquet-01",
+    "type": "C&E",
+    "strands": [
+     "CA6.1",
+     "TF6.2"
+    ],
+    "stem": "How does the writer present Haman at the start compared with the end?",
+    "options": [
+     {
+      "text": "Proud and boastful at first, then frightened and beaten",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Kind and gentle at first, then cruel and very angry",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Frightened and shy at first, then bold and cheerful",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Poor and unknown at first, then rich and much loved",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grand",
+       "riches",
+       "fear"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pride",
+       "terrified"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "air",
+       "Terror"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-banquet-01-q04",
+    "passage": "w09-banquet-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1"
+    ],
+    "stem": "What is the effect of the ending, with the gallows?",
+    "options": [
+     {
+      "text": "Mordecai’s danger grows worse, which leaves us worried",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Haman’s own plan turns back on him, which feels fitting",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Esther’s request is refused, which leaves us very sad",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The king’s records are lost, which leaves a puzzle",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gallows"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gallows"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gallows"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-banquet-01-q05",
+    "passage": "w09-banquet-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "Which theme fits the whole story best?",
+    "options": [
+     {
+      "text": "Feasts are the best places to ask for what you want",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "A person who cannot sleep should read old records",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "Pride that plans harm can bring about its own fall",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Those with the most riches will always win in the end",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "riches",
+       "gallows"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "riches",
+       "gallows"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "riches",
+       "gallows"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

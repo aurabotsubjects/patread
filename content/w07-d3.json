@@ -1,0 +1,956 @@
+[
+ {
+  "id": "w07-joseph-02",
+  "title": "Joseph Forgives",
+  "genre": "narrative",
+  "scripture": [
+   "Genesis 45:1-15"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Joseph could not control himself and sent everyone out except his brothers",
+   "F2": "He wept so loudly that the Egyptians heard",
+   "F3": "He said, “I am Joseph!” and asked if his father was still alive, and his brothers were too frightened to answer",
+   "F4": "He asked them to come near and said he was the brother they had sold",
+   "F5": "He told them not to be upset or angry with themselves, because God had sent him ahead to save lives",
+   "F6": "There had been two years of famine and five more were coming",
+   "F7": "He told them to bring their father to live near him in Goshen, where he would provide for them",
+   "F8": "He wept on Benjamin’s neck and kissed all his brothers, and after that they talked with him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Joseph could not hold back any longer.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"Make everyone go out!\" he called.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Only his brothers stayed with him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He cried so loudly that the Egyptians heard him.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"I am Joseph!\" he said. \"Is my father still alive?\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "His brothers could not answer. They were very afraid.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Come near to me,\" said Joseph.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "They came near.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"I am your brother. You sold me into Egypt.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "But do not be sad or angry with yourselves.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "God sent me here first, to save lives.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "\"There have been two years with no food.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "There will be five more.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Hurry and bring my father.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "You will live in Goshen, near me, and I will look after you.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then Joseph hugged Benjamin and cried, and Benjamin cried too.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Joseph kissed all his brothers.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "After that, his brothers talked with him.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Judah’s words were more than Joseph could bear.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He cried out, \"Make everyone leave me!\" and not one Egyptian stayed in the room while he told his brothers who he was.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He wept so loudly that the Egyptians heard it, and the news reached the house of Pharaoh.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"I am Joseph!\" he said. \"Is my father still alive?\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "But his brothers could not say a word, for they were terrified.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Please come near to me,\" said Joseph, and they came closer.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"I am Joseph, your brother, whom you sold into Egypt.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Now don’t be upset, or angry with yourselves, because you sold me here, for God sent me ahead of you to preserve life.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"For two years there has been famine in the land, and there are five years still to come with no ploughing and no harvest.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "So hurry back to my father and tell him that God has made me lord of all Egypt.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "He must come down without delay and live in the land of Goshen, near me, with his children, his flocks and his herds, and there I will provide for him.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then he threw his arms around Benjamin’s neck and wept, and Benjamin wept too.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He kissed all his brothers and cried over them, and after that they talked with him.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some secrets can be kept for years and then, in a single moment, cannot be kept a heartbeat longer.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "When Judah had finished pleading, Joseph could control himself no more.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He ordered every attendant out of the room, so that he stood alone with his brothers.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Then he wept aloud, so loudly that the Egyptians heard him and word of it reached Pharaoh’s household.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"I am Joseph!\" he said. \"Does my father still live?\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "No answer came.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "His brothers stood terrified before him.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "What might they have expected from a man who had every reason to hate them and every power to punish them?",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"Come near to me, please,\" he said, and they came.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"I am Joseph, your brother, whom you sold into Egypt.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "He did not pretend that it had never happened.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Yet he went on: \"Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Two years of famine had already passed, he told them, and five more lay ahead, in which there would be neither ploughing nor harvest.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Therefore they must hurry to their father and bring him down to Goshen, where the whole family, with their children and flocks and herds, could live close to Joseph and be provided for.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Words were not the end of it.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "He fell upon Benjamin’s neck and wept, and Benjamin wept upon his; then he kissed every one of his brothers, the very men who had once thrown him into a pit, and wept over them.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Only after that, the story tells us, did his brothers talk with him, as though his tears had at last persuaded them of what his words alone could not.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Genesis 45:1-15. Speech follows the World English Bible closely or in plain words. Verse 8 and 12-13 are summarised.",
+   "Narrator: the opening line about secrets, “Words were not the end of it” and the question about what the brothers expected (C) are comments.",
+   "Hedged: the last sentence of C (“as though his tears had at last persuaded them”) is a reading of 45:15, not a stated fact.",
+   "Added: “the very men who had once thrown him into a pit” recalls Genesis 37:24."
+  ],
+  "questions": [
+   {
+    "id": "w07-joseph-02-q01",
+    "passage": "w07-joseph-02",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where did Joseph say his family would live?",
+    "options": [
+     {
+      "text": "In the house of Pharaoh",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "In the land of Goshen",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Back in the land of Canaan",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "In Joseph’s own great room",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Goshen"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Goshen"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Goshen"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-02-q02",
+    "passage": "w07-joseph-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why could the brothers not answer at first?",
+    "options": [
+     {
+      "text": "They did not understand his language",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They were too busy crying with joy",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They had been told to keep silent",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "They were too frightened to speak",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-02-q03",
+    "passage": "w07-joseph-02",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does it mean that God sent Joseph ahead to “preserve life”?",
+    "options": [
+     {
+      "text": "To make his own life long and easy",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To keep people from dying of hunger",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To punish the brothers who sold him",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To write down the story of his life",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "save lives",
+       "no food"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "preserve life",
+       "famine"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "preserve life",
+       "famine"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-02-q04",
+    "passage": "w07-joseph-02",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does it suggest that the brothers talked with him only after he kissed them?",
+    "options": [
+     {
+      "text": "They were still angry that he had tricked them",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Their fear eased once they felt forgiven",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They had been waiting for him to ask them",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They wanted to finish their meal before talking",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "kissed",
+       "angry"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified",
+       "kissed",
+       "angry"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "terrified",
+       "kissed",
+       "angry"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-joseph-02-q05",
+    "passage": "w07-joseph-02",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is the main message of this story?",
+    "options": [
+     {
+      "text": "People in power should keep their feelings hidden",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Forgiveness can mend a badly broken family",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Grain should always be stored before a famine",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "A wrong done long ago is best never spoken of",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "brother",
+       "angry",
+       "kissed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "brother",
+       "angry",
+       "kissed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "brother",
+       "angry",
+       "kissed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

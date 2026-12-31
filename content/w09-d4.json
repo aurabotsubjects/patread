@@ -1,0 +1,1281 @@
+[
+ {
+  "id": "w09-haman-01",
+  "title": "Haman’s Report to the King",
+  "genre": "persuasive",
+  "scripture": [
+   "Esther 3:1-11"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Haman was made more important than the other princes",
+   "F2": "Mordecai would not bow to him",
+   "F3": "Haman was full of anger and wanted all the Jews destroyed",
+   "F4": "Haman told the king about \"a certain people\" with different laws who do not keep the king’s laws",
+   "F5": "Haman offered silver",
+   "F6": "The king gave Haman his ring"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "King Ahasuerus made Haman greater than all the other princes.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The king’s servants bowed to him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "But a Jew named Mordecai would not bow.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Haman was full of anger.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He did not just want to hurt Mordecai. He wanted all the Jews to be destroyed.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "This is what Haman told the king:",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"There is a certain people scattered all over your kingdom.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Their laws are different.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They do not keep your laws.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "It is not good for you to let them stay.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Let it be written that they be destroyed.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "I will pay silver into your treasury.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The king gave Haman his ring.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Do what seems good to you,\" he said.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Letters were sent all over the kingdom.",
+      "facts": []
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "King Ahasuerus had raised Haman above all the other princes, and the servants at the gate bowed low to him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "One man would not: Mordecai, a Jew.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Haman was filled with fury, but punishing one man was not enough for him.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He set out to destroy all of Mordecai’s people throughout the kingdom.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Here is the report he gave the king.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"There is a certain people scattered among the peoples in all the provinces of your kingdom.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Their laws are different from other people’s.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "They don’t keep the king’s laws.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Therefore it is not for the king’s profit to allow them to remain.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "If it pleases the king, let it be written that they be destroyed.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "I will pay ten thousand talents of silver into the king’s treasuries.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Then he waited for the king’s answer.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The king took the ring from his hand and gave it to Haman.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"Do with them as it seems good to you,\" he said.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Soon letters sealed with that ring were racing to every province.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Haman had risen high: King Ahasuerus had set his seat above that of every other prince, and at the king’s gate the servants bowed before him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Mordecai the Jew, however, would neither bow nor pay him homage.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Wrath filled Haman, yet he scorned the idea of striking at one man alone, and resolved instead to destroy Mordecai’s entire people.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Observe how smoothly he put the matter to the king.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"There is a certain people scattered abroad and dispersed among the peoples in all the provinces of your kingdom,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "and their laws are different from other people’s.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "They don’t keep the king’s laws.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Therefore it is not for the king’s profit to allow them to remain.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "If it pleases the king, let it be written that they be destroyed;",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "and I will pay ten thousand talents of silver into the king’s treasuries.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Without, so far as we are told, a single question, the king drew the ring from his hand and gave it to Haman, to do with that people as seemed good to him.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Scribes were summoned, letters were sealed with the royal ring, and couriers hurried them to every province, while the king and Haman sat down to drink.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retells Esther 3:1-11. Haman’s words are from the World English Bible (public domain); A is simplified.",
+   "This is a speech by a character, and it is one-sided and false in its effect. Say so before reading.",
+   "Narrator: \"Observe how smoothly\" (C) and \"Here is the report\" (B).",
+   "Hedged: \"so far as we are told\" (C). The text records no question from the king.",
+   "The letters are from 3:12-15. \"Then he waited\" (B) is the narrator."
+  ],
+  "questions": [
+   {
+    "id": "w09-haman-01-q01",
+    "passage": "w09-haman-01",
+    "type": "C&E",
+    "strands": [
+     "CA6.2"
+    ],
+    "stem": "What important thing does Haman leave out of his report?",
+    "options": [
+     {
+      "text": "That the people are scattered through many parts of the land",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "That the people have laws which are not like other laws",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "That he is angry because one man would not bow to him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "That he is ready to pay silver into the king’s treasury",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bow",
+       "anger",
+       "certain"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "would",
+       "fury",
+       "certain"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bow",
+       "Wrath",
+       "certain"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-haman-01-q02",
+    "passage": "w09-haman-01",
+    "type": "C&E",
+    "strands": [
+     "CA6.2",
+     "TF6.4"
+    ],
+    "stem": "Why might Haman say \"a certain people\" and not name the Jews?",
+    "options": [
+     {
+      "text": "So the king will not stop to think about who they are",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "So the king will know exactly which family Haman means",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "So the king will remember to reward Mordecai the Jew",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "So the king will travel to the provinces to meet them",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "certain"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "certain"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "certain"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-haman-01-q03",
+    "passage": "w09-haman-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "CA6.2"
+    ],
+    "stem": "Which part of the report is meant to make the king feel he will gain?",
+    "options": [
+     {
+      "text": "The statement that their laws are different",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "The promise of silver for the king’s treasury",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The claim that the people live all over the land",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "The words about Mordecai refusing to bow down",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "silver"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "silver"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "silver"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w09-esther-01",
+  "title": "Esther Before the King",
+  "genre": "narrative",
+  "scripture": [
+   "Esther 4:1-17",
+   "Esther 5:1-4"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Mordecai put on sackcloth and cried loudly",
+   "F2": "Anyone who went to the king without being called could be put to death",
+   "F3": "The king had not called Esther for thirty days",
+   "F4": "Mordecai asked whether she had become queen for such a time as this",
+   "F5": "Esther asked the people to fast for three days",
+   "F6": "Esther said, \"If I perish, I perish\"",
+   "F7": "The king held out the golden sceptre",
+   "F8": "Esther invited the king and Haman to a banquet"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Mordecai put on rough sackcloth and cried out loud.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "His people were in great danger.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He sent a message to Queen Esther. \"Go to the king. Plead for your people.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "But there was a law.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "If you went to the king without being called, you could die.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Only if he held out his golden sceptre would you live.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The king had not called Esther for thirty days.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Mordecai sent word again.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"Who knows? Maybe you became queen for a time like this.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Esther made up her mind.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "\"Fast for me for three days,\" she said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Then I will go to the king. If I perish, I perish.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "On the third day she put on her royal robes.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "She stood in the court and waited.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "The king saw her. He held out the golden sceptre!",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"What is your request?\" he asked.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "Esther asked him to come to a feast, and to bring Haman.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "When Mordecai learned what had been decided, he tore his clothes, put on sackcloth and wailed in the middle of the city.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Through a messenger he urged Queen Esther to go to the king and plead for her people.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Her reply was troubled.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Anyone who entered the inner court without being called could be put to death, unless the king held out his golden sceptre.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Besides, he had not sent for her in thirty days.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Mordecai did not let the matter rest.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"Who knows,\" he asked, \"if you haven’t come to the kingdom for such a time as this?\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then Esther decided.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "She asked all the Jews in Susa to fast for her for three days, and she and her maids would fast too.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Then I will go in to the king,\" she said, \"which is against the law; and if I perish, I perish.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "On the third day, dressed in her royal clothing, she stood in the court and waited.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "The king saw her, was pleased and stretched out the golden sceptre.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"What would you like, Queen Esther?\" he asked.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "She did not pour out her trouble at once.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Instead, she invited him and Haman to a banquet.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "News of the decree reached Mordecai, and he tore his clothes, covered himself in sackcloth and ashes and went through the city crying bitterly.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "In every province where the order arrived, the Jews mourned, fasted and wept.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "By way of a messenger he begged Esther to go to the king on behalf of her people.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "She hesitated, and not without cause.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "Whoever walked unsummoned into the inner court, man or woman, faced a single law: death, unless the king extended the golden sceptre.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "And thirty days had passed since he last asked for her.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Mordecai’s answer was unflinching.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "If she kept silent, help would come from elsewhere, but she herself would not escape; and who could tell whether she had not been made queen for just such a time as this?",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "It was a hard thing to hear, and it left her no hiding place.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Something in Esther settled.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Let all the Jews in Susa fast for her three days and nights, she said, as she and her maidens would also.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "After that she would go, law or no law: \"and if I perish, I perish.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "On the third day she clothed herself royally and stood in the court, where the king could see her from his throne.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Picture the silence while she waited.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Then out came the golden sceptre.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"What is your request?\" said the king, offering up to half of his kingdom.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "Remarkably, she did not yet name it.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "She merely asked that he and Haman would come to a banquet.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retells Esther 4:1-17 and 5:1-4, World English Bible (public domain).",
+   "The banquet at which Esther names Haman (chapter 7) is kept for Friday, so it is not repeated here.",
+   "Narrator: \"Picture the silence\", \"Something in Esther settled\" and \"She hesitated, and not without cause\" (C).",
+   "The messenger is Hathach (4:5), left unnamed.",
+   "\"It was a hard thing to hear\" (C) is the narrator. The province-wide mourning is 4:3."
+  ],
+  "questions": [
+   {
+    "id": "w09-esther-01-q01",
+    "passage": "w09-esther-01",
+    "type": "C&E",
+    "strands": [
+     "CA6.1",
+     "TF6.1"
+    ],
+    "stem": "How does the writer show that Esther is brave?",
+    "options": [
+     {
+      "text": "By saying that the king had often sent for her lately",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "By showing that she had nothing at all to be afraid of",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "By telling how she wore fine robes on the third day",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "By showing the danger first and then showing her go",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "die",
+       "perish"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "death",
+       "perish"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "death",
+       "perish"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-esther-01-q02",
+    "passage": "w09-esther-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "V5.1"
+    ],
+    "stem": "What does Esther mean by \"if I perish, I perish\"?",
+    "options": [
+     {
+      "text": "She will not go unless she is sure to be safe",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "She will go even though it may cost her life",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "She is so hungry from fasting that she feels weak",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "She thinks that the king has already forgiven her",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "die",
+       "perish"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "death",
+       "perish"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "death",
+       "perish"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-esther-01-q03",
+    "passage": "w09-esther-01",
+    "type": "C&E",
+    "strands": [
+     "CA6.2",
+     "CA6.1"
+    ],
+    "stem": "Haman’s report never gives the people a face. How is this story different?",
+    "options": [
+     {
+      "text": "It lets us see real people who grieve and are in danger",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "It gives more exact figures about silver in the treasury",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It shows that the people did not follow any laws at all",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It hides who is in danger so that no one will be upset",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cried",
+       "danger"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wailed",
+       "people"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crying",
+       "people"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

@@ -65,8 +65,8 @@ function week(n) {
   <div class="stories">${W.stories.map(([k, name, alt]) => `<figure><img src="${scenes[k]}" width="800" height="1200" alt="${alt}"><figcaption>${name}</figcaption></figure>`).join('')}</div>
   <h2 class="sec">This week’s lessons</h2>
   <ol class="days">${W.days.map(([d, w, t]) => `<li><a href="#/lesson/${n}/${d}"><b>${w}</b>${t}</a></li>`).join('')}
-    <li><a class="quiz" href="#/quiz/${n}"><b>Quiz ${n}</b>Run the Friday quiz</a></li></ol>
-  <p class="actions"><a class="go" href="#/print/${n}">Print the week’s readings</a> <a class="go" href="#/plan/${n}">Lesson plans and teacher guides</a> <a class="go" href="#/results/${n}">Quiz results</a> <a class="go" href="#/map">Curriculum map</a> <a href="#/">Back to all weeks</a></p>`;
+    ${W.quiz === false ? '' : `<li><a class="quiz" href="#/quiz/${n}"><b>Quiz ${n}</b>Run the Friday quiz</a></li>`}</ol>
+  <p class="actions"><a class="go" href="#/print/${n}">Print the week’s readings</a> <a class="go" href="#/plan/${n}">Lesson plans and teacher guides</a> ${W.quiz === false ? '' : `<a class="go" href="#/results/${n}">Quiz results</a>`} <a class="go" href="#/map">Curriculum map</a> <a href="#/">Back to all weeks</a></p>`;
 }
 
 let leave;

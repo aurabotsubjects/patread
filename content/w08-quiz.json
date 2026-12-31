@@ -1,0 +1,3286 @@
+[
+ {
+  "id": "w08-quiz-jonah",
+  "title": "Opinion: Jonah Should Not Have Run",
+  "genre": "opinion",
+  "scripture": [
+   "Jonah 1:1-3"
+  ],
+  "headings": null,
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The Lord’s word came to Jonah son of Amittai",
+   "F2": "God told him to go to Nineveh, a great city, and preach against it",
+   "F3": "The reason was that its wickedness had come up before God",
+   "F4": "Jonah got up to run away to Tarshish, away from the presence of the Lord",
+   "F5": "He went down to Joppa and found a ship going to Tarshish",
+   "F6": "He paid the fare and went down into the ship"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "This is what I think. You may think something else.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "God spoke to a man called Jonah.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He told him to go to the great city of Nineveh and preach against it.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The people there were doing very wicked things.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "But Jonah got up and ran the other way.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "He wanted to get to Tarshish, away from the Lord.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He went down to Joppa and found a ship.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He paid his fare and got on board.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "I think Jonah was wrong to run.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Maybe the job looked scary.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "I would have been scared too!",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "But being scared is not a good reason to run away from what is right.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Also, the people of Nineveh needed to hear the message.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "If no one told them, how could they change?",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "And can anyone really get away from God?",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "I do not think so.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "Jonah paid money for a trip that could not take him where he wanted to go.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "It is better to say, \"I am afraid, please help me,\" than to sail off.",
+      "facts": []
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "This is an opinion piece, so weigh the reasons and decide for yourself.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "The word of the Lord came to Jonah, son of Amittai.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Arise,\" he was told, \"go to Nineveh, that great city, and preach against it,\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "for its wickedness had come up before God.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Jonah did arise.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Unfortunately, he set off to flee to Tarshish, away from the presence of the Lord.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He went down to Joppa, found a ship bound for that place,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "paid the fare and climbed down into it.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "In my opinion, this was a serious mistake.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "You might reply that Nineveh sounded dangerous, and that any sensible person would keep away.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "I understand the worry.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "However, a message is most needed exactly where things are going badly.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "How else would those people ever hear it?",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "You might also say that Jonah had a right to choose for himself.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "He did choose.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "But a choice can be free and still be foolish.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Think about the money. Jonah paid a fare to escape from someone who cannot be escaped, or so I believe.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "What a waste!",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "Surely it would have been wiser to stay and say, \"I don't want to go. Will you help me?\"",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "Honesty is braver than hiding.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "What follows is one writer's opinion, not part of the Bible, and reasonable readers may weigh it differently.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "It began with a call. The word of the Lord came to Jonah, son of Amittai,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "bidding him arise, go to the great city of Nineveh and preach against it,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "because its wickedness had come up before God.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "There is the whole of the task, and nobody could call it a pleasant one.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Jonah rose at once, which sounds promising until we learn which way he was heading: he meant to flee to Tarshish, out of the presence of the Lord.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Down he went to Joppa, where he found a ship going that way,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "and down again into the vessel, having paid his fare.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "I maintain that he was badly mistaken, though not for the reason people usually give.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "It is easy to call him a coward and leave it there.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Yet which of us would stroll cheerfully into a mighty city to tell it that it was wicked?",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Fear is no crime.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Many brave deeds, I suspect, have been done by people whose knees were shaking.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "His error, to my mind, was that he carried his fear away instead of bringing it into the open.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "A person may argue, plead or confess that he is terrified, and still remain within reach of help.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "He may even be refused what he asks, and yet he has stayed to hear the answer.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "One who buys a ticket in the opposite direction has made up his mind without a word.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "Meanwhile a whole city was left unwarned.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Is that not the heaviest point against him?",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "His choice did not touch Jonah alone; it touched everyone who was waiting, without knowing it, for someone to come.",
+      "facts": []
+     },
+     {
+      "id": "s21",
+      "text": "You may see it otherwise, and if so, I should like to hear your reasons.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Opinion piece written for the quiz. The judgements are the writer’s, and the first line says so.",
+   "Events: Jonah 1:1-3 only. Speech follows the World English Bible closely or in plain words.",
+   "The text does not say why Jonah ran; fear is raised only as the writer’s “maybe” or supposition. Jonah 4:2 gives his own reason later, which this piece does not discuss. Please note this for students who know the story.",
+   "“Without a word” reflects that 1:1-3 records no reply from Jonah."
+  ],
+  "questions": [
+   {
+    "id": "w08-quiz-jonah-q01",
+    "passage": "w08-quiz-jonah",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does the word “flee” or “run” mean here?",
+    "options": [
+     {
+      "text": "To stay behind",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "To get away",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To go fishing",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "To obey quickly",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "away from"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "away from",
+       "set off"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heading"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-jonah-q02",
+    "passage": "w08-quiz-jonah",
+    "type": "I&I",
+    "strands": [
+     "CA5.1",
+     "CS6.3"
+    ],
+    "stem": "What is the writer’s main point?",
+    "options": [
+     {
+      "text": "Jonah was wrong to run from his task",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Jonah was right to choose his own way",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Ships to Tarshish cost a lot of money",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Nineveh was too dangerous to visit",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wrong"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "mistake"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "mistake",
+       "mistaken",
+       "error"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-jonah-q03",
+    "passage": "w08-quiz-jonah",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "Why does the writer put questions to the reader?",
+    "options": [
+     {
+      "text": "To record what Jonah asked the sailors",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To show the writer has no opinion at all",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "To ask the reader for facts about ships",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To get the reader thinking and agreeing",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-jonah-q04",
+    "passage": "w08-quiz-jonah",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "Why does the writer admit that the task might frighten anyone?",
+    "options": [
+     {
+      "text": "To warn readers never to visit Nineveh",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To change the subject to something else",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To agree that Jonah did the right thing",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To seem fair before arguing against Jonah",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "scared"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worry",
+       "However"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Fear"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-jonah-q05",
+    "passage": "w08-quiz-jonah",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "IC6.3"
+    ],
+    "stem": "What would the writer most likely tell a friend facing a hard job?",
+    "options": [
+     {
+      "text": "Find a way to get as far off as you can",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Pay somebody to take you on a long journey",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "Pretend that you never heard about the job",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Say that you are afraid and ask for help",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "help"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "help",
+       "Honesty"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "help",
+       "confess"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w08-quiz-thanks",
+  "title": "Go Back and Say Thank You",
+  "genre": "persuasive",
+  "scripture": [
+   "Luke 17:11-19"
+  ],
+  "headings": null,
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "On the way to Jerusalem, ten men with leprosy met Jesus and stood at a distance",
+   "F2": "They called out, “Jesus, Master, have mercy on us!”",
+   "F3": "He told them to go and show themselves to the priests",
+   "F4": "As they went, they were cleansed",
+   "F5": "One turned back, praising God loudly, and fell at Jesus’ feet to thank him",
+   "F6": "That man was a Samaritan",
+   "F7": "Jesus asked where the other nine were"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Have you said thank you today?",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Read this story, and then do it!",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Jesus was going to Jerusalem.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Ten men with a bad skin disease, called leprosy, saw him.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "They stood far away.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Jesus, Master, have mercy on us!\" they shouted.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Go and show yourselves to the priests,\" said Jesus.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "As they went, they were cleansed.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Their sick skin was clean again.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "How happy they must have been!",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "But only one man turned back.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He praised God loudly.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "He fell at Jesus’ feet and thanked him.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He was a Samaritan, someone many people looked down on.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "\"Were there not ten?\" asked Jesus. \"Where are the other nine?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Maybe the nine were busy or excited. We do not know.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "But do not be like them!",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "But a thank you takes only a moment.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "So go on. Think of someone who helped you.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "Go back and tell them.",
+      "facts": []
+     },
+     {
+      "id": "s21",
+      "text": "You will be glad you did, and so will they.",
+      "facts": []
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "When did you last go out of your way to thank somebody?",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "If you have to think hard, this is for you.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "On the road to Jerusalem, ten men with leprosy came to meet Jesus, keeping their distance as such sufferers had to.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"Jesus, Master, have mercy on us!\" they called.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He told them to go and show themselves to the priests.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "And as they went, they were cleansed.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Imagine the joy!",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Yet only one of the ten turned around.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Praising God at the top of his voice, he fell on his face at Jesus' feet and gave him thanks.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "And he was a Samaritan, a foreigner from whom many would have expected very little.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Jesus asked, \"Weren't ten cleansed? But where are the nine?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Do not be one of the nine.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Perhaps they were hurrying to their families. That is easy to understand.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Still, a gift this great deserved a moment.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "So here is your challenge. Today, pick one person: a parent, a teacher, a friend.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Walk back, look them in the eye and say what you are grateful for.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "It costs nothing, and it may mean the world.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "We are all quick to ask and slow to come back.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Before you protest that you are an exception, consider ten men on a road.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "Their story is short, but it has a way of catching us out.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "As Jesus travelled towards Jerusalem, ten lepers came out to meet him, though they stood at a distance, cut off by their disease from ordinary company.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Lifting their voices, they cried, \"Jesus, Master, have mercy on us!\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "His reply was brief: they were to go and show themselves to the priests.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Off they went, and on the way they were cleansed of their disease.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Picture the first man to notice, staring at his own hands, and then the shouting that must have followed.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "What would you have done next?",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "One of them wheeled round, glorifying God in a loud voice, flung himself at the feet of Jesus and thanked him.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "This man, the story pointedly adds, was a Samaritan.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He was the one from whom a crowd might have expected the least.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"Weren't the ten cleansed?\" said Jesus. \"But where are the nine?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "It is a question that still stings.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "I doubt whether the nine were wicked. More likely they were overjoyed, and in a hurry to get their old lives back.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "That is precisely the danger: the happier we are with a gift, the faster we may forget the giver.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "We rarely decide to be ungrateful.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "We simply mean to say thank you later, and later has a habit of never arriving.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "Do not let it happen to you.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "Think of someone whose help you have been enjoying without a word, and go back to them today.",
+      "facts": []
+     },
+     {
+      "id": "s21",
+      "text": "Gratitude kept to yourself does them no good at all.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Persuasive piece written for the quiz. The advice to the reader is the writer’s, not Scripture.",
+   "Events and speech: Luke 17:11-19, World English Bible closely or in plain words. Jesus’ closing words to the man (17:19) are left out.",
+   "Added or hedged: “Imagine the joy”, “Perhaps they were hurrying to their families”, “More likely … in a hurry to get their old lives back”. The text does not say why the nine did not return.",
+   "Background: that lepers had to keep apart (compare Leviticus 13:46) and that Samaritans were often looked down on (compare John 4:9) comes from outside this passage."
+  ],
+  "questions": [
+   {
+    "id": "w08-quiz-thanks-q01",
+    "passage": "w08-quiz-thanks",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where did Jesus tell the ten men to go?",
+    "options": [
+     {
+      "text": "To the priests",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "To Jerusalem",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "To Samaria",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "To the river",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "priests"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "priests"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "priests"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-thanks-q02",
+    "passage": "w08-quiz-thanks",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does it mean that the men were “cleansed”?",
+    "options": [
+     {
+      "text": "They were healed of the disease",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "They washed their dusty clothes",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "They were given brand new sandals",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They were sent far away again",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "skin",
+       "clean"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leprosy",
+       "clean"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "disease",
+       "clean"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-thanks-q03",
+    "passage": "w08-quiz-thanks",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What is the writer’s main message to the reader?",
+    "options": [
+     {
+      "text": "Take the time to thank those who help you",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Ask for help loudly so that someone hears you",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "Keep a long way off from people who are ill",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Visit a priest whenever you are feeling unwell",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thank"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grateful"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Gratitude"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-thanks-q04",
+    "passage": "w08-quiz-thanks",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "TF6.2"
+    ],
+    "stem": "Why does the writer begin by talking to “you”?",
+    "options": [
+     {
+      "text": "To make the reader think about their own life",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "To name one of the ten men in the story",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To show the story happened to the reader",
+      "trap": "too-extreme",
+      "key": "C"
+     },
+     {
+      "text": "To explain what a Samaritan was called",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "you"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "you"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "you",
+       "We"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-thanks-q05",
+    "passage": "w08-quiz-thanks",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "Why does the writer mention what the nine might have been doing?",
+    "options": [
+     {
+      "text": "To tell us which road each of the men went down",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To show how easy it is to forget to say thanks",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To argue that the one man should have stayed away",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To prove that the nine men were very wicked",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "busy",
+       "excited"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurrying",
+       "hurry"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurry",
+       "forget"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w08-quiz-joshua",
+  "title": "Joshua’s Challenge",
+  "genre": "persuasive",
+  "scripture": [
+   "Joshua 24:1",
+   "Joshua 24:13-27"
+  ],
+  "headings": null,
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Joshua gathered all the tribes of Israel at Shechem",
+   "F2": "He reminded them that God had given them land they had not worked for, cities they had not built and fruit they had not planted",
+   "F3": "He told them to serve the Lord sincerely and put away other gods",
+   "F4": "He told them to choose that day whom they would serve",
+   "F5": "He said, “As for me and my house, we will serve the Lord”",
+   "F6": "The people said they would serve the Lord, who had brought them out of Egypt",
+   "F7": "Joshua warned them that this was not an easy promise to keep",
+   "F8": "They said they were witnesses to their own choice",
+   "F9": "Joshua set up a large stone under an oak as a witness"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Joshua was now old.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He called all the tribes of Israel together at a place called Shechem.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "He told them what God had said.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "\"I gave you land you did not work for, and cities you did not build.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "You eat from vines and olive trees you did not plant.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Then Joshua said, \"So serve the Lord truly.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Put away other gods.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Choose today who you will serve.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "But as for me and my house, we will serve the Lord.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The people answered, \"We will serve the Lord too!",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "He brought us out of Egypt.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Joshua did not cheer.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "\"It will not be easy,\" he warned them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "\"No,\" they said. \"We will serve the Lord.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "\"Then you are witnesses,\" said Joshua.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "\"We are witnesses,\" they said.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Joshua put up a big stone under an oak tree.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "It would help them remember their promise.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Joshua was old, and he had one more thing to say.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He gathered all the tribes of Israel at Shechem.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "First he gave them God's own reminder: \"I gave you a land on which you had not laboured, and cities which you didn't build.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "You eat of vineyards and olive groves which you didn't plant.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Now therefore,\" said Joshua, \"serve the Lord in sincerity and truth, and put away the other gods.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Choose today whom you will serve.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "But as for me and my house, we will serve the Lord.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The people replied at once.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Their answer was loud and sure.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "They would never forsake the Lord, they said, for it was he who had brought them out of slavery in Egypt.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "You might expect Joshua to be delighted.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Instead he warned them, \"You can't serve the Lord lightly, for he is a holy God.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"No,\" they insisted, \"but we will serve the Lord.\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "\"You are witnesses against yourselves,\" said Joshua, and they agreed: \"We are witnesses.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Then he took a great stone and set it up under an oak, so that no one could later pretend that the promise had never been made.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Leaders who want people to follow them usually make the path sound easy.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Joshua, gathering all the tribes of Israel at Shechem near the end of his life, did something far more daring.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He had led these people for many years, and he knew how easily good intentions fade.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "He began with what they had been given, speaking the words of God: a land on which they had not laboured, cities they had not built,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "vineyards and olive groves they had never planted.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "It is worth pausing there, for people who live among gifts can soon come to think they earned them all.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Only then did he make his appeal: \"Serve the Lord in sincerity and in truth, and put away the gods which your fathers served.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Choose today whom you will serve,\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "and, without waiting to see which way the crowd would lean, he declared, \"but as for me and my house, we will serve the Lord.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The response was swift. Far be it from us, said the people, to forsake the one who brought us up out of Egypt, out of the house of bondage.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "A speaker eager for applause would have stopped there.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Joshua did the opposite, telling them bluntly that they were not able to do it, for the Lord was a holy God.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Imagine the silence that might have followed, and the faces of those who had spoken so quickly.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Stung, perhaps, they would not be put off, and they consented to stand as witnesses against themselves.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Last of all, under an oak, he raised a great stone, a silent hearer of all that had been promised, which would still be standing when the excitement had worn away.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Words are soon forgotten, but a person walking past that stone might remember, and be made to think again.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retelling of Joshua 24:1 and 24:13-27. Speech follows the World English Bible closely or in plain words. Verses 2-12 are left out, apart from verse 13, which is part of God’s speech.",
+   "Narrator: “Joshua was old, and he had one more thing to say”, “You might expect…”, “Leaders who want people to follow them…”, “A speaker eager for applause…” are comments.",
+   "Hedged: “Stung, perhaps”. “So that no one could later pretend” and “when the excitement had worn away” are readings of 24:27.",
+   "Background: Joshua’s age is from Joshua 23:1-2 and 24:29.",
+   "Translation point: 24:19 (“You can’t serve Yahweh”) is summed up as a warning in A and B."
+  ],
+  "questions": [
+   {
+    "id": "w08-quiz-joshua-q01",
+    "passage": "w08-quiz-joshua",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does it mean that Joshua told them to choose?",
+    "options": [
+     {
+      "text": "They must select a field to farm",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "They must pick a new leader",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They must decide whom to serve",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "They must find a stone to lift",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "serve"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "serve"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "serve"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-joshua-q02",
+    "passage": "w08-quiz-joshua",
+    "type": "LI",
+    "strands": [
+     "V6.1",
+     "V5.1"
+    ],
+    "stem": "What does it tell us that the land was one they had not worked for?",
+    "options": [
+     {
+      "text": "It was poor farming land",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They had paid a high price",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "It still belonged to Egypt",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "It was a gift to them",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gave",
+       "did not work"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "gave",
+       "not laboured"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "given",
+       "not laboured",
+       "not built"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-joshua-q03",
+    "passage": "w08-quiz-joshua",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why might Joshua have warned them that serving would not be easy?",
+    "options": [
+     {
+      "text": "So that they would go back to live in Egypt",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Because he did not want to serve the Lord himself",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "So that they would think hard before promising",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Because the stone was too heavy for them to move",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "warned",
+       "easy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "warned",
+       "lightly",
+       "holy"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "holy",
+       "able"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-joshua-q04",
+    "passage": "w08-quiz-joshua",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What can we tell about Joshua from this text?",
+    "options": [
+     {
+      "text": "He waited to see what the crowd would do",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He led by stating his own choice openly",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He cared more for olive trees than people",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to make the promise seem small",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as for me",
+       "me and my house"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as for me",
+       "me and my house"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "as for me",
+       "me and my house"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-joshua-q05",
+    "passage": "w08-quiz-joshua",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "CS6.2"
+    ],
+    "stem": "Why did Joshua set up the stone?",
+    "options": [
+     {
+      "text": "To mark the spot where a battle had been won",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To remind the people of what they had promised",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To give the people somewhere to rest in the shade",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To show visitors where the town of Shechem began",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "remember",
+       "promise",
+       "witnesses"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "promise",
+       "witnesses"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "promise",
+       "promised",
+       "witnesses"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w08-quiz-solomon",
+  "title": "Solomon’s Great Wisdom",
+  "genre": "report",
+  "scripture": [
+   "1 Kings 4:29-34"
+  ],
+  "headings": null,
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "God gave Solomon very great wisdom and understanding, like the sand on the seashore",
+   "F2": "His wisdom was greater than that of the people of the east and of Egypt",
+   "F3": "He was wiser than other famous wise men",
+   "F4": "His fame spread to the nations all around",
+   "F5": "He spoke three thousand proverbs and his songs numbered one thousand and five",
+   "F6": "He spoke about trees and plants, from the cedar to the hyssop",
+   "F7": "He also spoke about animals, birds, creeping things and fish",
+   "F8": "People of all nations came to hear his wisdom, sent by kings"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Solomon was a king of Israel.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "God gave him great wisdom and understanding.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "It was as wide as the sand on the seashore.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The people of the east were known for being wise. So was Egypt.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "But Solomon was wiser.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "He was wiser than all other men, even famous ones like Ethan and Heman.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "News about him spread to the nations all around.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Solomon made many wise sayings, called proverbs.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "He spoke three thousand of them!",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "He also had one thousand and five songs.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "He could talk about nature too.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He spoke about trees, from the tall cedar to the small hyssop that grows out of a wall.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "He spoke about animals, birds, creeping things and fish.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "So people came from all nations to hear him.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Kings who had heard of his wisdom sent them.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "This report gathers what one passage of the Bible records about the wisdom of King Solomon.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "It tells us where his wisdom came from, how great it was, what he did with it and who came to hear it.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "It was a gift. God gave Solomon abundant wisdom and understanding, as vast as the sand on the seashore.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "It was unmatched. His wisdom was greater than that of all the people of the east and all the wisdom of Egypt.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He was wiser than all men, including Ethan, Heman, Calcol and Darda, who must have been well known for their cleverness.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "As a result, his fame reached the nations all around.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "It was productive. He spoke three thousand proverbs, which are short sayings that teach something true, and his songs numbered one thousand and five.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "It was wide-ranging. He spoke about plants, from the mighty cedar of Lebanon to the little hyssop that sprouts from a wall.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He also spoke about animals, birds, creeping things and fish.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Finally, it drew visitors from far away. People of all nations came to hear him, sent by kings who had heard about his wisdom.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some rulers are remembered for their armies and some for their buildings.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "This short report, drawn from the first book of Kings, concerns a different sort of greatness.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "It is brief, yet it manages to tell us where this greatness came from, how large it was, what it produced and how far its fame travelled.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Its source is stated first: Solomon's wisdom was something God gave him, and with it an understanding so large that the writer compares it to the sand on the seashore.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Next comes its rank, which the writer shows by comparison. It surpassed the wisdom of all the peoples of the east, and even that of Egypt.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Solomon was wiser than every other man, among them Ethan the Ezrahite, Heman, Calcol and Darda, names which evidently meant something to the first readers.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "To be placed above such people was no small praise, much as we might praise a runner by naming the champions left behind.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Small wonder that his reputation spread through the surrounding nations.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Nor did he keep his cleverness to himself. His proverbs numbered three thousand, and his songs a thousand and five.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "A person who read one proverb each day would need more than eight years to reach the end of them.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "His curiosity, moreover, seems to have had no favourites. He discussed trees, from the towering cedar of Lebanon down to the humble hyssop growing out of a wall,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "and he spoke of beasts, birds, creeping things and fish.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Great things and small things alike, it appears, were worth his attention.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The final detail is perhaps the most telling: from all nations people travelled to hear him, sent by the kings of the earth.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Report: 1 Kings 4:29-34, World English Bible, closely or in plain words.",
+   "Added: the headings-style openings (“It was a gift” and so on) organise the facts. “Solomon was a king of Israel” and the explanation of “proverbs” are background.",
+   "Hedged: “must have been well known”, “evidently meant something to the first readers”, “perhaps the most telling”.",
+   "Narrator: the opening remark (C) about armies and buildings, and “had no favourites”."
+  ],
+  "questions": [
+   {
+    "id": "w08-quiz-solomon-q01",
+    "passage": "w08-quiz-solomon",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "How many songs did Solomon have?",
+    "options": [
+     {
+      "text": "Three thousand",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "One thousand and fifty",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "One thousand and five",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Five thousand",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "songs",
+       "thousand"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "songs",
+       "thousand"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "songs",
+       "thousand"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-solomon-q02",
+    "passage": "w08-quiz-solomon",
+    "type": "LI",
+    "strands": [
+     "V6.1",
+     "V5.1"
+    ],
+    "stem": "What does it mean that Solomon’s wisdom was greater than Egypt’s?",
+    "options": [
+     {
+      "text": "He was wiser than the wise there",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He had lived in Egypt for years",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He ruled over the land of Egypt",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He owned more sand than Egypt had",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wiser"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "greater"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "surpassed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-solomon-q03",
+    "passage": "w08-quiz-solomon",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What can we work out about Ethan and Heman?",
+    "options": [
+     {
+      "text": "They were Solomon’s own sons",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They were famous for being wise",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They wrote down all his songs",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "They were kings who came to visit",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wiser",
+       "famous"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wiser",
+       "cleverness"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wiser",
+       "meant"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-solomon-q04",
+    "passage": "w08-quiz-solomon",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "TF6.2"
+    ],
+    "stem": "Why does the writer give numbers for the proverbs and songs?",
+    "options": [
+     {
+      "text": "To prove that he was good at counting",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To list which song was the most loved",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To show just how much Solomon created",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To help the reader sing all the songs",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thousand"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thousand"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thousand"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-quiz-solomon-q05",
+    "passage": "w08-quiz-solomon",
+    "type": "I&I",
+    "strands": [
+     "CS6.2",
+     "CS6.3"
+    ],
+    "stem": "What is the main idea of this report?",
+    "options": [
+     {
+      "text": "Solomon’s wisdom was great, wide and well known",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Kings liked to send their people on long journeys",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "Egypt had no wise people living in it at all",
+      "trap": "too-extreme",
+      "key": "C"
+     },
+     {
+      "text": "Solomon spent most of his time studying fish",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wisdom"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wisdom"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wisdom"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,892 @@
+[
+ {
+  "id": "w08-nehemiah-01",
+  "title": "Opinion: Nehemiah Was Right to Build with Trowel and Sword",
+  "genre": "opinion",
+  "scripture": [
+   "Nehemiah 4:7-23"
+  ],
+  "headings": null,
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Enemies were very angry that the wall was being repaired and planned to fight",
+   "F2": "Nehemiah and the people prayed and set a watch day and night",
+   "F3": "The workers grew tired and there was much rubble",
+   "F4": "Nehemiah set guards at the low and open places, in family groups with weapons",
+   "F5": "Half worked while half held weapons, and builders wore swords",
+   "F6": "A trumpeter stayed by Nehemiah, and the people were to rally to the sound",
+   "F7": "Nehemiah told the people not to be afraid and said God would fight for them",
+   "F8": "The work on the wall went on"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "This is an opinion. It is what one writer thinks.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "I think Nehemiah was right.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Nehemiah was leading the people as they built the wall of Jerusalem.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Their enemies were very angry and planned to fight them.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Some people might say, \"Stop building and just fight!\"",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "But then the wall would never be finished.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Others might say, \"Just build and do not worry.\"",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "That would not be safe.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Nehemiah did two things.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "First, the people prayed and set guards.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "He put families with swords and spears at the low places.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then half of the men worked and half held weapons.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Each builder wore a sword.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "A man with a trumpet stayed beside Nehemiah.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "If it blew, everyone would run to help.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "The people were tired, and there was a lot of rubble.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "But Nehemiah told them, \"Do not be afraid. Remember the Lord.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "The work went on.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "That is why I believe his plan was a wise one.",
+      "facts": []
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "This is an opinion piece. It tells you what one writer thinks, and you are free to disagree.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "In my view, Nehemiah made exactly the right choice on the wall of Jerusalem.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "His enemies were furious that the gaps were being filled, and they plotted to come and fight.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Meanwhile the builders were worn out, and there was still a great deal of rubble.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Some would say he should have put down the tools and marched out to battle.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "I disagree, because a wall that is never finished protects nobody.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Others might say he should have trusted God and simply carried on building.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Yet Nehemiah did trust God: the people prayed, and they also set a watch day and night.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Surely that is the sensible way.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "He placed families with swords, spears and bows at the lowest and most open places.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "After that, half of his servants worked while the other half held the weapons, and every builder wore a sword at his side.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Best of all, he kept a trumpeter beside him, so that a scattered people could rush together wherever danger came.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Who could ask for more from a leader?",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "He also gave them courage, telling them that God would fight for them.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "And the work went on.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "What follows is an opinion, not Scripture: one writer's judgement about a hard decision, which you are welcome to challenge.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "I am convinced that when Nehemiah chose both the trowel and the sword, he chose rightly.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "I shall give my reasons, and then you must judge whether they are strong enough.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Consider what he faced. His enemies, enraged that the broken places in the wall of Jerusalem were being filled, conspired to attack and throw the city into confusion.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "His own people, carrying heavy loads through heaps of rubble, felt their strength fading.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "It is tempting to say that a bold leader would have abandoned the building and met the enemy head on.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "I cannot agree, for every day spent away from the wall was a day on which the city stood open.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Equally, someone might argue that a man who prayed had no need of spears.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Nehemiah evidently thought otherwise, because in the same breath, so to speak, the people prayed to their God and set a watch against their enemies day and night.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Faith and good sense, it seems to me, are not rivals.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "He stationed families with their swords, spears and bows wherever the defences were weakest,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "and from then on half of his servants laboured while half stood armed, and each builder worked with a sword at his side.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Most cleverly of all, he kept a trumpeter close beside him, so that workers spread far apart along the wall could gather in a moment at the point of danger.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "A lesser leader might have left them to their fears.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Nehemiah told them not to be afraid, and assured them that God would fight for them.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The result speaks for itself: the work continued.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Opinion piece written for this lesson. Every judgement (“right”, “wise”, “sensible”, “most cleverly”) is the writer’s own, not Scripture, and the title and first line say so.",
+   "The other views (“Stop building and just fight”, “Just build”) are imagined to be answered. No one in the text proposes them.",
+   "Events: Nehemiah 4:7-23. Speech in A and B follows the World English Bible closely or in plain words.",
+   "Added: “a wall that is never finished protects nobody” and “the city stood open” are the writer’s reasoning.",
+   "Nehemiah 4:15 says God brought the enemies’ plan to nothing; this piece does not discuss that verse."
+  ],
+  "questions": [
+   {
+    "id": "w08-nehemiah-01-q01",
+    "passage": "w08-nehemiah-01",
+    "type": "LI",
+    "strands": [
+     "CA5.1",
+     "CS5.1"
+    ],
+    "stem": "What is the writer’s opinion about Nehemiah?",
+    "options": [
+     {
+      "text": "His plan of working and guarding was right",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He should have built without setting any guards",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He should have stopped building to go and fight",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He was wrong to let a trumpeter stand by him",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "right",
+       "wise"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "right"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "right",
+       "rightly"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-nehemiah-01-q02",
+    "passage": "w08-nehemiah-01",
+    "type": "I&I",
+    "strands": [
+     "CA5.1",
+     "CS6.3"
+    ],
+    "stem": "Which of these is an opinion, not a fact from the story?",
+    "options": [
+     {
+      "text": "A trumpeter stayed near Nehemiah",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Nehemiah chose the best way to lead",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Half of the servants held weapons",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "The enemies were angry about the wall",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "right",
+       "sensible"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "right",
+       "convinced",
+       "cleverly"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-nehemiah-01-q03",
+    "passage": "w08-nehemiah-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why does the writer think stopping to fight would be a mistake?",
+    "options": [
+     {
+      "text": "The wall would be left unfinished",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "The trumpet would not be heard",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "The enemies had gone back home",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The people did not own any swords",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "work",
+       "builder"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "work",
+       "builder"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "work",
+       "builder"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-nehemiah-01-q04",
+    "passage": "w08-nehemiah-01",
+    "type": "I&I",
+    "strands": [
+     "CA5.1",
+     "IC6.3"
+    ],
+    "stem": "How does the writer present Nehemiah?",
+    "options": [
+     {
+      "text": "As a proud man who likes to give orders",
+      "trap": "wrong-tone",
+      "key": "A"
+     },
+     {
+      "text": "As a builder who forgets about his enemies",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "As a fearful man who hides from danger",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "As a careful leader who plans well",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wise"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sensible",
+       "Best"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cleverly"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-nehemiah-01-q05",
+    "passage": "w08-nehemiah-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "Why does the writer mention what “some” or “someone” might say?",
+    "options": [
+     {
+      "text": "To prove that the enemies were right all along",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "To answer another view and make their own stronger",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To tell the reader what Nehemiah really said aloud",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "To show that they cannot make up their own mind",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "might"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "might",
+       "would say",
+       "disagree"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "might",
+       "tempting",
+       "argue"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

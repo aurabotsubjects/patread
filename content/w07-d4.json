@@ -1,0 +1,908 @@
+[
+ {
+  "id": "w07-chariots-01",
+  "title": "The Chariots of Fire",
+  "genre": "narrative",
+  "scripture": [
+   "2 Kings 6:15-23"
+  ],
+  "headings": null,
+  "week": 7,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Elisha’s servant saw an army around the city and asked what they should do",
+   "F2": "Elisha told him not to be afraid, because those with them were more",
+   "F3": "Elisha prayed, and the servant saw the mountain full of horses and chariots of fire",
+   "F4": "As the army came down, Elisha prayed and the Lord struck them with blindness",
+   "F5": "Elisha led the soldiers into Samaria",
+   "F6": "The Lord opened their eyes and they found themselves in the middle of Samaria",
+   "F7": "The king of Israel asked if he should strike them, and Elisha said to give them bread and water",
+   "F8": "The king made a great feast and sent them home, and the raids on Israel stopped"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Elisha’s servant looked out and saw an army all around the city.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"Oh, my master! What shall we do?\" he cried.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"Do not be afraid,\" said Elisha. \"There are more with us than with them.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Elisha prayed.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Then the servant saw the mountain full of horses and chariots of fire!",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The enemy army came down.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Elisha prayed again, and the Lord made the soldiers blind.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Follow me,\" said Elisha.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "He led them into the city of Samaria, where the king of Israel lived.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Lord, open their eyes,\" said Elisha.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Now they could see. They were in the middle of Samaria!",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The king said, \"Shall I strike them? Shall I strike them?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"No,\" said Elisha. \"Give them bread and water. Then let them go home.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "So the king made a big feast for them.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "They ate and drank, and he sent them away.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "After that, the raiders stopped coming into Israel.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The army of Aram had come by night, and when Elisha’s servant went out early he saw horses and chariots all around the city.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "\"Alas, my master!\" he cried. \"What shall we do?\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"Don’t be afraid,\" said Elisha, \"for those who are with us are more than those who are with them.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Then he prayed, and the Lord opened the young man’s eyes, and he saw the mountain full of horses and chariots of fire around Elisha.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "As the enemy came down towards him, Elisha prayed again, asking the Lord to strike them with blindness, and the Lord did so.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Then the man they had come to capture went out to them.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"This is not the way,\" he said. \"Follow me, and I will bring you to the man you are looking for.\"",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "And he led them to Samaria, the city of Israel’s king.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "When they were inside, Elisha asked the Lord to open their eyes.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The Lord did, and there they were, in the very middle of Samaria, with nowhere to run.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The king of Israel could hardly contain himself.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "\"My father, shall I strike them? Shall I strike them?\" he asked.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"You shall not strike them,\" said Elisha. \"Set bread and water before them, that they may eat and drink, and go to their master.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "So instead of a battle there was a great feast.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "When the soldiers had eaten and drunk, the king sent them home, and the raiding bands from Aram stopped coming into the land of Israel.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It is one thing to be rescued from your enemies, and quite another to decide what to do with them when they are in your hands.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "At dawn the servant of the man of God saw the city ringed with horses and chariots, and he cried out, \"Alas, my master! What shall we do?\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Elisha told him not to be afraid, for those who were with them were more than those who were against them.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He prayed, and the young man’s eyes were opened to see what had been hidden from him: the mountain was full of horses and chariots of fire round about Elisha.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then the army began to come down.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Elisha did not call upon the fiery host to charge.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "He prayed a second time, and the Lord struck the soldiers with blindness.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "There is something almost comical in what followed, for the very man they had come to seize offered to guide them.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "He would bring them, he said, to the one they were seeking, and he led them all the way to Samaria, the capital city of Israel.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Lord,\" said Elisha, \"open these men’s eyes, that they may see.\"",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "And they saw, with a shock we can only imagine, that they were standing in the middle of their enemy’s city.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The king of Israel was eager.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"My father, shall I strike them? Shall I strike them?\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "But Elisha would not allow it.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Would the king, he asked, kill prisoners he had taken in battle?",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Let them have bread and water, and let them go back to their master.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "So the king prepared a great feast, and when they had eaten and drunk he sent them away.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "And the bands of Aram raided the land of Israel no longer, so that one meal brought about what a slaughter might never have done.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: 2 Kings 6:15-23, following on from Monday’s story. Verses 15-17 are retold again so this text can be read on its own.",
+   "Narrator: the opening remark, “almost comical”, “with a shock we can only imagine” and “Elisha did not call upon the fiery host to charge” (the text records no such call) are comments.",
+   "Opinion: the final clause of C, “what a slaughter might never have done”.",
+   "Added: “with nowhere to run”, “could hardly contain himself” (from the doubled question in 6:21).",
+   "Translation note: “Would you strike those whom you have taken captive?” (6:22) is read in different ways in different translations.",
+   "“Aram” is called “Syria” in the World English Bible and the King James Version."
+  ],
+  "questions": [
+   {
+    "id": "w07-chariots-01-q01",
+    "passage": "w07-chariots-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did Elisha say should be given to the captured soldiers?",
+    "options": [
+     {
+      "text": "A guide to take them to their master",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Horses and chariots to ride home on",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "New clothes and silver from the king",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Food and water before they went home",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bread",
+       "water"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bread",
+       "water"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bread",
+       "water"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-chariots-01-q02",
+    "passage": "w07-chariots-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does the king’s repeated question show about him?",
+    "options": [
+     {
+      "text": "He was afraid that the soldiers would escape",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was hoping that Elisha would say no",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He had not heard what Elisha had told him",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was eager to attack the trapped men",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "strike"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "strike"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "strike",
+       "eager"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-chariots-01-q03",
+    "passage": "w07-chariots-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "Eyes are opened twice in this story. What is shown each time?",
+    "options": [
+     {
+      "text": "First the enemy camp, then the road going home",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "First the city walls, then the king of Israel",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "First the fiery army, then where the soldiers were",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "First the great feast, then the chariots of fire",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saw",
+       "see"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "eyes",
+       "saw"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "eyes",
+       "saw",
+       "see"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-chariots-01-q04",
+    "passage": "w07-chariots-01",
+    "type": "I&I",
+    "strands": [
+     "IC6.3"
+    ],
+    "stem": "Which theme is best supported by the ending?",
+    "options": [
+     {
+      "text": "Kindness to an enemy can bring peace",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "A trapped enemy should be shown no mercy",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "A good feast is the best part of any victory",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Soldiers should never follow a stranger",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feast",
+       "stopped"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feast",
+       "stopped"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feast",
+       "no longer"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w07-chariots-01-q05",
+    "passage": "w07-chariots-01",
+    "type": "I&I",
+    "strands": [
+     "IC6.3"
+    ],
+    "stem": "Which event best supports the idea that God protected Elisha?",
+    "options": [
+     {
+      "text": "An enemy army came all around the city",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The mountain was full of chariots of fire",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The king asked whether to strike the men",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "The soldiers ate and drank before leaving",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fire",
+       "mountain"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fire",
+       "mountain"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fire",
+       "mountain"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,877 @@
+[
+ {
+  "id": "w09-escapes-01",
+  "title": "Two Nights, Two Prisons",
+  "genre": "recount",
+  "scripture": [
+   "Acts 12:5-17",
+   "Acts 16:23-34"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Peter was asleep, chained between two soldiers",
+   "F2": "Peter’s friends were praying for him",
+   "F3": "An angel led Peter out and the gate opened by itself",
+   "F4": "Paul and Silas were awake, praying and singing",
+   "F5": "An earthquake opened the doors",
+   "F6": "Paul and Silas did not leave, and the jailer believed"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Peter was asleep in prison.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He had two chains and two soldiers beside him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Guards stood by the door.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "His friends were praying for him.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "An angel woke him and said, \"Follow me.\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The iron gate opened by itself.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He thought it was a dream.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Peter walked out into the night.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Soon he was knocking at his friends’ door.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Paul and Silas were wide awake in prison.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "They had been beaten.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Their feet were held in stocks.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "At midnight they prayed and sang.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "An earthquake shook the doors open.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Their chains came loose.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "But they did not run away.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "They stayed, and the jailer came to believe in Jesus.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "On the night of his escape, Peter was sound asleep, chained between two soldiers.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "It was his friends, gathered in a house across the city, who were praying.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "An angel had to wake him and tell him, step by step, what to do.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Peter followed, thinking it was a vision, past the guards and through an iron gate that opened by itself.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "At their house, the girl who answered was so excited that she did not let him in at first.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Once inside, he told his friends what had happened and then left for another place.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Paul and Silas, by contrast, were wide awake at midnight, praying and singing hymns.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "No angel is mentioned.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Nor do the two men seem to be waiting for one.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Instead, an earthquake threw open every door and loosened every chain.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Yet the two men stayed exactly where they could be found.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Because they stayed, their jailer heard their message and believed.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "That same night he washed their wounds and fed them at his own table.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Set these two nights side by side and you will notice how little they resemble each other.",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Peter sleeps.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He is so deeply asleep, between his two soldiers and under his two chains, that an angel must strike him on the side to rouse him.",
+      "facts": [
+       "F1",
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Outside the door, more guards keep watch, and King Herod means to bring him before the people.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "The praying is being done elsewhere, by friends who cannot see him.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He is led out like someone in a dream, past one guard and another, through an iron gate that opens without a hand upon it, and he does not linger.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Rhoda, the servant girl, is so delighted to hear his voice that she leaves him standing at the gate.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Having told his friends what happened, he slips away to another place.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Paul and Silas, on the other hand, are awake, and it is they themselves who pray and sing.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Their backs had been beaten with rods and their feet had been fast in the stocks.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Their deliverance, if that is the word for it, comes as noise and upheaval: the earth quakes, the doors swing wide and the chains fall.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Here is the curious part.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "With the way open before them, they do not take it.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They remain, and the man set to guard them ends the night as a believer.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He washes their wounds, sets food before them and rejoices with all his household.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "One story is about getting out; the other, it might be said, is about staying.",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Text 1 retells Acts 12:5-17 and Text 2 Acts 16:23-34, World English Bible (public domain).",
+   "Narrator and opinion: the comparisons (\"by contrast\", \"little resemble\", \"one story is about getting out\") are the writer’s own.",
+   "Inferred: that the jailer believed because they stayed (B). The text places the one after the other (16:28-34).",
+   "\"No angel is mentioned\" refers to Acts 16:25-34.",
+   "\"Nor do the two men seem to be waiting for one\" (B) is the writer’s reading."
+  ],
+  "questions": [
+   {
+    "id": "w09-escapes-01-q01",
+    "passage": "w09-escapes-01",
+    "type": "C&E",
+    "strands": [
+     "CA6.1"
+    ],
+    "stem": "How is Peter shown differently from Paul and Silas on the night itself?",
+    "options": [
+     {
+      "text": "Peter sings in his cell; the others sleep until morning",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Peter is asleep and led out; the others are awake and stay",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Peter breaks his own chains; the others wait for an angel",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Peter refuses to leave; the others escape through a gate",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "awake",
+       "run"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "awake",
+       "stayed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "awake",
+       "remain"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-escapes-01-q02",
+    "passage": "w09-escapes-01",
+    "type": "I&I",
+    "strands": [
+     "CA6.1",
+     "CS6.3"
+    ],
+    "stem": "What do both accounts have in common?",
+    "options": [
+     {
+      "text": "An angel comes into the cell and speaks to each prisoner",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "The prisoners run to a friend’s house as soon as they can",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "A jailer asks the prisoners how he and others can be saved",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Prayer is part of the night, and locked doors are opened",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "praying",
+       "opened",
+       "open"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "praying",
+       "opened",
+       "open"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "praying",
+       "opens",
+       "doors"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-escapes-01-q03",
+    "passage": "w09-escapes-01",
+    "type": "C&E",
+    "strands": [
+     "CA6.1",
+     "TF6.1"
+    ],
+    "stem": "Why has the writer put the two accounts next to each other?",
+    "options": [
+     {
+      "text": "So the reader can notice how two rescues differ",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "So the reader will think that both are the same night",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "So the reader learns how to get out of a locked room",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "So the reader will agree that Paul was braver than Peter",
+      "trap": "too-extreme",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "asleep",
+       "awake"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "contrast"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "resemble",
+       "staying"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-escapes-01-q04",
+    "passage": "w09-escapes-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does it suggest that Paul and Silas did not run?",
+    "options": [
+     {
+      "text": "The doors were still too firmly shut for them to leave",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They were so fast asleep that they missed their chance",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Something mattered more to them than getting away",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "An angel had ordered them to stay until it was light",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stayed",
+       "believe"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stayed",
+       "believed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not",
+       "remain"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-escapes-01-q05",
+    "passage": "w09-escapes-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.2",
+     "CA6.1"
+    ],
+    "stem": "Which words best show that the second escape was wild compared with the first?",
+    "options": [
+     {
+      "text": "The guards who are passed one after the other",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "The friends who are praying in another house",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "The angel who tells a sleeper what he should do",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "The earthquake that throws or shakes the doors open",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "earthquake",
+       "shook"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "earthquake",
+       "threw"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "upheaval",
+       "quakes"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ],
+  "headings": [
+   "Text 1: Peter",
+   "Text 2: Paul and Silas"
+  ]
+ }
+]

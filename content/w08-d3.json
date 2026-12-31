@@ -1,0 +1,1074 @@
+[
+ {
+  "id": "w08-purpose-01",
+  "title": "Four Texts, Four Purposes: Jehoshaphat",
+  "genre": "explanation",
+  "scripture": [
+   "2 Chronicles 20:1-21"
+  ],
+  "headings": [
+   "Text 1",
+   "Text 2",
+   "Text 3",
+   "Text 4"
+  ],
+  "week": 8,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "A great army from Moab, Ammon and their allies came against Jehoshaphat",
+   "F2": "Jehoshaphat was alarmed, sought the Lord and proclaimed a fast",
+   "F3": "People came from all the cities of Judah to seek help",
+   "F4": "Jahaziel said to go down the next day towards the end of the valley",
+   "F5": "He said not to be afraid: stand still and see the Lord save them",
+   "F6": "Messengers brought the news to the king",
+   "F7": "Jehoshaphat prayed, “We don’t know what to do, but our eyes are on you”",
+   "F8": "Singers were appointed to go out before the army"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Armies from Moab and Ammon came to fight King Jehoshaphat.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He was alarmed, so he asked the Lord for help and told the people to fast.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "People came from every city in Judah.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "How to get ready:",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "1. Go down to meet them tomorrow.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "2. Do not be afraid.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "3. Take your places and stand still.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "4. Watch the Lord save you.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "I think Jehoshaphat was wise.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Do you run at trouble without asking for help?",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "He did not!",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He prayed, \"We don’t know what to do, but our eyes are on you.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "We should all be so honest.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "\"King! King!\"",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Men rushed in, puffing.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"A huge army is coming!\"",
+      "facts": [
+       "F1",
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The king’s heart thumped.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "And what did he send out first?",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "Not spears, but singers!",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Moab, Ammon and others joined together and came to make war on Jehoshaphat, king of Judah.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The king was alarmed. He set himself to seek the Lord and proclaimed a fast throughout Judah.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "People gathered from all the cities of Judah to ask for help.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Orders for tomorrow:",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "First, go down against them; you will find them at the end of the valley.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Second, do not be afraid or dismayed.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Third, take up your positions and stand still.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Last, see how the Lord saves you.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "In my opinion, every leader should copy Jehoshaphat.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Which is braver: to pretend you have a plan, or to admit you have none?",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "This king stood before his people and said, \"We don’t know what to do, but our eyes are on you.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Surely that took real courage, and it is a kind of courage any of us can practise.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The messengers burst in with dust on their sandals.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "They could hardly get the words out.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"A great multitude!\" they gasped. \"Coming against you!\"",
+      "facts": [
+       "F1",
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "You would expect the king to shout for his sharpest spears.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "Instead, when the great day came, who marched out in front?",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "Singers!",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The people of Moab and Ammon, with others alongside them, came to wage war against Jehoshaphat, king of Judah.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Alarmed by the report, he set himself to seek the Lord and proclaimed a fast throughout his kingdom,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "and the people of every city in Judah assembled to seek help.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Instructions for the coming day:",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "One, go down against the enemy, who will be found at the end of the valley, before the wilderness.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Two, do not give way to fear or dismay.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Three, take your positions and stand still.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Four, watch for the deliverance that the Lord will bring.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "It seems to me that Jehoshaphat shows us something that many powerful people forget.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Is it not tempting, when everyone is watching, to act as though you know exactly what to do?",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "This king did the opposite.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He stood where all could see him, with the whole nation waiting for a clever answer that he did not have.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Before the whole assembly he confessed, \"We don’t know what to do, but our eyes are on you.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Any leader who can say that deserves our respect.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "We would do well to learn from him the next time a problem is too big for us.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Picture the throne room as the messengers stumble through the doors, grey with dust and short of breath.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The doors bang, the courtiers turn, and every voice in the room falls silent.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "\"A vast multitude,\" they pant, \"and it is coming for you!\"",
+      "facts": [
+       "F1",
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Now, if you were king, what would you place at the head of your army: your tallest warriors, or your swiftest archers?",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "Jehoshaphat, when the morning came, put the singers there.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "Can you hear them, their song going out ahead of all those marching feet?",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Four short texts written for this lesson, each with one main purpose: inform, instruct, persuade, entertain.",
+   "Text 2 is a set of instructions drawn from Jahaziel’s words (20:15-17). The numbering is ours.",
+   "Text 3 is the writer’s opinion, not Scripture.",
+   "Text 4 adds lively detail that is not in the text: puffing, dust, gasping, a throne room, the king’s heart thumping, and the question about spears or archers. 20:2 only says that some came and told him.",
+   "Quotation: 20:12 in the World English Bible (public domain)."
+  ],
+  "questions": [
+   {
+    "id": "w08-purpose-01-q01",
+    "passage": "w08-purpose-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "CA5.1"
+    ],
+    "stem": "What is the main purpose of Text 1?",
+    "options": [
+     {
+      "text": "To make the reader laugh at the king",
+      "trap": "wrong-tone",
+      "key": "A"
+     },
+     {
+      "text": "To inform the reader of what happened",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To instruct the reader in how to fast",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "To persuade the reader to join an army",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "alarmed",
+       "fast",
+       "fight"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "alarmed",
+       "fast",
+       "war"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fast",
+       "war"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-purpose-01-q02",
+    "passage": "w08-purpose-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "CA5.1"
+    ],
+    "stem": "How can you tell that Text 2 is meant to instruct?",
+    "options": [
+     {
+      "text": "It asks the reader what they think of a king",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "It tells a joke about the people of Judah",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It gives orders as steps to follow in turn",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "It describes how dusty the messengers were",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": []
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "First",
+       "Second",
+       "Third"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "One",
+       "Two",
+       "Three",
+       "Four"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-purpose-01-q03",
+    "passage": "w08-purpose-01",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF6.2",
+     "TF5.3"
+    ],
+    "stem": "How can you tell that Text 3 is trying to persuade?",
+    "options": [
+     {
+      "text": "It gives a view about what is wise and right",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "The writer describes messengers coming through a door",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "The writer lists four orders in number order",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "The writer counts the cities that sent people",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "think",
+       "should"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "should",
+       "opinion"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "seems",
+       "deserves"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-purpose-01-q04",
+    "passage": "w08-purpose-01",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "TF6.2"
+    ],
+    "stem": "Why does Text 4 use exclamations and spoken words?",
+    "options": [
+     {
+      "text": "To give exact facts about the size of the army",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "To make the scene lively and enjoyable to read",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To show the reader the steps to take in battle",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "To argue that kings should never trust messengers",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "singers",
+       "King"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Singers"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "singers"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w08-purpose-01-q05",
+    "passage": "w08-purpose-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "CA6.1"
+    ],
+    "stem": "What do all four texts have in common?",
+    "options": [
+     {
+      "text": "Each tells of Jehoshaphat facing a great army or its threat",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Each tells how the singers felt as they marched out",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Each gives the writer’s opinion about what the king did",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Each gives steps that the reader is meant to carry out",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "army",
+       "fight"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "multitude",
+       "war"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "multitude",
+       "war"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

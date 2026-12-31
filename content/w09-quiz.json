@@ -1,0 +1,3313 @@
+[
+ {
+  "id": "w09-quiz-assyria",
+  "title": "The Shout at the Wall",
+  "genre": "narrative",
+  "scripture": [
+   "2 Kings 18:17-37"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The king of Assyria sent officers with a great army to Jerusalem",
+   "F2": "Rabshakeh spoke in the language of Judah so the people on the wall could hear",
+   "F3": "He told them not to let Hezekiah deceive them or make them trust the Lord",
+   "F4": "He promised them their own vines, fig trees and water, and then a land like theirs",
+   "F5": "He said no god of any nation had saved its land",
+   "F6": "The people did not answer because the king had commanded it"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "A great army stood outside Jerusalem.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "An officer from Assyria began to shout.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He had been sent by his king.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Three of King Hezekiah’s men went out to meet him.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "Hezekiah’s men asked him to speak in another language.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"The people on the wall can hear you,\" they said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He shouted even louder, in the words the people knew.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Do not let Hezekiah deceive you!\" he cried.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"He cannot save you. Do not let him make you trust the Lord.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Come out to me!",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Then each of you can eat from your own vine and your own fig tree.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Later I will take you to a good land, like your own.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Did any other god save his land from my king?\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He named other places. Their gods had not saved them, he said.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The people on the wall did not say one word.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "King Hezekiah had told them not to answer.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The king of Assyria had sent his officers to Jerusalem with a great army.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "One of them, called Rabshakeh, delivered his master’s message.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He took his stand near the upper pool, and three of King Hezekiah’s officials went out to meet him.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Hezekiah’s men politely asked him to use the Syrian language, so that the people on the city wall would not understand.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Instead, he stood and cried out in their own language.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Hear the word of the great king, the king of Assyria!\" he began.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Don’t let Hezekiah deceive you,\" he roared, \"for he will not be able to deliver you.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Don’t let him make you trust in the Lord.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Make your peace with me and come out.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Then everyone of you will eat from his own vine and fig tree, and drink water from his own cistern,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "until I come and take you to a land like your own, a land of grain, bread and olive trees.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Has any god of the nations ever saved his land from the king of Assyria?\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He even named places that had already fallen, as if to say that Jerusalem would be next.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Not a word came back from the wall.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The people stayed silent, because King Hezekiah had commanded them not to answer.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Afterwards the three officials went back to Hezekiah with their clothes torn, and told him every word.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Armies can frighten a city, but sometimes a voice can do it more cheaply.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Before Jerusalem, backed by a great host, stood Rabshakeh, an officer of the king of Assyria.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He planted himself by the conduit of the upper pool and called for the king, and out to meet him came Eliakim, Shebnah and Joah.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "Hezekiah’s officials begged him to speak in the Syrian tongue, which they understood, and not in the hearing of the people on the wall.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He did precisely the opposite, lifting his voice in the language of Judah so that every listener would catch it.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Hear the word of the great king, the king of Assyria!\"",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Don’t let Hezekiah deceive you,\" he called, \"for he will not be able to deliver you out of my master’s hand.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Do not let him persuade you to trust in the Lord.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Make your peace with me, and come out;",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "each of you shall eat from his own vine and his own fig tree, and drink from his own cistern,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "until I come and carry you off to a land like your own, a land of grain and new wine, of olive trees and honey.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Which of the gods of all these countries has rescued his land from my master, that the Lord should rescue Jerusalem?\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Where are the gods of Hamath and of Arpad?\" he asked, piling name upon name, as though each fallen city were one more stone on the scales.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "It was a speech built to pull people apart from their king.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Yet the wall gave back nothing but silence, for Hezekiah had commanded, \"Don’t answer him.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The officials carried the message back to Hezekiah with their clothes torn, a sign of how deeply the words had cut.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retells 2 Kings 18:17-37, World English Bible (public domain). The officer’s words are shortened.",
+   "Left out: the coarse words of 18:27 and the horses wager of 18:23.",
+   "Narrator: the opening of C and \"a speech built to pull people apart from their king\".",
+   "\"Roared\" and \"politely\" (B) and \"shouted even louder\" (A) are added tone; 18:28 says he cried with a loud voice.",
+   "Named in B and C from 18:17-18, 33-34 and 37: the upper pool, the officials, the fallen places and the torn clothes. \"As if to say\" and \"stone on the scales\" are the writer’s.",
+   "\"A sign of how deeply the words had cut\" (C) is the narrator."
+  ],
+  "questions": [
+   {
+    "id": "w09-quiz-assyria-q01",
+    "passage": "w09-quiz-assyria",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Why did the people on the wall stay quiet?",
+    "options": [
+     {
+      "text": "They could not understand the words he shouted",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The wall was too high for them to shout down",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Their king had ordered them to give no reply",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The officer had told them to keep very quiet",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "answer"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "answer"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "silence",
+       "answer"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-assyria-q02",
+    "passage": "w09-quiz-assyria",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does the officer mean when he says Hezekiah will \"deceive\" the people?",
+    "options": [
+     {
+      "text": "He will lead them to believe something untrue",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He will plan a game to make all of them laugh",
+      "trap": "wrong-tone",
+      "key": "B"
+     },
+     {
+      "text": "He will get ready to leave the city by night",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He will keep their food and water for himself",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "deceive",
+       "save"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "deceive",
+       "deliver"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "deceive",
+       "deliver"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-assyria-q03",
+    "passage": "w09-quiz-assyria",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "TF5.3"
+    ],
+    "stem": "Why does the officer talk about vines, fig trees and water?",
+    "options": [
+     {
+      "text": "To teach the people how to grow better fruit",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To warn them that their trees will soon die",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "To show that he has been a farmer for years",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To make giving in sound safe and pleasant",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "vine",
+       "fig"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "peace",
+       "vine",
+       "fig"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "peace",
+       "vine",
+       "fig"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-assyria-q04",
+    "passage": "w09-quiz-assyria",
+    "type": "C&E",
+    "strands": [
+     "CA6.2",
+     "TF6.4"
+    ],
+    "stem": "Why does the officer choose to speak so the people on the wall can understand?",
+    "options": [
+     {
+      "text": "To help the officials practise the Syrian language",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "To frighten the people and turn them from their king",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To be polite to people who had invited him to talk",
+      "trap": "wrong-tone",
+      "key": "C"
+     },
+     {
+      "text": "To make sure Hezekiah hears nothing that is said",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wall",
+       "louder",
+       "deceive"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wall",
+       "deceive"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wall",
+       "apart"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-assyria-q05",
+    "passage": "w09-quiz-assyria",
+    "type": "I&I",
+    "strands": [
+     "CA6.1",
+     "IC6.3"
+    ],
+    "stem": "How does the officer want the people to see the Lord?",
+    "options": [
+     {
+      "text": "As the one who has given Assyria fig trees and vines",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "As stronger than every army that comes to the city",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "As no more able to save than other nations’ gods",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "As someone who will take them away to a new land",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trust",
+       "god"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trust",
+       "god"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "trust",
+       "gods"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w09-quiz-ephesus",
+  "title": "Two Hours of Shouting",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 19:23-41"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Demetrius made silver shrines and said the craftsmen’s trade was in danger",
+   "F2": "He said Paul taught that gods made with hands are no gods",
+   "F3": "The crowd shouted \"Great is Artemis\" and rushed into the theatre",
+   "F4": "Most of them did not know why they had come together",
+   "F5": "The town clerk quieted the crowd and said the men had not robbed the temple",
+   "F6": "He said the courts were open for complaints",
+   "F7": "He warned they could be accused of rioting and sent them home"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Demetrius made little silver temples of a goddess called Artemis.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He and other workers sold them.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "One day he called the other workers together.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"We get our money from this work,\" he said. \"Paul says gods made by hands are not gods!\"",
+      "facts": [
+       "F1",
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The workers grew angry.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Great is Artemis!\" they yelled.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Soon the whole city was in a muddle.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "People rushed into the big theatre.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They pulled along two men who travelled with Paul.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Paul wanted to go in, but his friends would not let him.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Most of the crowd did not even know why they were there!",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "They shouted for about two hours.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "At last the town clerk got them to be quiet.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"These men have not robbed the temple,\" he said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"If Demetrius has a problem, there are courts.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He can take his problem there.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "We could be in trouble for this riot.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "Then he dismissed them, and they went home.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "In Ephesus lived a silversmith named Demetrius, who made silver shrines of the goddess Artemis.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The work brought plenty of business to him and to other craftsmen.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He gathered the craftsmen together.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "\"Sirs,\" he said, \"you know that by this business we have our wealth.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "This Paul says that gods made with hands are no gods.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Our trade is in danger, and so is the honour of the great Artemis!\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Anger spread like a grass fire.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Great is Artemis of the Ephesians!\" people cried, and they rushed into the theatre.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They seized two of Paul’s companions and dragged them along.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Paul wanted to face the crowd himself, but the disciples would not let him.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Some shouted one thing and some another; most did not know why they had come.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The chanting lasted about two hours.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Finally the town clerk quietened them.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "These men, he pointed out, had neither robbed the temple nor insulted the goddess.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Everyone knew, he said, that Ephesus was the keeper of the great goddess’s temple, so there was no need to do anything rash.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "If Demetrius had a complaint, the courts were open.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"We are in danger of being accused of rioting,\" he warned, and he dismissed the crowd.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A man who fears for his purse may speak very movingly about holy things.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Demetrius, a silversmith who made shrines of Artemis, assembled his fellow craftsmen and reminded them that their wealth came from this business.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He had noticed what was happening, and not only in Ephesus but almost throughout all Asia.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "This Paul, he complained, was persuading crowds that gods made with hands were no gods at all;",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "their trade would fall into disrepute, and the great goddess herself would be counted as nothing.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The words caught like sparks in dry grass.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Roaring \"Great is Artemis of the Ephesians!\", a mob surged into the theatre.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Two of Paul’s travelling companions were seized and swept along with it.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Paul himself wished to go in among the people, but the disciples, and even some officials who were his friends, begged him to stay away.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "There some yelled one thing and some another, and the greater part had no idea why they had gathered.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "For about two hours the chant rolled on.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "It was the town clerk who brought them to order.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He did not begin by scolding.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "He began by agreeing that all the world knew Ephesus as the keeper of the temple of great Artemis, and that, since no one could deny it, there was no call to do anything rash.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Calmly he observed that the men they had seized were neither temple robbers nor blasphemers,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "that courts stood open to anyone with a genuine grievance,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "and that the city itself might be charged with rioting, having no good reason to give.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "With that, he dismissed the assembly.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retells Acts 19:23-41, World English Bible (public domain).",
+   "Narrator: the opening of C, which gives a view of Demetrius’s motive. The text shows he mentions wealth first (19:25).",
+   "Figures of speech: the grass fire (B) and sparks (C).",
+   "Left out: Alexander (19:33-34). Gaius and Aristarchus are not named."
+  ],
+  "questions": [
+   {
+    "id": "w09-quiz-ephesus-q01",
+    "passage": "w09-quiz-ephesus",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "What is Demetrius most likely worried about first?",
+    "options": [
+     {
+      "text": "That he and the workers will lose their earnings",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "That Paul wants to take his place as a silversmith",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "That the theatre is too small for all the people",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "That the town clerk will not let him speak aloud",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "money"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wealth",
+       "trade"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wealth",
+       "trade"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-ephesus-q02",
+    "passage": "w09-quiz-ephesus",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "CA5.1"
+    ],
+    "stem": "What does the writer’s remark that most did not know why they were there show?",
+    "options": [
+     {
+      "text": "Most of them had come to hear Paul give a speech",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Most of them had lost their way to their own homes",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Most of them agreed with Paul but kept it hidden",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Many had joined in without thinking it through",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "why"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "why"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "why"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-ephesus-q03",
+    "passage": "w09-quiz-ephesus",
+    "type": "LI",
+    "strands": [
+     "V5.1"
+    ],
+    "stem": "The town clerk \"dismissed\" the crowd. What did he do?",
+    "options": [
+     {
+      "text": "He told them off and locked them in the theatre",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He told them the meeting was over and to leave",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He invited them to come to court the same day",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "He asked them to carry on shouting for longer",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dismissed",
+       "home"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dismissed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dismissed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-ephesus-q04",
+    "passage": "w09-quiz-ephesus",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "TF6.2"
+    ],
+    "stem": "How is the town clerk’s way of speaking different from the crowd’s?",
+    "options": [
+     {
+      "text": "He is angry and rude; they speak very politely",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He talks about money; they talk about the law",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He is calm and gives reasons; they just shout",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He is unsure what to say; they explain clearly",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "yelled",
+       "courts"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cried",
+       "courts"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Roaring",
+       "Calmly"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-ephesus-q05",
+    "passage": "w09-quiz-ephesus",
+    "type": "CI",
+    "strands": [
+     "CS6.3",
+     "CS5.3"
+    ],
+    "stem": "Why does the clerk’s warning about rioting probably work?",
+    "options": [
+     {
+      "text": "It shows the crowd they could be the ones in trouble",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "It tells them that Artemis will be angry at their noise",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It promises that Demetrius will pay each of them well",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It proves that Paul has already run away from the city",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "riot",
+       "home"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rioting"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rioting"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w09-quiz-spies",
+  "title": "Grapes and Grasshoppers",
+  "genre": "recount",
+  "scripture": [
+   "Numbers 13:17-33",
+   "Numbers 14:1-10"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Moses sent men to spy out the land of Canaan",
+   "F2": "They came back after forty days with a cluster of grapes carried by two men",
+   "F3": "They said the land flows with milk and honey but the people are strong",
+   "F4": "Caleb said they were well able to take it",
+   "F5": "Others said they could not, and they felt like grasshoppers",
+   "F6": "The people cried and wanted to go back to Egypt",
+   "F7": "Joshua and Caleb said the land was exceedingly good and not to fear, because the Lord was with them"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Moses sent men to look at the land of Canaan.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He asked them to see if the people were strong or weak.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "He asked them to bring back some fruit.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "After forty days they came back.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Two men carried one bunch of grapes on a pole!",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They brought figs too.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"The land is full of milk and honey,\" they said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"But the people there are strong. Their cities are big and fortified, with strong walls.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Caleb said, \"Let’s go! We can do it.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Most of the spies said, \"No, we can’t.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"The people are giants. We felt as small as grasshoppers!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "That night the people cried.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Let’s go back to Egypt,\" they said.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Joshua and Caleb tore their clothes.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"It is a very good land,\" they said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "\"Do not be afraid. The Lord is with us.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Moses chose men to spy out Canaan and see what kind of land it was.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Were its people strong or weak, few or many?",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "Was the soil rich or poor?",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "He told them to be brave and to bring back some of the fruit.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "Forty days later they returned, two of them carrying a single cluster of grapes on a pole between them.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "They brought pomegranates and figs as well.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Surely it flows with milk and honey,\" they reported, \"and this is its fruit.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "However, the people are strong, and the cities are fortified and very large.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Caleb quieted the crowd. \"Let’s go up at once,\" he said, \"for we are well able to overcome it!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The men who had gone with him disagreed.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The land, they now said, eats up the people who live in it.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Every person we saw there was very tall,\" they added. \"We were in our own sight as grasshoppers, and so we were in their sight.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "All that night the people wept, and they talked of choosing a new leader and going back to Egypt.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Joshua and Caleb tore their clothes.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"The land,\" they insisted, \"is an exceedingly good land.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Don’t be afraid, for the Lord is with us.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Twelve people can walk through the same country and come home describing two different places.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Moses had sent them into Canaan to find out whether its people were strong or weak and whether its soil was rich or poor.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Be courageous,\" he told them, \"and bring some of the fruit of the land.\"",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "After forty days they returned, bearing a cluster of grapes so heavy that it hung from a pole between two men.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "With it they brought pomegranates and figs, and they laid the fruit before Moses, Aaron and the whole congregation.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "At first the report was balanced: the land truly flowed with milk and honey, but its people were strong and its cities large and fortified.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then Caleb urged, \"Let’s go up at once, for we are well able to overcome it!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "At that the others changed their tune.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Suddenly the good land was \"a land that eats up its inhabitants\", every person in it was enormous, and the spies themselves had been like grasshoppers.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Fear travels faster than fruit.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The whole assembly wept through the night and spoke of returning to Egypt.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Some even said it would be better to choose a new leader and go back than to fall by the sword.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Joshua and Caleb tore their clothes and pleaded that the land was exceedingly good,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "and that there was no need to fear its people, because the Lord was with Israel.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retells Numbers 13:17-33 and 14:1-10, World English Bible (public domain).",
+   "Narrator: the opening of C, \"changed their tune\" and \"Fear travels faster than fruit\".",
+   "Twelve is from Numbers 13:2-16 (one man from each tribe).",
+   "Left out: the threat to stone Joshua and Caleb (14:10).",
+   "A calls the people \"giants\"; 13:32-33 speaks of men of great stature and the Nephilim.",
+   "\"Back to slavery’s land\" (C) is background: Exodus tells that Israel were slaves in Egypt."
+  ],
+  "questions": [
+   {
+    "id": "w09-quiz-spies-q01",
+    "passage": "w09-quiz-spies",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did the spies bring back to show what grew in the land?",
+    "options": [
+     {
+      "text": "A pot of milk and honey to show what grew there",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "A bunch of grapes so big it took two to carry",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A pole cut from one of the tallest trees there",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "A basket of bread baked by the people who lived there",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grapes"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grapes"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grapes"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-spies-q02",
+    "passage": "w09-quiz-spies",
+    "type": "LI",
+    "strands": [
+     "V6.1",
+     "CS5.1"
+    ],
+    "stem": "The spies say the cities are \"fortified\". What does this mean?",
+    "options": [
+     {
+      "text": "They are filled with more fruit than can be carried",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "They are hidden in places that nobody can find",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They are old and empty, with nobody living in them",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They are protected so they are hard to attack",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fortified",
+       "strong"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fortified",
+       "strong"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fortified",
+       "strong"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-spies-q03",
+    "passage": "w09-quiz-spies",
+    "type": "C&E",
+    "strands": [
+     "TF6.2",
+     "CA6.2"
+    ],
+    "stem": "Why do the spies say they were like grasshoppers?",
+    "options": [
+     {
+      "text": "To make the people of the land seem impossibly big",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "To show that they had hopped quickly back to camp",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "To explain that they had eaten all the fruit there",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To tell Moses that insects were living in the land",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grasshoppers",
+       "giants"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grasshoppers",
+       "tall"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "grasshoppers",
+       "enormous"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-spies-q04",
+    "passage": "w09-quiz-spies",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "How did the spies’ words affect the people?",
+    "options": [
+     {
+      "text": "They became excited and set off to take the land",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They became hungry and asked for more grapes",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They became so afraid that they wanted to turn back",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "They became calm and waited for Caleb to lead them",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cried",
+       "Egypt"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wept",
+       "Egypt"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wept",
+       "Egypt"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-spies-q05",
+    "passage": "w09-quiz-spies",
+    "type": "I&I",
+    "strands": [
+     "CA6.1",
+     "IC6.3"
+    ],
+    "stem": "What is the main difference between Caleb and most of the others?",
+    "options": [
+     {
+      "text": "He saw the grapes and figs; they saw no fruit at all",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He sees what can be done; they see only the danger",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He wants to go to Egypt; they want to stay in Canaan",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He thinks the land is poor; they think it is very good",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "can",
+       "can’t"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "able",
+       "disagreed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "able",
+       "changed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w09-quiz-tertullus",
+  "title": "The Smooth Speaker and the Prisoner",
+  "genre": "persuasive",
+  "scripture": [
+   "Acts 24:1-23"
+  ],
+  "week": 9,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The high priest brought an orator called Tertullus to accuse Paul before Governor Felix",
+   "F2": "Tertullus first praised Felix for peace and foresight",
+   "F3": "He called Paul a plague and a troublemaker and said he tried to defile the temple",
+   "F4": "Paul said it was not more than twelve days since he went up to Jerusalem",
+   "F5": "Paul said they did not find him stirring up a crowd and cannot prove their charges",
+   "F6": "Paul said he came to bring gifts for the needy",
+   "F7": "Felix put off deciding"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Some leaders wanted Paul to be punished.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Paul was being held as a prisoner.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "They brought a clever speaker named Tertullus to Governor Felix.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "First Tertullus said nice things.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Because of you, we have much peace,\" he told Felix.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Then he spoke about Paul.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"This man is like a plague! He is a ringleader who stirs up trouble.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He even tried to spoil the temple!\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Now it was Paul’s turn.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "\"I went to Jerusalem only twelve days ago,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"I went there to worship God.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "They never found me stirring up a crowd.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "They cannot prove what they say.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"I believe what is written in God’s Law and by the prophets,\" he added.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"I came to bring gifts to poor people.\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Felix did not decide that day.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The high priest and some elders came to Governor Felix with an orator called Tertullus, to speak against Paul.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Felix was the man who would decide the case.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Tertullus began sweetly.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"By you we enjoy much peace,\" he said, \"and by your foresight good things are coming to this nation.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "We accept it with all thankfulness, most excellent Felix.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He promised to be brief, so as not to delay such a busy man.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Only then did he turn to the prisoner.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"We have found this man to be a plague,\" he declared, \"a ringleader who causes uprisings.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He even tried to make the temple unholy.\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Question him yourself,\" Tertullus finished, and the others agreed that it was all true.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Paul answered without flattery, though politely.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "It was not more than twelve days, he said, since he had gone up to Jerusalem.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Nobody had found him stirring up a crowd, and his accusers could not prove their charges.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He had come to bring gifts for the needy.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He admitted one thing freely: he followed the Way, and he believed everything written in the Law and the prophets.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Felix put the case off to another time.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "When a case is weak, a skilful speaker may be worth more than a witness.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "So the high priest and certain elders arrived before Governor Felix with Tertullus, an orator, to lay their charge against Paul.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "He opened, not with the prisoner, but with the judge.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Under Felix, he purred, the nation enjoyed much peace; thanks to his foresight, it prospered; everywhere and always they received this with gratitude.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He would not weary the governor, he said, but begged him to be kind enough to hear a few words.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Having warmed his listener, he struck.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Paul was \"a plague\", an instigator of insurrections among Jews throughout the world, a ringleader of a sect, who had even tried to profane the temple.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The governor need only question the prisoner, he concluded, to discover that all of this was so, and the others chimed in to agree.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Paul’s reply was courteous but plain.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Felix could check, he said, that not more than twelve days had passed since he went up to worship.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "No one had found him disputing or stirring up a crowd, and not one charge could they prove.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "One thing, however, he did confess: he served the God of his fathers according to the Way, which his accusers called a sect, and he believed all that was written in the Law and the prophets.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "He had come, in fact, bringing gifts for the needy of his nation.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Felix neither condemned nor released him; he postponed the matter.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Retells Acts 24:1-23, World English Bible (public domain).",
+   "Narrator: the opening of C, \"sweetly\" (B), \"purred\" and \"Having warmed his listener, he struck\" (C). These are judgements about Tertullus, not statements in the text.",
+   "\"Tried to make the temple unholy\" (B) and \"spoil\" (A) stand for \"profane\" (24:6). Acts 21:28-29 shows the charge rested on a mistaken idea.",
+   "Verses 24:6-8 differ between manuscripts."
+  ],
+  "questions": [
+   {
+    "id": "w09-quiz-tertullus-q01",
+    "passage": "w09-quiz-tertullus",
+    "type": "C&E",
+    "strands": [
+     "TF6.4",
+     "CA6.2"
+    ],
+    "stem": "Why does Tertullus praise Felix before he says anything about Paul?",
+    "options": [
+     {
+      "text": "To thank the governor for letting Paul speak first",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "To show that he had lived in peace with Paul for years",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "To tell the governor about the history of the temple",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To put the governor in a good mood to agree with him",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nice",
+       "peace"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sweetly",
+       "peace",
+       "thankfulness"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "judge",
+       "peace",
+       "warmed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-tertullus-q02",
+    "passage": "w09-quiz-tertullus",
+    "type": "LI",
+    "strands": [
+     "V6.1",
+     "V5.1"
+    ],
+    "stem": "Tertullus calls Paul a \"ringleader\". What does he mean?",
+    "options": [
+     {
+      "text": "Someone who makes rings and sells them at markets",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "The person at the head of a group that makes trouble",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A person who follows along and does what he is told",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "A visitor who gives gifts to people in need",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ringleader",
+       "trouble"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ringleader",
+       "uprisings"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ringleader",
+       "insurrections"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-tertullus-q03",
+    "passage": "w09-quiz-tertullus",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.3"
+    ],
+    "stem": "Which point of Paul’s best answers the charge that he stirs up trouble?",
+    "options": [
+     {
+      "text": "Nobody found him stirring up crowds, and they can’t prove it",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He had arrived in Jerusalem with gifts that he wished to sell",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He thinks Felix is a fine judge who has brought much peace",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The high priest came with elders and brought along a speaker",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stirring",
+       "prove"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stirring",
+       "prove"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "stirring",
+       "prove"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-tertullus-q04",
+    "passage": "w09-quiz-tertullus",
+    "type": "I&I",
+    "strands": [
+     "CA6.1",
+     "CS6.3"
+    ],
+    "stem": "How does Paul’s way of speaking compare with that of Tertullus?",
+    "options": [
+     {
+      "text": "Paul flatters the judge more; Tertullus gives more dates",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "Paul shouts at the judge; Tertullus whispers to the crowd",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Paul gives facts to check; Tertullus uses praise and labels",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Paul stays silent; Tertullus answers every single charge",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "nice",
+       "plague",
+       "twelve",
+       "prove"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sweetly",
+       "plague",
+       "twelve",
+       "prove"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "plague",
+       "check",
+       "prove"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w09-quiz-tertullus-q05",
+    "passage": "w09-quiz-tertullus",
+    "type": "I&I",
+    "strands": [
+     "IC6.3",
+     "CA6.1"
+    ],
+    "stem": "How does the writer of the passage help us see the two speakers?",
+    "options": [
+     {
+      "text": "Tertullus seems smooth; Paul seems calm and plain",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Tertullus seems shy; Paul seems loud and boastful",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Tertullus seems honest; Paul seems to be hiding",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Tertullus seems bored; Paul seems angry and rude",
+      "trap": "wrong-tone",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "clever",
+       "nice"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sweetly",
+       "politely"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "purred",
+       "courteous"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
