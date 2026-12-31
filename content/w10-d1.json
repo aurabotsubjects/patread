@@ -1,0 +1,2137 @@
+[
+ {
+  "id": "w10-water-01",
+  "title": "Jesus Walks on the Water",
+  "genre": "narrative",
+  "scripture": [
+   "Matthew 14:22-33"
+  ],
+  "week": 10,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Jesus sent the disciples ahead by boat and went up a mountain alone to pray",
+   "F2": "The boat was far from land, beaten by waves because the wind was against it",
+   "F3": "In the last watch of the night Jesus came to them, walking on the sea",
+   "F4": "The disciples were troubled, thinking it was a ghost, and Jesus said, “It is I! Don’t be afraid”",
+   "F5": "Peter asked to come, Jesus said “Come!”, and Peter walked on the water",
+   "F6": "Peter saw the strong wind, was afraid and began to sink",
+   "F7": "Jesus at once took hold of him and asked why he doubted",
+   "F8": "When they got into the boat the wind stopped, and they worshipped him as the Son of God"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Jesus told his friends to get into a boat and go ahead of him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Then he went up a mountain by himself to pray.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Out on the lake, the wind pushed hard against the boat.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The waves banged and splashed.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The men were a long way from land.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Late in the night, Jesus came to them.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He was walking on the water!",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"It is a ghost!\" they cried.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "But Jesus said at once, \"Cheer up! It is I. Don’t be afraid.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Peter called out, \"Lord, if it is you, tell me to come to you.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Come!\" said Jesus.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "So Peter climbed out and walked on the water.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Then Peter looked at the strong wind.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He grew scared, and he began to sink.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Lord, save me!\" he shouted.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Right away Jesus reached out and caught him.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"Why did you doubt?\" Jesus asked.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "They got into the boat, and the wind stopped.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "The men bowed down to Jesus.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "\"You are truly the Son of God!\" they said.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Evening was coming on when Jesus sent his disciples ahead of him in a boat, while he stayed to send the crowds home.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Then he climbed the mountain alone to pray.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Far out from land, the boat was in trouble.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The wind blew straight against it, and the waves kept slamming into its sides.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The disciples must have been tired and soaked.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "In the last part of the night, they saw someone coming towards them, walking on the sea.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"It’s a ghost!\" they cried, and they screamed with fear.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Straight away Jesus spoke to them: \"Cheer up! It is I! Don’t be afraid.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Peter answered, \"Lord, if it is you, command me to come to you on the waters.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Jesus said just one word: \"Come!\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Peter swung his legs over the side, stepped down and walked.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "For a few amazing steps, all was well.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "But then Peter saw how strong the wind was.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Fear gripped him, and he began to sink.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Lord, save me!\" he cried.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Immediately Jesus stretched out his hand and took hold of him.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"You of little faith,\" he said, \"why did you doubt?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "As soon as they climbed into the boat, the wind stopped.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Those in the boat came and worshipped him.",
+      "facts": []
+     },
+     {
+      "id": "s20",
+      "text": "\"You are truly the Son of God!\" they said.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "The crowd had been fed, the light was fading, and Jesus made his disciples set off across the lake without him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He dismissed the people and then, when at last he was alone, went up into the mountain to pray.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Meanwhile, out in the middle of the sea, the little boat was getting nowhere.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The wind was dead against them, and wave after wave rose up and struck the wood, as though the lake itself meant to send them back.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "It was in the last watch of the night, that heavy hour before dawn, that they saw a figure coming to them across the water.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Walking!",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "These were men who knew boats and weather, yet this was something no fisherman had ever seen, and they cried out, \"It’s a ghost!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "At once a voice reached them over the noise: \"Cheer up! It is I! Don’t be afraid.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Peter, never one to wait, called back, \"Lord, if it is you, command me to come to you on the waters.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Come,\" said Jesus,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "and Peter actually did it: he stepped over the side and walked upon the waves.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then something changed.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "The wind had been strong all along, but now it was the wind that filled his eyes.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Fear rushed in, the water gave way beneath him, and he shouted, \"Lord, save me!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Jesus did not wait for him to swim.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Immediately he stretched out his hand, caught hold of him and asked, \"You of little faith, why did you doubt?\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "When the two of them got up into the boat, the wind ceased.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "And the men who had been so terrified now knelt in wonder, saying, \"You are truly the Son of God!\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Quoted words follow the World English Bible (public domain), shortened in places.",
+   "Sensory: banging waves, tired and soaked men, the wood of the boat.",
+   "Added: “For a few amazing steps, all was well” (B) and “did not wait for him to swim” (C).",
+   "Hedged: “must have been tired and soaked” (B); “as though the lake itself meant to send them back” (C) is a comparison.",
+   "Narrator: “never one to wait”, “men who knew boats and weather” (several disciples were fishermen; the passage does not say so here).",
+   "“The last watch” (WEB says the fourth watch) is roughly 3 to 6 a.m.",
+   "The feeding of the crowd is from the verses just before (14:13-21)."
+  ],
+  "questions": [
+   {
+    "id": "w10-water-01-q01",
+    "passage": "w10-water-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did Jesus do after sending the disciples off in the boat?",
+    "options": [
+     {
+      "text": "He fell asleep beside the crowds",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He went up a mountain alone to pray",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He walked round the lake to wait",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He sent a second boat after them",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pray",
+       "himself"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pray",
+       "alone"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "pray",
+       "alone"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-water-01-q02",
+    "passage": "w10-water-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why was the boat having trouble on the lake?",
+    "options": [
+     {
+      "text": "The men did not know how to row",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The wind was blowing against it",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The boat had sprung a bad leak",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The boat was too close to the shore",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "against",
+       "waves"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "against",
+       "waves"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "against"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-water-01-q03",
+    "passage": "w10-water-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why did the disciples cry out when they first saw Jesus?",
+    "options": [
+     {
+      "text": "They were happy to see that he had come",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They were calling to him to come and row",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They had seen Peter sinking in the waves",
+      "trap": "true-but-irrelevant",
+      "key": "C"
+     },
+     {
+      "text": "They did not know it was him and were frightened",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ghost"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ghost",
+       "fear"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "ghost"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-water-01-q04",
+    "passage": "w10-water-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "What happened just before Peter began to sink?",
+    "options": [
+     {
+      "text": "A great wave tipped the boat over on top of him",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He got out of the boat without being told to",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He turned his attention to the wind and grew afraid",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Jesus told him to turn round and go back",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "scared"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "Fear"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "Fear"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-water-01-q05",
+    "passage": "w10-water-01",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does “Immediately” or “Right away” tell us about how Jesus helped Peter?",
+    "options": [
+     {
+      "text": "He was too far away to reach him",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He asked the others to help first",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He did not delay at all",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He waited until Peter tried to swim",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Right away"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Immediately"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Immediately"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-water-01-q06",
+    "passage": "w10-water-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What is this story mainly showing?",
+    "options": [
+     {
+      "text": "Jesus has power over the sea and saves those who call to him",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Fishermen should never sail their boats at night",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "The lake was a very windy and dangerous place",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Peter was the best walker among all the disciples",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Son of God",
+       "walking"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Son of God",
+       "walking"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Son of God"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w10-bush-01",
+  "title": "Moses and the Burning Bush",
+  "genre": "narrative",
+  "scripture": [
+   "Exodus 3:1-12"
+  ],
+  "week": 10,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Moses was looking after the flock of Jethro, his father-in-law, and led it to Horeb, the mountain of God",
+   "F2": "He saw a bush that was burning with fire but was not burned up",
+   "F3": "Moses turned aside to see why the bush was not burnt",
+   "F4": "God called to him from the bush, and Moses answered, “Here I am”",
+   "F5": "God told him to take off his sandals because the ground was holy",
+   "F6": "Moses hid his face because he was afraid to look at God",
+   "F7": "God had seen the suffering of his people in Egypt and was sending Moses to Pharaoh to bring them out",
+   "F8": "Moses asked, “Who am I?”, and God said, “I will certainly be with you”"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Moses was looking after sheep for Jethro, his wife’s father.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He led them far off to a mountain called Horeb.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "There he saw a bush on fire.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The flames went on and on, but the bush did not burn up.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"I will go and look,\" said Moses.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Why is the bush not burnt?\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Then God called to him from the bush.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Moses! Moses!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Here I am,\" said Moses.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"Do not come closer,\" God said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Take off your sandals. You are standing on holy ground.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Moses hid his face.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He was afraid to look at God.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "God said, \"I have seen how my people suffer in Egypt.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "I am sending you to the king to bring them out.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "\"Who am I to do that?\" asked Moses.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "God said, \"I will be with you.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Moses had once been a prince of Egypt’s palace, but now he was a shepherd, caring for the flock of his father-in-law, Jethro.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "One day he led the sheep to the back of the wilderness and came to Horeb, the mountain of God.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Something flickered.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "A bush was blazing with fire, yet it was not being burned up.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"I will turn aside now,\" said Moses, \"and see this great sight, why the bush is not burnt.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "When the Lord saw that he had turned aside to look, God called to him out of the middle of the bush: \"Moses! Moses!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He answered, \"Here I am.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"Don’t come close,\" said God.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Take off your sandals, for the place you are standing on is holy ground.\"",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Then God told him who was speaking: the God of Abraham, Isaac and Jacob.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Moses hid his face, because he was afraid to look at God.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The Lord said he had seen the suffering of his people in Egypt and had heard their cry.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Come now,\" he said, \"and I will send you to Pharaoh, that you may bring my people out.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Moses did not leap up eagerly.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "\"Who am I,\" he asked, \"that I should go to Pharaoh?\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "God did not answer by telling Moses how clever or strong he was.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "He said, \"I will certainly be with you.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It began as the most ordinary of days, with dry grass, slow sheep and a long walk.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Moses, who had grown up in an Egyptian palace, was now tending the flock of Jethro, his father-in-law, and he had led it to the far side of the wilderness, to Horeb, the mountain of God.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "There, among the rocks, a bush was on fire.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "A shepherd might see such a thing and think little of it, except that the flames leapt and the bush was not consumed.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Curiosity tugged at him.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"I will turn aside now,\" he said, \"and see this great sight.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "It was when he turned that the voice came, calling his name twice from the heart of the fire: \"Moses! Moses!\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Here I am,\" he replied,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "perhaps before he had any idea what he was answering.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "He was not to stroll up as though this were a campfire.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "\"Don’t come close,\" God warned.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Take off your sandals, for the place you are standing on is holy ground.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "When God named himself as the God of Abraham, Isaac and Jacob, Moses hid his face, afraid to look upon him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Then came words full of compassion.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "God had seen the misery of his people in Egypt, heard them crying under their taskmasters and knew their sorrows.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He had come down to rescue them, and he was sending Moses to Pharaoh to lead them out.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "One might expect a hero to spring forward.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "Instead the man with the shepherd’s staff asked, \"Who am I?\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "The reply passed over the question of who Moses was, and settled on who would go with him: \"I will certainly be with you.\"",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "It was a promise, not a compliment, and a shepherd could take it with him all the way to a king’s palace.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Quoted words follow the World English Bible (public domain), shortened in places. “The angel of the Lord appeared to him” in the flame (3:2) is told here as God calling from the bush (3:4).",
+   "Sensory: dry grass, slow sheep, rocks, flickering. The campfire comparison (C) is the writer’s.",
+   "Hedged: “perhaps before he had any idea what he was answering” (C).",
+   "Narrator: the palace background comes from Exodus 2, not this passage. The comments on a hero and on how God replied are the writer’s own."
+  ],
+  "questions": [
+   {
+    "id": "w10-bush-01-q01",
+    "passage": "w10-bush-01",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Whose sheep was Moses looking after?",
+    "options": [
+     {
+      "text": "A flock that belonged to Pharaoh",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "A flock kept by the mountain of God",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "His father-in-law’s flock",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "His own flock of mountain sheep",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jethro"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jethro",
+       "father-in-law"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jethro",
+       "father-in-law"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-bush-01-q02",
+    "passage": "w10-bush-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "What made this bush different from an ordinary fire?",
+    "options": [
+     {
+      "text": "It burned but was not used up",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "It burned up faster than other bushes",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "It was lit by Moses to warm his sheep",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It burned without giving off any light",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not burn up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not being burned"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not consumed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-bush-01-q03",
+    "passage": "w10-bush-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why did Moses need to take off his sandals?",
+    "options": [
+     {
+      "text": "The ground was too rough to walk across",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The ground was holy because God was there",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He was about to sit down and rest a while",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "The sandals might have caught on fire",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "holy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "holy"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "holy"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-bush-01-q04",
+    "passage": "w10-bush-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "What does Moses’ question “Who am I?” suggest?",
+    "options": [
+     {
+      "text": "He did not know that the people in Egypt were suffering",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "He had forgotten his own name after seeing the fire",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "He was proud and felt the task was too small for him",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He did not feel he was the right person for the task",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Who am I"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Who am I"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Who am I"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-bush-01-q05",
+    "passage": "w10-bush-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "How does God answer Moses’ worry?",
+    "options": [
+     {
+      "text": "By promising to be with him",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "By saying Moses is very strong",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "By telling him to wait and see",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "By choosing another person",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "with you"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "with you"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "with you"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-bush-01-q06",
+    "passage": "w10-bush-01",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "TF6.2"
+    ],
+    "stem": "Why does the writer include the detail that Moses hid his face?",
+    "options": [
+     {
+      "text": "To show that Moses wanted to sleep",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To show that the fire was too smoky",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To show that Moses was not listening",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To show how great and holy God is",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hid",
+       "afraid"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hid",
+       "afraid"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hid",
+       "afraid"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

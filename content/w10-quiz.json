@@ -1,0 +1,4880 @@
+[
+ {
+  "id": "w10-quiz-donkey",
+  "title": "Balaam and the Donkey",
+  "genre": "narrative",
+  "scripture": [
+   "Numbers 22:21-35"
+  ],
+  "week": 10,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Balaam saddled his donkey and went with the princes of Moab, and God’s anger burned because he went",
+   "F2": "The angel of the Lord stood in the way with a drawn sword",
+   "F3": "The donkey saw the angel and turned into a field, and Balaam struck her",
+   "F4": "In a narrow path between walls, she pressed against the wall and crushed Balaam’s foot, and he struck her again",
+   "F5": "Where there was no room to turn, she lay down, and Balaam was angry and struck her with his staff",
+   "F6": "The Lord opened the donkey’s mouth and she asked why he had struck her",
+   "F7": "The Lord opened Balaam’s eyes and he saw the angel",
+   "F8": "Balaam said, “I have sinned”, and was told to speak only the word given to him"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Balaam got on his donkey and set off with some men from Moab.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "God was angry that he went.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "The angel of the Lord stood in the road with a sword.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "The donkey saw the angel, but Balaam did not.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "She went off into a field.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Balaam hit her.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Next the angel stood in a narrow path with a wall on each side.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The donkey squeezed against the wall and hurt Balaam’s foot.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He hit her again.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Then the angel stood where there was no room to get past.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "The donkey lay down.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Balaam was very angry and hit her with his stick.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Then God let the donkey speak!",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"What have I done to you?\" she asked.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Why have you hit me three times?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "After that, God let Balaam see the angel.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Balaam bowed down low.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The angel said the donkey had saved his life.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "\"I have sinned,\" he said.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "The angel told him to say only what God gave him to say.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Early in the morning Balaam saddled his donkey and rode off with the princes of Moab, whose king wanted him to curse Israel.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "God’s anger burned because he went.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "The angel of the Lord took a stand in the road, a drawn sword in his hand.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Balaam saw nothing.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "His donkey saw everything.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "She swerved off the path into a field, and Balaam struck her to turn her back.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Further on, the way ran narrow between vineyard walls.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "When the donkey saw the angel there, she squeezed to one side and crushed Balaam’s foot against the stones.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "He struck her again.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "At last the angel stood where there was no room to turn either right or left.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "So the donkey simply lay down under her rider.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Balaam burned with anger and beat her with his staff.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Then came the surprise.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "The Lord opened the donkey’s mouth, and she said, \"What have I done to you, that you have struck me these three times?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Next the Lord opened Balaam’s eyes, and there stood the angel with the sword.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Balaam bowed his head and fell on his face.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The angel told him that the donkey had saved his life by turning aside.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "\"I have sinned,\" he said.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "He was allowed to go on, but he must speak only the word that was given to him.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Balaam had a reputation as a man who could see what others could not, which makes what happened on the road to Moab all the more remarkable.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "He saddled his donkey and set out with the princes who had been sent to fetch him, and God’s anger burned because he went.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "In the middle of the way stood the angel of the Lord, sword drawn, to oppose him.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The great seer rode straight towards him, noticing nothing, while the humble donkey saw and turned aside into a field; for her good sense she received a blow.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Where the track passed between two vineyard walls, she shrank from the angel and scraped her master’s foot against the stones, and was struck a second time.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The third time there was no escape to right or left, and she sank down beneath him.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Balaam, hot with temper, laid into her with his staff.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Then the Lord opened the mouth of the donkey.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"What have I done to you,\" she asked, \"that you have struck me these three times?\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "So angry was Balaam that he answered her back before he had time to be astonished.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Only when the Lord opened his eyes did he see the angel standing there, and he fell flat on his face.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The angel told him that the donkey’s swerving had saved his life.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "\"I have sinned,\" said Balaam.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He was to go on with the men, but to speak nothing except the word he was given.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "It is an odd picture to carry away: a famous man of vision being taught to look by the animal he had been beating.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Readers have wondered ever since which of the two on that road was really the one who could see.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Based on Numbers 22:21-35, World English Bible (public domain).",
+   "The king’s wish for Balaam to curse Israel comes from earlier in the chapter (22:1-6).",
+   "Narrator or opinion: “a reputation as a man who could see”, “saw nothing… saw everything”, “great seer”, “for her good sense”, “before he had time to be astonished”.",
+   "God’s earlier permission to go (22:20) is not discussed; the teacher may want to read it.",
+   "“Readers have wondered ever since” (C) is the writer’s comment."
+  ],
+  "questions": [
+   {
+    "id": "w10-quiz-donkey-q01",
+    "passage": "w10-quiz-donkey",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What was the angel of the Lord holding?",
+    "options": [
+     {
+      "text": "A sword that was drawn",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "A saddle for a donkey",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "A staff for striking",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "A bunch of grapes",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sword"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sword"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sword"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-donkey-q02",
+    "passage": "w10-quiz-donkey",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why did the donkey leave the road and go into a field?",
+    "options": [
+     {
+      "text": "She wanted to eat the grass there",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "She was too tired to walk on a road",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Balaam had steered her there to rest",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "She saw the angel blocking the way",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saw",
+       "angel"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angel"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saw",
+       "angel"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-donkey-q03",
+    "passage": "w10-quiz-donkey",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "What is surprising about who could see the angel first?",
+    "options": [
+     {
+      "text": "The princes saw it and told Balaam to turn back",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Nobody saw it until the donkey lay down to sleep",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The man saw it at once but the donkey never did",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "An animal saw what the man who rode her could not",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saw",
+       "see"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "eyes"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saw",
+       "see",
+       "eyes"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-donkey-q04",
+    "passage": "w10-quiz-donkey",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What do we learn about the third meeting, when the donkey lay down?",
+    "options": [
+     {
+      "text": "The wall was on fire and Balaam had to jump off",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "The road was wide and the donkey ran far ahead",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The donkey was trapped and Balaam’s temper grew",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The donkey was happy and Balaam began to laugh",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angry"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "anger"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "temper",
+       "no escape"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-donkey-q05",
+    "passage": "w10-quiz-donkey",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What lesson can a reader take from Balaam’s journey?",
+    "options": [
+     {
+      "text": "People should never travel on narrow paths between walls",
+      "trap": "too-extreme",
+      "key": "A"
+     },
+     {
+      "text": "A donkey is the best animal to ride on a long journey",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "It is right to be angry whenever a plan is slowed down",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "God may stop us for our good, even when we do not understand",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sinned",
+       "angel"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sinned",
+       "angel"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "sinned",
+       "angel"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w10-quiz-josiah",
+  "title": "The Book Found in the Temple",
+  "genre": "recount",
+  "scripture": [
+   "2 Kings 22:3-13; 2 Kings 22:19; 2 Kings 23:1-3"
+  ],
+  "week": 10,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "King Josiah sent Shaphan the scribe to the house of the Lord about money for repairs",
+   "F2": "Hilkiah the high priest said, “I have found the book of the law in the house of the Lord”",
+   "F3": "Shaphan read the book before the king",
+   "F4": "When the king heard the words, he tore his clothes",
+   "F5": "The king said their fathers had not listened to the words of the book",
+   "F6": "Huldah the prophetess gave God’s message: the king’s heart was tender and God had heard him",
+   "F7": "The king gathered all the people and read them the words of the book",
+   "F8": "The king made a covenant to follow the Lord with all his heart, and the people agreed"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Josiah was the king of Judah.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "One day he sent a man named Shaphan to God’s house.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "Shaphan was to see about money to fix the building.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "There the chief priest had news.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"I have found the book of God’s law!\" he said.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Shaphan read the book to the king.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "When Josiah heard the words, he tore his clothes.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He saw that God’s people before him had not obeyed.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The king sent men to ask a woman named Huldah, who spoke for God.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "She said God had seen that the king’s heart was soft, and God had heard him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Then Josiah called all the people together.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He read the book out loud to them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The king made a promise to God.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "He would follow the Lord with all his heart.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "All the people agreed to it too.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "In the eighteenth year of his reign, King Josiah sent Shaphan the scribe to the house of the Lord.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The building needed repairs, and the money for the workers had to be counted.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Hilkiah the high priest met him with startling news: \"I have found the book of the law in the house of the Lord.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Shaphan carried it back to the palace and read it aloud before the king.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Josiah did not simply nod and return to business.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "When he heard the words of the book, he tore his clothes.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He saw that their fathers had not listened to these words or done what was written.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "He sent his servants to enquire of the Lord, and they went to Huldah the prophetess.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Her message from God was that because the king’s heart was tender and he had humbled himself, the Lord had heard him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Josiah did not keep the discovery to himself.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "He gathered the elders, the priests, the prophets and all the people, small and great, and read the whole book in their hearing.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Then, standing by the pillar, the king made a covenant to walk after the Lord with all his heart.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "All the people agreed to it.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Sometimes the most important thing in a building is not what the builders are working on.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "King Josiah had sent his scribe, Shaphan, to the house of the Lord on a practical errand concerning silver for carpenters and masons.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "It was then that Hilkiah the high priest announced, \"I have found the book of the law in the house of the Lord.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "How long it had lain there unread, the account does not say.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Shaphan took it to the king and read from it.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The effect was immediate.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Josiah tore his clothes,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "for he grasped at once that generations before him had not listened to these words, and that this was a serious matter.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Rather than guess what should be done, he sent to enquire of the Lord.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Through Huldah the prophetess came an answer: because the king’s heart had been tender and he had wept and humbled himself, God had heard him.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "What Josiah did next shows that he was not content with a private sorrow.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "He summoned everyone, from the elders to the humblest, and in the house of the Lord he read in their ears all the words of the book.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "There, by the pillar, he made a covenant before the Lord, to follow him and keep his commandments with all his heart and all his soul,",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "and all the people stood to the covenant.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "A book that had been lost in God’s own house was now being heard in it, and a whole nation had been asked to answer.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Finding the words was only the beginning; the harder part, as every reader knows, is doing what they say.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "Josiah seems to have understood that, for he did not stop at feeling sorry.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Based on 2 Kings 22:3-13, 22:19 and 23:1-3, World English Bible (public domain).",
+   "The warnings of judgement in Huldah’s message (22:15-17) and its later part are left out; the teacher may wish to read them.",
+   "Narrator or opinion: the opening reflection, “did not simply nod”, “a private sorrow”. “How long it had lain there unread, the account does not say” marks a gap."
+  ],
+  "questions": [
+   {
+    "id": "w10-quiz-josiah-q01",
+    "passage": "w10-quiz-josiah",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Why had Shaphan first gone to the house of the Lord?",
+    "options": [
+     {
+      "text": "To read aloud to all the people who gathered there",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "To tear down the old pillar and build a new one",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To deal with money for repairs to the building",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To look for a lost book of the law for the king",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "money",
+       "fix"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "money",
+       "repairs"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "silver"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-josiah-q02",
+    "passage": "w10-quiz-josiah",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "What did the king’s tearing of his clothes show?",
+    "options": [
+     {
+      "text": "He was angry that the repairs cost so much",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was delighted that a book had turned up",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He was deeply troubled by what he heard",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He was too hot after listening for a long time",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tore"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tore"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tore"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-josiah-q03",
+    "passage": "w10-quiz-josiah",
+    "type": "LI",
+    "strands": [
+     "V6.1",
+     "V5.1"
+    ],
+    "stem": "In Huldah’s message, what does a “tender” or “soft” heart mean?",
+    "options": [
+     {
+      "text": "A heart that is afraid of speaking to people",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "A heart that is ready to listen and be sorry",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A heart that is weak because of an illness",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "A heart that is proud and will not change",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "soft"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tender",
+       "humbled"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tender",
+       "humbled"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-josiah-q04",
+    "passage": "w10-quiz-josiah",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "What shows that Josiah wanted his people to change too, not only himself?",
+    "options": [
+     {
+      "text": "He read the book to everyone and led them in a promise",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He sent Shaphan back to count the silver a second time",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He asked Huldah to be queen in his place over Judah",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He kept the book in the palace where only he could see it",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "all"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "all",
+       "covenant"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "all",
+       "everyone",
+       "covenant"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-josiah-q05",
+    "passage": "w10-quiz-josiah",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "CS6.3"
+    ],
+    "stem": "Why does the writer mention that everyone, small and great, or all the people, heard the book?",
+    "options": [
+     {
+      "text": "To show that only important people could understand it",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "To show that God’s words were meant for the whole nation",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To show that the people had written the book themselves",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To explain how large the house of the Lord had become",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "all"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "all"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "all",
+       "everyone"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w10-quiz-builders",
+  "title": "Two Builders",
+  "genre": "poem",
+  "scripture": [
+   "Matthew 7:24-27"
+  ],
+  "week": 10,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Whoever hears Jesus’ words and does them is like a wise man who built his house on a rock",
+   "F2": "The rain came down, the floods came and the winds blew and beat on the house",
+   "F3": "The house on the rock did not fall, because it was founded on the rock",
+   "F4": "Whoever hears and does not do them is like a foolish man who built on sand",
+   "F5": "The same rain, floods and winds came to the second house",
+   "F6": "The house on the sand fell, and its fall was great"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Come listen to a story",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "That Jesus told one day:",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "A man who hears and does his words",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Is like a man who’ll say,",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"I’ll build upon the solid rock.\"",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He dug and set it tight.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The wise man built his house up there",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "And finished it just right.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Then down, down, down the rain came,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The floods rose all around,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The winds went whoosh and hit the house,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "It shook with every sound.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "It did not fall. It did not slide.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "It did not even rock,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Because the man had set it firm",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Upon the solid rock.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Another man heard all the words",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "But did not do a thing.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "He built his house upon the sand",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "And then sat down to sing.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "The same old rain came pouring down,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "The same wild winds blew past,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "And CRASH! the house upon the sand",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "Came tumbling down at last.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "He told it to the listening crowd",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Upon a grassy hill:",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"The one who hears these words of mine,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "And does them faithful still,",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Is like a wise and careful man",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Who would not build in haste,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "But laid his house upon the rock",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "And let no stone go to waste.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The clouds rolled in, the heavens broke,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The rivers leapt their banks,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The gale came shouldering at the door",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "And rattled all the planks.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Yet there it stood when all was done,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Unshaken, dry and whole,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "For under every wall there lay",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "A rock that would not roll.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "His neighbour also heard the words",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "And nodded at the end,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Then did exactly as he pleased,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "And built on sand, my friend.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "The very storm that struck the first",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "Now struck the second too;",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "It did not pick the foolish man,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "It came as storms will do.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "The sand slid out from under him,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "The beams began to groan,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "And great indeed was that house’s fall",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "That had no ground of stone.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "So when you hear a word that’s good,",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "Don’t only nod your head;",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "Go dig until you find the rock",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "And do the thing it said.",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Two men once heard the selfsame words,",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "The same from start to end;",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "They might have sat there side by side",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "As neighbour and as friend.",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The first one did not only hear;",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "He put the words to work,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "And dug until he met the rock",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Where hidden weaknesses lurk.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The second found a level beach,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "So smooth, so soft, so near;",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"Why sweat,\" said he, \"to break the stone?",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "A house will stand right here.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "From either window, either man",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Looked out on skies of blue,",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "And who, in such a gentle month,",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Could tell between the two?",
+      "facts": [
+       "F1",
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "But rain will come. It came that night",
+      "facts": [
+       "F2",
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "In sheets upon the hill;",
+      "facts": [
+       "F2",
+       "F5"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "The torrent rose, the tempest struck",
+      "facts": [
+       "F2",
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "And would not then be still.",
+      "facts": [
+       "F2",
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "It hammered hard on both alike;",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "It spared no roof or wall;",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "The house that rested on the rock",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "Was beaten, but did not fall.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "The other, lovely to the eye,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "Gave way from floor to crown,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "And great and terrible the noise",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "With which it tumbled down.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "So do not ask which house looked best",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "When all the days were fair;",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "Ask what was underneath it, friend,",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "And whether rock was there.",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s33",
+      "text": "For words that only reach the ear,",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s34",
+      "text": "However sweet they sound,",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "Are pretty walls and painted doors",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s36",
+      "text": "With sand for solid ground;",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s37",
+      "text": "But words that travel to the hands",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s38",
+      "text": "And shape the things we do",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s39",
+      "text": "Will stand when all the sky is dark",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s40",
+      "text": "And all the storm breaks through.",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s41",
+      "text": "The builder cannot choose the day",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s42",
+      "text": "On which the flood will rise;",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s43",
+      "text": "He only chooses where to build,",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     },
+     {
+      "id": "s44",
+      "text": "And that is being wise.",
+      "facts": [
+       "F3",
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s45",
+      "text": "And you who listen, small or grown,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s46",
+      "text": "Have ground beneath your feet;",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s47",
+      "text": "So ask if it is rock or sand",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s48",
+      "text": "Before the rain and sleet.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "An original poem written for this lesson, retelling the parable in Matthew 7:24-27 (World English Bible, public domain). It is not Scripture.",
+   "Added by the poet: digging (compare Luke 6:48), the beach, the second man’s speech, the singing, the blue skies and the neighbourliness.",
+   "The grassy hill (B) draws on Matthew 5:1, where Jesus is on a mountain; grass is the poet’s detail.",
+   "Level A “is like a man who’ll say” gives the wise man words that are not in the text."
+  ],
+  "questions": [
+   {
+    "id": "w10-quiz-builders-q01",
+    "passage": "w10-quiz-builders",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why was rock a better place to build than sand?",
+    "options": [
+     {
+      "text": "It held the house firm when the storm came",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "It gave the builder a better view of the beach",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It was much quicker and easier to build on",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "It kept the rain from ever falling on the house",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rock"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rock"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s37",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s38",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s39",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s42",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s43",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s44",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rock"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-builders-q02",
+    "passage": "w10-quiz-builders",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "In the poem, what makes one man wise and the other foolish?",
+    "options": [
+     {
+      "text": "One acts on the words and the other only hears them",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "One has a bigger house and the other a smaller one",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "One hears the words and the other never hears them",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "One likes rain and the other would rather have sun",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "does",
+       "hears",
+       "heard",
+       "do a thing"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "does",
+       "hears",
+       "heard",
+       "pleased"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heard",
+       "work"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-builders-q03",
+    "passage": "w10-quiz-builders",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "What happens to both houses?",
+    "options": [
+     {
+      "text": "They both fall with a great crash",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The same storm beats against them",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They are both left dry and untouched",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They are built by the same man",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "same",
+       "rain"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "storm"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rain",
+       "alike",
+       "both"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-builders-q04",
+    "passage": "w10-quiz-builders",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What might the storm stand for in this poem?",
+    "options": [
+     {
+      "text": "The work needed to dig into a hard rock",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "A rainy day when children must stay indoors",
+      "trap": "wrong-tone",
+      "key": "B"
+     },
+     {
+      "text": "A punishment sent only to people who build",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Hard times that test what a life is built on",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rain",
+       "rock"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "storm",
+       "rock"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s37",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s38",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s39",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s42",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s43",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s44",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s45",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s46",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s47",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s48",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "storm",
+       "rain",
+       "underneath",
+       "rock"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-builders-q05",
+    "passage": "w10-quiz-builders",
+    "type": "C&E",
+    "strands": [
+     "TF6.1",
+     "TF5.3"
+    ],
+    "stem": "Why does the poet end by telling about the second house falling, or ask what was underneath?",
+    "options": [
+     {
+      "text": "To prove that all houses will fall down in the end",
+      "trap": "too-extreme",
+      "key": "A"
+     },
+     {
+      "text": "To tell the reader how to repair a broken wall",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To leave the reader thinking about their own foundation",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To show that the poet enjoys loud crashing noises",
+      "trap": "wrong-tone",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "down"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "fall"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s37",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s38",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s39",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s40",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s41",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s42",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s43",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s44",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s45",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s46",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s47",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s48",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "down",
+       "underneath"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w10-quiz-jairus",
+  "title": "Do Not Be Afraid, Only Believe",
+  "genre": "narrative",
+  "scripture": [
+   "Mark 5:21-24; Mark 5:35-43"
+  ],
+  "week": 10,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Jairus, a ruler of the synagogue, fell at Jesus’ feet and begged him to come because his little daughter was at the point of death",
+   "F2": "Jesus went with him, and a great crowd followed",
+   "F3": "People came from the house saying, “Your daughter is dead. Why bother the Teacher any more?”",
+   "F4": "Jesus said, “Don’t be afraid, only believe”",
+   "F5": "At the house there was weeping and wailing, and Jesus said the child was not dead but asleep",
+   "F6": "They laughed at him, so he put them all out",
+   "F7": "Jesus took her by the hand and said, “Talitha cumi”, which means “Girl, get up”",
+   "F8": "The girl got up at once and walked, they were amazed, and Jesus told them to give her something to eat"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Jairus was a leader at the place where people met to worship.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "His little girl was very, very ill.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He fell at Jesus’ feet and begged him to come.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "So Jesus went with him, and a big crowd came too.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "On the way, some people arrived with sad news.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"Your daughter is dead,\" they said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"Do not trouble the Teacher any more.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "But Jesus said to Jairus, \"Don’t be afraid. Only believe.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "At the house, people were crying loudly.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Jesus said, \"The child is not dead. She is asleep.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "They laughed at him.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "So he sent them all outside.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "He took the girl by the hand.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "\"Little girl, get up!\" he said.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "At once she stood up and walked!",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Everyone was amazed.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Jesus told them to give her something to eat.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "A crowd had gathered round Jesus by the lake when a man named Jairus, one of the rulers of the synagogue, pushed through and fell at his feet.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"My little daughter is at the point of death,\" he pleaded.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Please come and lay your hands on her.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Jesus went with him at once, and the great crowd followed, pressing around him.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Before they arrived, messengers came from the ruler’s house.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"Your daughter is dead,\" they said.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"Why bother the Teacher any more?\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Jesus heard it, and he turned to the father.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"Don’t be afraid, only believe,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The house was full of noise, with people weeping and wailing.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "\"The child is not dead,\" Jesus told them, \"but is asleep.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "They laughed him to scorn.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He put every one of them outside, and took only the child’s parents and his three companions into the room.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Then he took her hand and said, \"Talitha cumi!\" which means, \"Girl, I tell you, get up!\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Immediately the girl, who was twelve years old, rose up and walked.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Those who saw it were amazed, and Jesus, thoughtful to the last, told them to give her something to eat.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Rulers of the synagogue were respected men, not given to throwing themselves on the ground in public.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Yet when his little daughter lay at the point of death, Jairus fell at the feet of Jesus and begged him, again and again, to come.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Jesus went, with a great multitude thronging him on every side.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Every delay along that crowded road must have been agony to the father.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then came the words he dreaded.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"Your daughter is dead,\" said people from his house.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"Why bother the Teacher any more?\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "It sounded like the end of the matter.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Jesus, however, spoke before despair could take hold: \"Don’t be afraid, only believe.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "They found an uproar at the door, with weeping and loud wailing.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "\"Why do you make an uproar and weep?\" Jesus asked.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "\"The child is not dead, but is asleep.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The mourners’ tears turned to mocking laughter,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "and he sent the whole lot of them outside before he went in with her parents and three of his disciples.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "There was no shouting and no show.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "He took her by the hand and said, \"Talitha cumi,\" words that mean, \"Girl, I tell you, get up.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "At once she got up and walked about,",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "and they were overwhelmed with amazement.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Then, in the middle of the wonder, came the most homely instruction imaginable: she should be given something to eat.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "A father who had been told that there was no more hope was now being asked to find his daughter some supper.",
+      "facts": []
+     },
+     {
+      "id": "s21",
+      "text": "Few endings in all the Gospel accounts are so full of joy and yet so ordinary.",
+      "facts": []
+     },
+     {
+      "id": "s22",
+      "text": "She had been given back, and she was hungry, as any child of twelve might be.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Based on Mark 5:21-24 and 5:35-43, World English Bible (public domain). The healing of the woman (5:25-34), which happens on the way, is left out.",
+   "Narrator or opinion: the respect given to rulers, “thoughtful to the last”, “no shouting and no show”, “homely instruction”.",
+   "Hedged: “must have been agony” (C). The delay it refers to is in the verses left out.",
+   "Mark records the girl’s age (5:42).",
+   "Added: “supper” and her being hungry (C)."
+  ],
+  "questions": [
+   {
+    "id": "w10-quiz-jairus-q01",
+    "passage": "w10-quiz-jairus",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did Jairus do when he came to Jesus?",
+    "options": [
+     {
+      "text": "He asked him to teach at the synagogue",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "He fell at his feet and begged for help",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He sent messengers to speak in his place",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "He laughed at him in front of the crowd",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feet",
+       "begged",
+       "beg"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feet",
+       "pleaded"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "feet",
+       "begged",
+       "beg"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-jairus-q02",
+    "passage": "w10-quiz-jairus",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why did the messengers say not to bother the Teacher?",
+    "options": [
+     {
+      "text": "They thought it was too late for him to help",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "They did not know where Jairus and Jesus were",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They thought the girl had already got better",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They wanted Jesus to stay and rest by the lake",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dead",
+       "trouble"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bother"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bother"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-jairus-q03",
+    "passage": "w10-quiz-jairus",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does “amazed” mean when the people saw the girl walking?",
+    "options": [
+     {
+      "text": "Lost and unsure which way to walk",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Feeling cross that they had been sent out",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Feeling bored and ready to go home",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Filled with great surprise and wonder",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "amazed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "amazed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "amazement"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-jairus-q04",
+    "passage": "w10-quiz-jairus",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "Why were Jesus’ words to Jairus so important at that moment?",
+    "options": [
+     {
+      "text": "Jairus had never before heard Jesus speaking",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Jairus had decided to send Jesus away at once",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Jairus had just been told there was no hope",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Jairus was about to fall over in the crowd",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe",
+       "dead"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10-quiz-jairus-q05",
+    "passage": "w10-quiz-jairus",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What is the main idea of this story?",
+    "options": [
+     {
+      "text": "Crowds often slow down people who are in a hurry",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "Jesus has power even over death, so he can be trusted",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "People who cry loudly are usually telling the truth",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Children should always eat after they have been ill",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe",
+       "get up",
+       "walked"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe",
+       "get up",
+       "walked"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "believe",
+       "get up",
+       "walked"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

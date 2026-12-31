@@ -1,0 +1,4465 @@
+[
+ {
+  "id": "w10p2-whirlwind",
+  "title": "Elijah Taken Up by a Whirlwind",
+  "genre": "narrative",
+  "scripture": [
+   "2 Kings 2:1-14"
+  ],
+  "week": "10p2",
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The time came for the Lord to take Elijah up to heaven",
+   "F2": "Three times Elijah told Elisha to stay, and Elisha said, “I will not leave you”",
+   "F3": "Elijah struck the Jordan with his mantle, the water divided and they crossed on dry ground",
+   "F4": "Elisha asked for a double portion of Elijah’s spirit",
+   "F5": "Elijah said Elisha would have it if he saw him being taken",
+   "F6": "A chariot and horses of fire separated them, and Elijah went up by a whirlwind",
+   "F7": "Elisha cried out, tore his clothes and picked up the mantle that had fallen",
+   "F8": "Elisha struck the water with the mantle, and it divided again"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The day had come for God to take Elijah up to heaven.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Elijah told his helper, Elisha, to stay behind.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He told him three times.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Each time Elisha said, \"I will not leave you.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "They came to the Jordan River.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Elijah rolled up his cloak and hit the water.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The water split apart, and they walked across on dry ground.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "\"What can I do for you before I go?\" asked Elijah.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "Elisha said, \"Please give me a double share of your spirit.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"That is a hard thing,\" said Elijah.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "\"If you see me go, you will have it.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "As they walked and talked, a chariot and horses of fire came between them.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Elijah went up to heaven in a whirlwind.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Elisha saw it and cried out.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He tore his clothes.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Then he picked up the cloak that had fallen.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "He went back to the river and hit the water with it.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "The water split apart again!",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The time had come for the Lord to take Elijah up to heaven by a whirlwind, and Elisha would not let him out of his sight.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "At Gilgal, again at Bethel and once more at Jericho, Elijah asked the younger man to stay behind.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Every time the answer was the same: \"I will not leave you.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "When they reached the Jordan, Elijah took his mantle, folded it and struck the water.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "It divided to this side and that, so that the two of them crossed on dry ground.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "On the far bank Elijah said, \"Ask what I shall do for you, before I am taken from you.\"",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Elisha did not ask for money or an easy life.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"Please let a double portion of your spirit be on me,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"You have asked a hard thing,\" Elijah replied.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "\"If you see me when I am taken from you, it shall be so for you.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "They walked on, still talking.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Suddenly a chariot of fire and horses of fire came and parted them, and Elijah went up by a whirlwind into heaven.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Elisha saw it.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "He cried, \"My father, my father!\" and tore his own clothes in grief.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Then he took up the mantle that had fallen from Elijah.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Back at the river, he struck the water and asked, \"Where is the Lord, the God of Elijah?\"",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Once more the waters parted, and Elisha went over.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some goodbyes are known about beforehand, and that does not make them easier.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "The day had arrived when the Lord would take Elijah up into heaven, and Elisha seemed determined to share every step that was left.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Three times, on the road from Gilgal to Bethel to Jericho, the old prophet urged him to stay where he was.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Three times Elisha answered with the same stubborn loyalty: \"I will not leave you.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "At the Jordan, Elijah rolled up his mantle like a rod and struck the river,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "and the waters drew apart to the right and to the left, leaving a dry path for two travellers.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "It was on the other side that Elijah made his offer.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "His companion might have asked for almost anything, yet what he wanted was a double portion of Elijah’s spirit, as an eldest son received a double share from his father.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"You have asked a hard thing,\" said Elijah, for such a gift was not his to hand out, and he gave a sign: if Elisha saw him taken, it would be granted.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Then, in the middle of their talk, fire came between them in the shape of a chariot and horses, and a whirlwind swept Elijah up into heaven.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "\"My father, my father!\" cried Elisha, and he tore his clothes.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "At his feet lay the thing his master had left behind, the mantle, and he stooped and picked it up.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Would anything happen if he used it?",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Standing on the bank, he struck the water and called on the God of Elijah.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The river parted as before, and Elisha walked through, no longer only the helper.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The master had gone, but the God of the master had not.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Based on 2 Kings 2:1-14, World English Bible (public domain). The sons of the prophets (2:3, 5, 7) are left out.",
+   "Narrator or opinion: opening reflection, “stubborn loyalty”, “no longer only the helper”.",
+   "Background: the eldest son’s double share comes from Deuteronomy 21:17 and is not stated in this passage. “Not his to hand out” is the writer’s reading of “a hard thing”."
+  ],
+  "questions": [
+   {
+    "id": "w10p2-whirlwind-q01",
+    "passage": "w10p2-whirlwind",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did Elisha say each time he was told to stay?",
+    "options": [
+     {
+      "text": "That he would wait beside the river",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "That he was too tired to walk on",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "That he would go home to his family",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "That he would not leave Elijah",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leave",
+       "stay"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leave",
+       "stay"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leave",
+       "stay"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-whirlwind-q02",
+    "passage": "w10p2-whirlwind",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "What does Elisha’s answer each time show about him?",
+    "options": [
+     {
+      "text": "He did not believe what Elijah said",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was very loyal to Elijah",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He was lost and needed a guide",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He wanted to prove that he was faster",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leave"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leave"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leave",
+       "loyalty"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-whirlwind-q03",
+    "passage": "w10p2-whirlwind",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why did Elisha tear his clothes?",
+    "options": [
+     {
+      "text": "He wanted to make a new mantle from them",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "His clothes had caught on the chariot",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He was cheering because he had won",
+      "trap": "wrong-tone",
+      "key": "C"
+     },
+     {
+      "text": "He was deeply upset that Elijah had gone",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tore",
+       "cried"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tore",
+       "cried",
+       "grief"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "tore",
+       "cried"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-whirlwind-q04",
+    "passage": "w10p2-whirlwind",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "How do we know Elisha received what he asked for?",
+    "options": [
+     {
+      "text": "Elijah came back to tell him that the gift was his",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He was given a chariot and horses of his own to drive",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He saw Elijah go, and later the river parted for him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He asked for it three times at three different places",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saw",
+       "see",
+       "again"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "see",
+       "parted",
+       "Once more"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saw",
+       "parted",
+       "as before"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-whirlwind-q05",
+    "passage": "w10p2-whirlwind",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "TF5.1"
+    ],
+    "stem": "Why does the writer repeat “I will not leave you” or the three requests?",
+    "options": [
+     {
+      "text": "To count the miles the two men walked",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To show that Elijah could not hear well",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To stress how determined Elisha was",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "To show that Elisha kept changing his mind",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "three",
+       "Each"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Every"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Three"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w10p2-mizpah",
+  "title": "Thunder at Mizpah",
+  "genre": "recount",
+  "scripture": [
+   "1 Samuel 7:7-13"
+  ],
+  "week": "10p2",
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The Philistines heard the Israelites had gathered at Mizpah and came up against them",
+   "F2": "The Israelites were afraid",
+   "F3": "They asked Samuel not to stop crying to the Lord for them",
+   "F4": "Samuel offered a lamb and cried to the Lord, and the Lord answered him",
+   "F5": "As the Philistines drew near, the Lord thundered with a great thunder and threw them into confusion",
+   "F6": "The men of Israel pursued the Philistines",
+   "F7": "Samuel set up a stone and called it Ebenezer, saying, “The Lord helped us until now”"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The people of Israel met together at Mizpah.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Their enemies, the Philistines, heard about it and came to fight them.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "The people were very afraid.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Don’t stop crying to the Lord for us!\" they said to Samuel.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Ask the Lord our God to save us.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Samuel took a young lamb and offered it to God.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He called out to the Lord for Israel, and the Lord answered him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The Philistines came closer and closer.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Then the Lord sent a great clap of thunder.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The enemy soldiers were so mixed up that they could not fight well.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The men of Israel ran out from Mizpah and chased them away.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "After this, Samuel set up a big stone.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He named it Ebenezer, which means \"stone of help\".",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"The Lord has helped us up to now,\" he said.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Samuel had called the people of Israel to Mizpah, where they admitted that they had done wrong and turned back to the Lord.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "When the Philistines heard of the gathering, their lords marched up to attack.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "News of the advancing army filled the Israelites with fear.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "They had no plan of their own, so they turned to Samuel.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"Don’t stop crying to the Lord our God for us,\" they pleaded, \"that he will save us.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Samuel took a suckling lamb and offered it as a burnt offering.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Then he cried to the Lord on behalf of Israel, and the Lord answered him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "While Samuel was still offering, the Philistines drew near to do battle.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "At that moment the Lord thundered with a mighty thunder, and the enemy army was thrown into confusion.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Seeing this, the men of Israel poured out of Mizpah and pursued the Philistines.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Afterwards Samuel took a stone and set it up as a marker.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He called it Ebenezer, the stone of help, and said, \"The Lord helped us until now.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Anyone who passed it could remember what had happened there.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "The name looked backwards to the thunder and forwards to whatever came next.",
+      "facts": []
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It was a poor moment for an attack, or so it must have seemed to the crowd at Mizpah.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "They had gathered to fast and to confess their wrongs, not to fight, when the lords of the Philistines, hearing of the assembly, came up against them.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Fear ran through the camp.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Yet notice where the people turned.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "They did not ask Samuel for swords or a clever plan; they begged him not to cease crying to the Lord their God for them.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Samuel took a young lamb, offered it wholly to the Lord, and prayed for Israel, and the Lord answered him.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The timing is the heart of the account.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "The offering was not yet finished and the Philistines were closing in,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "when the Lord thundered with a great thunder over them and threw them into such confusion that their attack fell apart.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Only then did the men of Israel go out from Mizpah and chase their enemies along the road.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The battle had been turned before they took a step.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Victories are quickly forgotten, and perhaps Samuel knew it.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "He set up a stone and gave it a name, Ebenezer, meaning stone of help,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "with the words, \"The Lord helped us until now.\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "A child might ask, years later, why that stone stood there, and someone would have a story to tell.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "They would tell of an empty-handed crowd, of a prayer and a lamb, and of a sky that suddenly roared.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "The words \"until now\" are worth noticing, for they look back with thanks and leave the road ahead open.",
+      "facts": []
+     },
+     {
+      "id": "s18",
+      "text": "A people who remembered that might find it easier to ask for help the next time.",
+      "facts": []
+     },
+     {
+      "id": "s19",
+      "text": "It is far easier to set up a stone than to keep on remembering what it was for.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Based on 1 Samuel 7:7-13 (with 7:5-6 for the gathering), World English Bible (public domain). Those struck down in the pursuit are not mentioned.",
+   "Narrator or opinion: “poor moment”, “the timing is the heart”, “the battle had been turned before they took a step”.",
+   "Hedged: “so it must have seemed”, “perhaps Samuel knew it”. The child asking about the stone is imagined, as are “had no plan of their own” and “empty-handed crowd”."
+  ],
+  "questions": [
+   {
+    "id": "w10p2-mizpah-q01",
+    "passage": "w10p2-mizpah",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What did the people ask Samuel to keep doing?",
+    "options": [
+     {
+      "text": "Crying because he was so afraid",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Praying to the Lord for them",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "Watching the road for the enemy",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Leading them into the battle",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crying"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crying"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crying"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-mizpah-q02",
+    "passage": "w10p2-mizpah",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "What made the Philistines unable to carry on their attack?",
+    "options": [
+     {
+      "text": "A wall that the Israelites had built around Mizpah",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Great thunder sent by the Lord threw them into confusion",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "A heavy stone that Samuel had placed across the road",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Samuel’s offering of a lamb made them feel sorry",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thunder",
+       "mixed up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thunder",
+       "confusion"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "thunder",
+       "confusion"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-mizpah-q03",
+    "passage": "w10p2-mizpah",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does the name “Ebenezer” help people to do?",
+    "options": [
+     {
+      "text": "Count how many stones were in Mizpah",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "Find the best place to keep their lambs",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Remember that God had helped them",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Forget the day the enemy came near",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "help",
+       "helped"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "help",
+       "helped"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "help",
+       "helped"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-mizpah-q04",
+    "passage": "w10p2-mizpah",
+    "type": "CI",
+    "strands": [
+     "CS5.2",
+     "CS6.2"
+    ],
+    "stem": "Which is the best summary of what happened?",
+    "options": [
+     {
+      "text": "The people heard loud thunder and were so frightened that they went home",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The people were afraid, Samuel prayed, God acted and Israel remembered",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The people made a clever plan, fought hard and won by their own strength",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Samuel set up a stone, and then the Philistines came to knock it over",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "afraid",
+       "answered",
+       "thunder",
+       "helped"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "answered",
+       "thunder",
+       "helped"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "answered",
+       "thunder",
+       "helped",
+       "Fear"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w10p2-voice",
+  "title": "The Small Voice on the Mountain",
+  "genre": "poem",
+  "scripture": [
+   "1 Kings 19:9-13"
+  ],
+  "week": "10p2",
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Elijah stayed the night in a cave on the mountain",
+   "F2": "God asked, “What are you doing here, Elijah?”",
+   "F3": "A great and strong wind broke rocks, but the Lord was not in the wind",
+   "F4": "After the wind came an earthquake, but the Lord was not in the earthquake",
+   "F5": "After the earthquake came a fire, but the Lord was not in the fire",
+   "F6": "After the fire came a still small voice",
+   "F7": "When Elijah heard it he wrapped his face in his mantle and went to the mouth of the cave"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "The night was dark, the cave was deep,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Elijah lay inside.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"What are you doing here?\" God asked.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"Why did you run and hide?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "A wind came roaring up the hill,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "It cracked the rocks in two,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "But God was not inside the wind",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "That howled and tore and blew.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The ground began to shake and jump,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "It rumbled like a drum,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "But God was not inside the quake;",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Elijah waited, dumb.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "A fire leapt up with crackling tongues",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "And painted all things red,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "But God was not inside the fire",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "That danced above his head.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "And then there came a little sound,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "A voice so still and small.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "It did not roar, it did not crash,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "It hardly spoke at all.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "Elijah heard, and hid his face,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "His cloak pulled round him tight,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "And stepped out to the cave’s wide mouth",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "To listen in the night.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "High on the mountain, cold and tired,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Elijah made his bed",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Within a cave of silent stone",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "With rock above his head.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Then came a question in the dark,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "A question plain and clear:",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"You who have run so far, so fast,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Elijah, why are you here?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "First came the wind, a mighty wind",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "That ripped the mountain’s side",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "And flung the broken boulders down;",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The Lord was not inside.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Next came the quake that heaved the floor",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "And set the cliffs astir;",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The mountain groaned from root to crown;",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "The Lord was not in there.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Then came the fire, a hungry blaze",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "That leapt from ledge to ledge",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "And lit the sky with angry gold;",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "The Lord was not in its blaze.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "And after all the crash and roar,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "When smoke hung thin and grey,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "There came a still small voice that seemed",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "To brush the noise away.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "No trumpet blew. No thunder rolled.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "Yet when Elijah heard,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "He wrapped his face inside his cloak",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "And trembled at the word.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "He left the shelter of the stone",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "And at the entrance stood,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "For he who had not feared the storm",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "Now bowed beneath his hood.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A man may run until his feet give out",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "And find that he has nowhere left to flee;",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "So, in a hollow of the holy hill,",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Elijah hid where no one else could see.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "But one there was who saw, and asked him why,",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Not shouting as an angry master might:",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"What are you doing here, Elijah?\" came",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The question, quiet, through the folds of night.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "A wind arose that took the mountain’s throat",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "And shook it till the granite split apart;",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "Such strength! And yet the Lord was not in that,",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "For all its fury and its wild art.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "An earthquake followed, heaving from below,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "As though the world had turned upon its bed;",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The stones leapt up like startled mountain goats,",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "But still the Lord was not in it at all.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "Then fire came striding over ridge and rock,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "A golden giant, roaring as it came;",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "It painted all the sky with furious light,",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "And yet the Lord was nowhere in the flame.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "Then silence, or a sound so near to it",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "That one must hold his breath to catch its tone:",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "A still small voice, as gentle as a friend",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s24",
+      "text": "Who speaks when you believe you are alone.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s25",
+      "text": "The wind had not undone him, nor the quake,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s26",
+      "text": "Nor all the blazing anger of the air;",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s27",
+      "text": "Yet at that whisper he drew up his cloak,",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s28",
+      "text": "And hid his face, and stood in wonder there.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s29",
+      "text": "He did not hear an army or a shout,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s30",
+      "text": "No herald marched ahead to clear the way;",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s31",
+      "text": "The greatest things may come with quiet feet,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s32",
+      "text": "And wait for us to hush what we would say.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s33",
+      "text": "So if the day is loud and you are small,",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s34",
+      "text": "Remember who was waiting in the hill;",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s35",
+      "text": "The voice that did not need to shout at all",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s36",
+      "text": "Was worth the climb, and worth the standing still.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "An original poem written for this lesson. It is not Scripture; its pictures (drum, goats, giant, friend, smoke) belong to the poet.",
+   "Events: 1 Kings 19:9-13, World English Bible (public domain). Elijah’s reply (19:10) is left out. The added verses at the end of each level are the poet’s reflection.",
+   "Added: “Why did you run and hide?” (A) and “You who have run so far” (B) extend God’s question; Elijah had fled (19:3). “Trembled”, “cold and tired” and “dumb” are the poet’s.",
+   "Scripture ledger note for the teacher: compare the poem’s question with the exact words in 19:9."
+  ],
+  "questions": [
+   {
+    "id": "w10p2-voice-q01",
+    "passage": "w10p2-voice",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where was Elijah when the question was asked?",
+    "options": [
+     {
+      "text": "Inside a cave on a mountain",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Beside a fire in a wide valley",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "On a boat in a stormy wind",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "In a tent near the river",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cave"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cave",
+       "mountain"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hollow"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-voice-q02",
+    "passage": "w10p2-voice",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "What is shown by saying that God was not in the wind, quake or fire?",
+    "options": [
+     {
+      "text": "God did not know that those things were happening on the hill",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "God was too weak to do anything as loud as a great storm",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "God did not speak to Elijah through those loud and mighty things",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Elijah had made up the wind, the quake and the fire in his sleep",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not inside",
+       "not in"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not inside",
+       "not in"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not in"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-voice-q03",
+    "passage": "w10p2-voice",
+    "type": "C&E",
+    "strands": [
+     "TF5.3",
+     "TF5.2"
+    ],
+    "stem": "Why does the poet put the loud things before the small voice?",
+    "options": [
+     {
+      "text": "To teach the reader how an earthquake begins",
+      "trap": "wrong-tone",
+      "key": "A"
+     },
+     {
+      "text": "To show that the voice was the loudest of them all",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "To show that the order did not matter at all",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "To make the quiet voice stand out more strongly",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "quake",
+       "fire",
+       "voice"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "quake",
+       "fire",
+       "voice"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "wind",
+       "quake",
+       "fire",
+       "voice"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-voice-q04",
+    "passage": "w10p2-voice",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What idea about God does the poem leave with the reader?",
+    "options": [
+     {
+      "text": "God is pleased when people run away and hide in caves",
+      "trap": "too-extreme",
+      "key": "A"
+     },
+     {
+      "text": "God can speak gently to someone who is alone and afraid",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "God only speaks to people when there is a great fire",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "God is mostly interested in mountains and the weather",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "still",
+       "small"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "still",
+       "small"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s24",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s25",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s26",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s27",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s28",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s29",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s30",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s31",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s32",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s33",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s34",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s35",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s36",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "still",
+       "small",
+       "gentle"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w10p2-cliff",
+  "title": "Jonathan Climbs the Cliff",
+  "genre": "narrative",
+  "scripture": [
+   "1 Samuel 14:1-16"
+  ],
+  "week": "10p2",
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Jonathan told his young armour-bearer they would cross to the Philistine outpost, without telling his father",
+   "F2": "There were sharp rocky crags on both sides of the pass",
+   "F3": "Jonathan said nothing could stop the Lord from saving, by many or by few",
+   "F4": "The armour-bearer said, “I am with you”",
+   "F5": "Jonathan set a sign: if the Philistines said “Come up to us”, the Lord had given them into their hand",
+   "F6": "The Philistines mocked them and said, “Come up to us”",
+   "F7": "Jonathan climbed up on his hands and feet, his armour-bearer behind him, and they overcame the guards",
+   "F8": "There was trembling in the camp, and the earth quaked"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Jonathan was King Saul’s son.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "One day he said to the young man who carried his armour, \"Come on, let us go over to the enemy camp.\"",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He did not tell his father.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "To get there, they had to pass between two sharp, rocky cliffs.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"God can save by many people or by few,\" said Jonathan.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"I am with you,\" said the young man.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Jonathan had an idea for a sign.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"If they say, ‘Come up to us,’ we will climb,\" he said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"That will mean the Lord has given them to us.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The two of them let the enemy see them.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "The soldiers laughed at them.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Come up to us!\" they shouted.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "So Jonathan climbed up on his hands and feet.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "His helper came behind him.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "At the top they beat the guards.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then fear spread through the whole enemy camp.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Even the ground shook!",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Saul’s army was waiting, and the Philistines held a strong position across a steep pass.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Without telling his father, Jonathan said to the young man who carried his armour, \"Come, and let us go over to the Philistines’ garrison.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "It was no gentle stroll.",
+      "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "A sharp crag rose on one side of the pass and another on the other.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"It may be that the Lord will work for us,\" said Jonathan, \"for nothing can stop the Lord from saving by many or by few.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "His companion did not hesitate.",
+      "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "\"Do all that is in your heart,\" he answered.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"See, I am with you.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Jonathan proposed a sign.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "If the guards told them to wait, they would stay where they were, but if the guards said, \"Come up to us,\" they would go up, because the Lord had delivered the enemy into their hand.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "When the two showed themselves, the Philistines sneered that Hebrews were creeping out of their holes.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Come up to us,\" they called, \"and we will show you something!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "That was the sign.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Jonathan scrambled up on his hands and feet, his armour-bearer close behind, and together they overcame the men of the outpost.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Panic swept through the camp and the field, and the earth itself quaked.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Armies sometimes sit and stare at each other for a very long while.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Jonathan, the king’s son, was not one for staring.",
+      "facts": []
+     },
+     {
+      "id": "s3",
+      "text": "Saying nothing to his father, he invited the young man who bore his armour to cross with him to the Philistine outpost.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The route was enough to discourage anyone: a rocky crag jutted up on the one side and another faced it across the pass, each sharp as a tooth.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "What Jonathan said next explains why he dared.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "\"There is no restraint on the Lord to save by many or by few.\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He did not claim to know for certain what God would do, only that two men were not too few for God to use.",
+      "facts": []
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The answer he received is one of the finest things a friend can say: \"Behold, I am with you.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Before climbing, Jonathan agreed on a sign.",
+      "facts": []
+     },
+     {
+      "id": "s10",
+      "text": "Should the sentries order them to wait, they would wait; should they say, \"Come up to us,\" it would show that the Lord had given the enemy into their hand.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The Philistines, seeing only two Hebrews below, jeered that they were creeping out of the holes where they had been hiding, and dared them, \"Come up to us!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "They could not have chosen worse words.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Up went Jonathan on hands and feet, his armour-bearer after him, and at the top the guards fell before the pair.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "What two men began did not stay small.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "A trembling ran through the camp, the raiders and the field alike, and the very ground quaked beneath them.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Before long the watchmen of Saul, looking across, could see the great crowd melting away.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "Nobody who had sat waiting that morning could have guessed how the day would turn, or that it would begin with one young man and a friend who was willing to go with him.",
+      "facts": []
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Based on 1 Samuel 14:1-16, World English Bible (public domain). The number struck down (14:14) is left out, and the fighting is stated briefly.",
+   "Narrator or opinion: the opening about armies staring, “sharp as a tooth”, “one of the finest things a friend can say”, “could not have chosen worse words”.",
+   "B “Saul’s army was waiting” sets the scene from 14:2.",
+   "The crags are named Bozez and Seneh (14:4)."
+  ],
+  "questions": [
+   {
+    "id": "w10p2-cliff-q01",
+    "passage": "w10p2-cliff",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Who went with Jonathan to the enemy outpost?",
+    "options": [
+     {
+      "text": "His father, King Saul",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "A guard from the Philistine camp",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "A large group of soldiers",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "The young man who carried his armour",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "armour"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "armour"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "armour"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-cliff-q02",
+    "passage": "w10p2-cliff",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does “by many or by few” mean in Jonathan’s words?",
+    "options": [
+     {
+      "text": "God does not need a big army to save",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Few people would ever believe his story",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "God will only help when an army is huge",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "Jonathan wanted to count the enemy first",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "many",
+       "few"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "many",
+       "few"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "many",
+       "few"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-cliff-q03",
+    "passage": "w10p2-cliff",
+    "type": "LI",
+    "strands": [
+     "CS5.1",
+     "CS5.3"
+    ],
+    "stem": "Why did the Philistines’ words “Come up to us” make Jonathan climb?",
+    "options": [
+     {
+      "text": "They matched the sign that meant God would give them success",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "They were a friendly invitation to share a meal at the top",
+      "trap": "wrong-tone",
+      "key": "B"
+     },
+     {
+      "text": "They showed that the guards had run away from the outpost",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They were an order from King Saul that he had to obey at once",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Come up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Come up"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Come up"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-cliff-q04",
+    "passage": "w10p2-cliff",
+    "type": "CI",
+    "strands": [
+     "CS5.3",
+     "CS6.2"
+    ],
+    "stem": "Which two things show that Jonathan and his helper were brave?",
+    "options": [
+     {
+      "text": "They climbed a steep place towards more soldiers than themselves",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "They waited for the whole army before they moved from the camp",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They shouted at the enemy from a safe place far across the pass",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They hid in holes until the Philistine guards had gone to sleep",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "climbed",
+       "cliffs",
+       "hands and feet"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crag",
+       "hands and feet"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crag",
+       "hands and feet"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w10p2-cliff-q05",
+    "passage": "w10p2-cliff",
+    "type": "I&I",
+    "strands": [
+     "CS6.3",
+     "IC6.3"
+    ],
+    "stem": "What does this story suggest about faith and friendship?",
+    "options": [
+     {
+      "text": "Trust in God and a loyal friend can give a person courage",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Only the sons of kings are able to be brave in danger",
+      "trap": "too-extreme",
+      "key": "B"
+     },
+     {
+      "text": "It is best to keep every plan hidden from all other people",
+      "trap": "too-extreme",
+      "key": "C"
+     },
+     {
+      "text": "A good friend always tries to stop you from taking risks",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "with you"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "with you",
+       "Lord"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "with you",
+       "Lord"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]
