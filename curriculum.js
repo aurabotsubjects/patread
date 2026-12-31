@@ -39,7 +39,7 @@ export function statusOf(data, st, studentId) {
   let n = 0, ok = 0;
   for (const [week, all] of Object.entries(data.results)) for (const a of all[studentId]?.answers || []) {
     if (st.id !== 'TD1' && !a.strands?.includes(st.id)) continue;
-    n++; ok += a.correct; weeks.add(week); evidence.push({ week, q: a.qId, correct: a.correct });
+    n++; ok += a.correct; weeks.add(week.slice(0, 3));   // practice tests belong to the same week as that week’s quiz evidence.push({ week, q: a.qId, correct: a.correct });
   }
   const pct = n ? Math.round(100 * ok / n) : 0, enough = n >= t.minQ;
   const quiz = !n ? 'none' : enough && pct >= t.secure && weeks.size >= t.weeks ? 'secure' : enough && pct >= t.developing ? 'developing' : 'building';

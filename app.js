@@ -75,14 +75,15 @@ async function route() {
   let matched = false;
   document.getElementById('class').hidden = location.hash.startsWith('#/join');
   const hash = location.hash, num = x => x ? Number(x) : 1;
+  const qid = x => /p/.test(x) ? x : num(x);
   const routes = [
     [/^#\/week\/(\d+)$/, m => { const n = Number(m[1]); app.innerHTML = WEEKS[n] && n <= OPEN_WEEKS ? week(n) : home(); }],
     [/^#\/lesson(?:\/(\d+))?(?:\/(d[1-5]))?$/, m => lesson(app, m[2] || 'd1', num(m[1]))],
     [/^#\/plan(?:\/(\d+))?(?:\/(d[1-5]))?$/, m => planPage(app, m[2] || 'd1', num(m[1]))],
     [/^#\/print(?:\/(\d+))?$/, m => printPack(app, num(m[1]))],
-    [/^#\/quiz(?:\/(\d+))?$/, m => host(app, num(m[1]))],
-    [/^#\/results(?:\/(\d+))?$/, m => results(app, num(m[1]))],
-    [/^#\/join\/(?:(\d+)\/)?(\w+)$/, m => join(app, m[2], num(m[1]))],
+    [/^#\/quiz(?:\/(\d+(?:p\d)?))?$/, m => host(app, qid(m[1]))],
+    [/^#\/results(?:\/(\d+(?:p\d)?))?$/, m => results(app, qid(m[1]))],
+    [/^#\/join\/(?:(\d+(?:p\d)?)\/)?(\w+)$/, m => join(app, m[2], qid(m[1]))],
     [/^#\/class$/, () => classPage(app)], [/^#\/settings$/, () => settings(app)], [/^#\/map$/, () => map(app)],
   ];
   for (const [re, fn] of routes) { const m = hash.match(re); if (m) { const out = await fn(m); if (typeof out === 'function') leave = out; matched = true; break; } }

@@ -2,7 +2,7 @@ import { loadTexts } from './content.js';
 const PEER = 'https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js', QR = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js';
 import * as store from './store.js';
 import * as fx from './fx.js';
-import { pad } from './weeks.js';
+import { pad, quizName, weekOf } from './weeks.js';
 import { bold } from './content.js';
 const NAMES = { A: '● A Spark', B: '▲ B Torch', C: '■ C Beacon' };
 const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
@@ -32,7 +32,7 @@ export async function host(root, w = 1) {
   const total = bank.flatMap(t => t.questions).length;
   let session;
   let peer, wake;
-  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/${w}">Back</a></p><h2>Quiz ${w}: ${bank.flatMap(t => t.questions).length} questions</h2>
+  root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/${weekOf(w)}">Back</a></p><h2>${quizName(w)}: ${bank.flatMap(t => t.questions).length} questions</h2>
   <p>${roster.length} students on the roster. <a href="#/class">Edit the class and data folder</a></p><p id="folder" role="status"></p>
   <p><button id="go" type="button">Start quiz</button></p><div id="live"></div>
   <h3>Result codes (offline students)</h3><textarea id="imp" rows="2" cols="40" placeholder="Paste a result code"></textarea> <button id="add" type="button">Import code</button>
@@ -71,6 +71,7 @@ export async function host(root, w = 1) {
   };
   q('#add').onclick = async () => {
     let d; try { d = dec(q('#imp').value); } catch { return alert('That code did not work. Copy the whole code again.'); }
+    if (d.w && String(d.w) !== String(w)) return alert(`That code is for ${quizName(d.w)}. Open that one and paste it there.`);
     if (!store.byName(d.n)) return alert(`No student called “${d.n}” is on the roster. Add them on the Class page, then paste the code again.`);
     const ok = await store.saveResult(mark(bank, d.n, d.l, d.a));
     if (ok) q('#imp').value = ''; else alert('The result is held in this browser but is not in your data folder yet. Connect the folder.');
@@ -88,10 +89,10 @@ export async function join(root, code, w = 1) {
   let onSaved, finished, gone;
   const persist = () => { try { localStorage.setItem(KEY, JSON.stringify({ name, level, answers })); } catch {} };
   const note = t => { const m = root.querySelector('#msg'); if (m) m.textContent = t; };
-  root.innerHTML = `<div class="paper"><h2>Quiz ${w}</h2><p>Connecting to your teacher…</p></div>`;
+  root.innerHTML = `<div class="paper"><h2>${quizName(w)}</h2><p>Connecting to your teacher…</p></div>`;
   const form = () => root.innerHTML = `<div class="paper"><h2>Who are you?</h2>${names.length ? names.map(s => `<p><button data-n="${esc(s.name)}" data-l="${s.level}" type="button">${esc(s.name)}</button></p>`).join('') : `<p>Could not reach the teacher’s computer. You can still do the quiz. At the end you will get a code to give your teacher.</p><p><label>Name: <input id="nm" autocomplete="off"></label> Level: ${['A', 'B', 'C'].map(l => `<button data-l2="${l}" type="button">${NAMES[l]}</button>`).join(' ')}</p>`}</div>`;
   const quiz = () => {
-    root.innerHTML = `<div class="paper"><h2>Quiz ${w}</h2><p>Read, then choose. You can change answers.</p>${bank.map(t => `<section><h3>${esc(t.title)}</h3>${t.levels[level].map(p => `<p${t.genre === 'poem' ? ' class="poem"' : ''}>${p.map(s => `<sup>${s.id.slice(1)}</sup>${bold(esc(s.text))}`).join(t.genre === 'poem' ? '<br>' : ' ')}</p>`).join('')}${t.questions.map((q, i) => `<fieldset><legend><b>${i + 1}. ${esc(q.stem)}</b></legend>${q.options.map(o => `<label><input type="radio" name="${q.id}" value="${o.key}"> ${o.key}. ${esc(o.text)}</label><br>`).join('')}</fieldset>`).join('')}</section>`).join('')}<p><button id="fin" type="button">Finish</button></p><p id="msg"></p></div>`;
+    root.innerHTML = `<div class="paper"><h2>${quizName(w)}</h2><p>Read, then choose. You can change answers.</p>${bank.map(t => `<section><h3>${esc(t.title)}</h3>${t.levels[level].map(p => `<p${t.genre === 'poem' ? ' class="poem"' : ''}>${p.map(s => `<sup>${s.id.slice(1)}</sup>${bold(esc(s.text))}`).join(t.genre === 'poem' ? '<br>' : ' ')}</p>`).join('')}${t.questions.map((q, i) => `<fieldset><legend><b>${i + 1}. ${esc(q.stem)}</b></legend>${q.options.map(o => `<label><input type="radio" name="${q.id}" value="${o.key}"> ${o.key}. ${esc(o.text)}</label><br>`).join('')}</fieldset>`).join('')}</section>`).join('')}<p><button id="fin" type="button">Finish</button></p><p id="msg"></p></div>`;
     root.onchange = e => { if (e.target.type !== 'radio') return; answers[e.target.name] = e.target.value; persist(); conn?.open && conn.send({ t: 'ans', q: e.target.name, key: e.target.value }); };
     for (const [id, key] of Object.entries(answers)) { const r = root.querySelector(`input[name="${id}"][value="${key}"]`); if (r) r.checked = true; }
     const next = [...root.querySelectorAll('fieldset')].find(f => !f.querySelector('input:checked'));
@@ -99,7 +100,7 @@ export async function join(root, code, w = 1) {
     root.querySelector('#fin').onclick = () => {
       const left = total - Object.keys(answers).length;
       if (left && !confirm(`${left} questions have no answer. Finish anyway?`)) return;
-      let ended; const end = ok => ended ||= (finished = true, localStorage.removeItem(KEY), fx.confetti(), fx.sfx('chime'), root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>${ok === true ? 'Your answers are saved. Tell your teacher you are done.' : '<b>Show your teacher this code before you close the page.</b>'}</p><p>Your result code:</p><textarea readonly rows="3" cols="30">${enc({ n: name, l: level, a: answers })}</textarea></div>`);
+      let ended; const end = ok => ended ||= (finished = true, localStorage.removeItem(KEY), fx.confetti(), fx.sfx('chime'), root.innerHTML = `<div class="paper"><h2>Well read!</h2><p>${ok === true ? 'Your answers are saved. Tell your teacher you are done.' : '<b>Show your teacher this code before you close the page.</b>'}</p><p>Your result code:</p><textarea readonly rows="3" cols="30">${enc({ w, n: name, l: level, a: answers })}</textarea></div>`);
       if (conn?.open) { conn.send({ t: 'done' }); setTimeout(end, 6000); onSaved = () => end(true); } else end();
     };
   };

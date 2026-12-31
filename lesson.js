@@ -1,6 +1,6 @@
 import { loadTexts } from './content.js';
 import { pics, scenes, lineArt } from './config.js';
-import { sceneKey } from './weeks.js';
+import { sceneKey, quizName } from './weeks.js';
 import { bold } from './content.js';
 const storyArt = (id, cls) => `<img class="${cls}" src="${scenes[sceneKey(id)]}" alt="" width="800" height="1200">`;
 const DAYS1 = {
@@ -66,7 +66,16 @@ const DAYS9 = {
   d4: { file: 'w09-d4', head: 'What is left out?', sub: 'Week 9, Thursday. We are learning to spot bias by noticing what a speaker leaves out.', how: '<p>Ask: <b>who</b> is speaking? What do they want? What did they <b>not</b> say?</p><p><b>I can</b> name something a speaker leaves out.<br><b>I can</b> say how that changes what a listener thinks.</p>', read: 'Say first that Haman’s words are a one-sided speech meant to do harm, and that the story does not agree with him. Read his report, list what the king is told, then list what the story tells us that he does not.' },
   d5: { file: 'w09-d5', head: 'How does the story work?', sub: 'Week 9, Friday. We are learning to judge how a writer shows a character and builds an ending.', how: '<p>Compare the character at the <b>start</b> and the <b>end</b>. Ask what the writer does to make the ending feel as it does. Then it is quiz time.</p><p><b>I can</b> say how a character is presented.<br><b>I can</b> prove it from two places.</p>', read: 'Ten-minute mini-lesson. Do questions 3 and 4 together, with one proof from the start and one from the end. Then start Quiz 9.' },
 };
-const DAYS = { 9: DAYS9, 8: DAYS8, 7: DAYS7, 1: DAYS1, 2: DAYS2, 3: DAYS3, 4: DAYS4, 5: DAYS5, 6: DAYS6 };
+const card = (h, body) => `<div class="big"><h2>${h}</h2>${body}</div>`;
+const TRAPCARD = card('Five kinds of question', '<p><b>Retrieval:</b> it is stated.<br><b>Local inference:</b> work it out from a few lines.<br><b>Complex inference:</b> join far-apart clues.<br><b>Interpret and integrate:</b> the whole text.<br><b>Critique and evaluate:</b> why the writer did it.</p>');
+const DAYS10 = {
+  d1: { file: 'w10-d1', head: 'Bring it all together', sub: 'Week 10, Monday. We are learning to choose the right reading move for each question.', how: '<p>Name the kind of question. Choose your move. Find the proof. Check the traps.</p><p><b>I can</b> say what a question is asking me to do.<br><b>I can</b> prove my answer.</p>', read: 'Before today, look at the class row on the quiz results and the curriculum map, and pick the two question types the class finds hardest. Spend longest on those. Read each story aloud once.' },
+  d2: { file: 'w10-d1', head: 'Learn from our mistakes', sub: 'Week 10, Tuesday. We are learning why a wrong answer can look right.', how: '<p>Take out Monday’s answers. For each mistake, name the <b>kind of question</b> and the <b>trap</b>.</p><p><b>I can</b> name the trap I fell for.<br><b>I can</b> say what I will do next time.</p>', extra: [TRAPCARD, card('The traps', '<p><b>Matches a word, not the meaning.</b><br><b>Only one small fact.</b><br><b>The opposite.</b><br><b>Not in the text.</b><br><b>In the text, but not the answer.</b><br><b>The wrong tone. Too extreme.</b></p>'), card('My tally', '<p>Draw two columns: <b>kind of question</b> and <b>trap</b>. Put a mark for every mistake from Monday. Circle the biggest one.</p>')], read: 'Students need Monday’s marked pages. Show the three cards, let them tally, then walk back through only the questions most students missed. Ask for the trap before the right answer. Mistakes are information, not a mark against anyone.' },
+  d3: { test: '10p1', cover: 'writing-on-wall', head: 'Practice test 1', sub: 'Week 10, Wednesday. We are showing what we can do on our own.', how: '<p>4 texts and 18 questions. Take your time. You may go back.</p><p><b>I can</b> read each text before answering.<br><b>I can</b> check for unanswered questions before I finish.</p>', extra: [card('Test habits', '<p>Read the <b>whole text</b> first.<br>Read the <b>question</b> twice.<br>Go <b>back to the lines</b>.<br>Cross out traps.<br>Never leave a blank.</p>'), card('Stuck?', '<p>Skip it and come back. Rule out what you can. Then choose the best one that the text supports.</p>')], read: 'Do not preview the texts. Start the practice test, show the QR code, and allow about 30 minutes without locking anyone out. Do not help with reading or answers.' },
+  d4: { test: '10p2', cover: 'whirlwind', head: 'Practice test 2', sub: 'Week 10, Thursday. We are using our habits on new texts.', how: '<p>4 more texts and 18 questions, including a poem.</p><p><b>I can</b> use a habit I chose yesterday.<br><b>I can</b> keep going when a question is hard.</p>', extra: [card('One habit', '<p>Before you start, pick <b>one</b> habit to practise today. Say it to your partner.</p>'), card('Reading a poem', '<p>Read it <b>twice</b>: once for the story, once for the pictures. Ask what each picture shows.</p>')], read: 'First spend five minutes on the three most-missed questions from practice test 1 (on its results page). Then start practice test 2. Do not preview the texts.' },
+  d5: { cover: 'burning-bush', head: 'My goal, then Quiz 10', sub: 'Week 10, Friday. We are looking back on ten weeks and choosing one next step.', how: '<p>Think back. Choose one goal. Then it is our last quiz.</p><p><b>I can</b> name something I do better now.<br><b>I can</b> set one goal.</p>', extra: [card('Ten lanterns', '<p>Evidence. Inference. Words and poems. Non-fiction. Clue chains. Big ideas. Purpose. The writer’s choices.</p><p>Which one has grown most for you? Tell your partner why.</p>'), card('My one goal', '<p>Finish this on a card:<br><b>“When I read, I will … so that …”</b></p>'), card('Test day', '<p>Sleep, breakfast, water. Read the whole text. Go back to the lines. A hard question is not a sign you cannot do it.</p><p>Whatever the score, you are more than a score.</p>')], read: 'Keep the reflection to ten minutes. Collect the goal cards; they are useful evidence of student voice. Then start Quiz 10.' },
+};
+const DAYS = { 10: DAYS10, 9: DAYS9, 8: DAYS8, 7: DAYS7, 1: DAYS1, 2: DAYS2, 3: DAYS3, 4: DAYS4, 5: DAYS5, 6: DAYS6 };
 let wk = 1, day = 'd1';
 const img = (name, cls = 'pip') => `<img class="${cls}" src="${pics[name]}" alt="">`;
 let texts, level = 'A', at = 0, step = 0, evidence = true, notes = false, size = 1.6;
@@ -76,6 +85,7 @@ const TYPES = { R: 'Retrieval', LI: 'Local inference', CI: 'Complex inference', 
 const STOP = /^(that|their|with|from|only|about|went|have|much|some|goliath)$/i;
 
 const slides = () => [{ kind: 'title' }, { kind: 'how' },
+  ...(DAYS[wk][day].extra || []).map(html => ({ kind: 'info', html })),
   ...texts.flatMap(t => [{ kind: 'read', t }, ...t.questions.map((q, i) => ({ kind: 'q', t, q, n: i + 1 }))]), { kind: 'end' }];
 
 // The passage, with numbered sentences and optional highlights for one question.
@@ -93,8 +103,11 @@ function passage(t, lv, q, shown = 0) {
 }
 
 function body(s) {
-  if (s.kind === 'title') return `<div class="big titlecard"><div class="txt"><small>${DAYS[wk][day].sub.split('.')[0]}</small><h1>${DAYS[wk][day].head}</h1><p>${DAYS[wk][day].sub.split('. ').slice(1).join('. ')}</p></div>${storyArt(texts[0].id, 'cover')}<img class="fl" src="art/sprite-01.webp" alt="" style="--x:54%;--y:3%;--s:3.6rem"><img class="fl" src="art/sprite-02.webp" alt="" style="--x:58%;--y:60%;--s:2.4rem"><img class="fl" src="art/sprite-04.webp" alt="" style="--x:90%;--y:6%;--s:3rem"></div>`;
+  if (s.kind === 'title') return `<div class="big titlecard"><div class="txt"><small>${DAYS[wk][day].sub.split('.')[0]}</small><h1>${DAYS[wk][day].head}</h1><p>${DAYS[wk][day].sub.split('. ').slice(1).join('. ')}</p></div>${DAYS[wk][day].cover ? `<img class="cover" src="${scenes[DAYS[wk][day].cover]}" alt="" width="800" height="1200">` : storyArt(texts[0].id, 'cover')}<img class="fl" src="art/sprite-01.webp" alt="" style="--x:54%;--y:3%;--s:3.6rem"><img class="fl" src="art/sprite-02.webp" alt="" style="--x:58%;--y:60%;--s:2.4rem"><img class="fl" src="art/sprite-04.webp" alt="" style="--x:90%;--y:6%;--s:3rem"></div>`;
   if (s.kind === 'how') return `<div class="big"><h2>How today works</h2>${DAYS[wk][day].how}</div>`;
+  if (s.kind === 'info') return s.html;
+  const test = DAYS[wk][day].test;
+  if (s.kind === 'end' && test) return `<div class="big">${img('pip-happy')}<h2>Ready?</h2><p><a class="go" href="#/quiz/${test}">Start ${quizName(test)}</a></p><p><a href="#/results/${test}">Results afterwards</a> · <a href="#/week/${wk}">Back to Week ${wk}</a></p></div>`;
   if (s.kind === 'end') return `<div class="big">${img('pip-happy')}<h2>Well read!</h2><p>Which question made you think hardest? Show your partner the line that helped.</p><p><a href="#/week/${wk}">Back to Week ${wk}</a></p>${day === 'd5' ? `<p><a class="go" href="#/quiz/${wk}">Start Quiz ${wk}</a></p>` : ''}</div>`;
   const tabs = `<nav class="tabs">${Object.keys(NAMES).map(l => `<button data-level="${l}" aria-pressed="${l === level}">${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]}</button>`).join('')}</nav>`;
   const text = `<article class="reading">${tabs}${s.kind === 'read' ? storyArt(s.t.id, 'storyart') : ''}<h2>${s.t.title}</h2><small>${s.t.scripture.join('; ')}</small>${passage(s.t, level, s.q, step)}</article>`;
@@ -105,8 +118,8 @@ function body(s) {
 }
 
 function note(s) {
-  if (s.kind === 'read') return DAYS[wk][day].read;
-  if (s.kind !== 'q') return day === 'd1' && wk === 1 ? 'Baseline day: students answer on paper before you reveal anything.' : 'Pairs answer first; then reveal.';
+  if (s.kind === 'read' || s.kind === 'info') return DAYS[wk][day].read;
+  if (s.kind !== 'q') return DAYS[wk][day].test ? DAYS[wk][day].read : day === 'd1' && wk === 1 ? 'Baseline day: students answer on paper before you reveal anything.' : 'Pairs answer first; then reveal.';
   const right = s.q.options.find(o => o.correct);
   return `${TYPES[s.q.type]}. Answer: ${right.key}. ${right.text}. Proof (Level ${level}): sentence ${s.q.evidence[level].spans.map(x => x.sentence.slice(1)).join(', ')}.`;
 }
@@ -133,7 +146,7 @@ function act(key) {
 export async function lesson(root, d = 'd1', w = 1) {
   wk = DAYS[w] ? w : 1;
   day = DAYS[wk][d] ? d : 'd1';
-  texts = await loadTexts(DAYS[wk][day].file);
+  texts = DAYS[wk][day].file ? await loadTexts(DAYS[wk][day].file) : [];
   at = step = 0;
   draw(root);
   const press = k => { if (k) { act(k); draw(root); } };
@@ -149,7 +162,7 @@ export async function lesson(root, d = 'd1', w = 1) {
 
 export async function printPack(root, w = 1) {
   wk = DAYS[w] ? w : 1;
-  texts = (await Promise.all(Object.values(DAYS[wk]).map(d => loadTexts(d.file)))).flat();
+  texts = (await Promise.all([...new Set(Object.values(DAYS[wk]).map(d => d.file).filter(Boolean))].map(loadTexts))).flat();   // practice tests are not printed
   root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/${wk}">Back</a> Print: ${['A', 'B', 'C'].map(l => `<button data-print="${l}">Level ${NAMES[l]}</button>`).join(' ')} <button data-print="key">Answer and evidence sheet</button> <button data-print="proof">Proof-line page</button></p>` +
     ['A', 'B', 'C'].map(l => `<div class="set" data-set="${l}">` + texts.map(t => `<section><h4>${img('level-' + l.toLowerCase(), 'level')}${NAMES[l]} · Week ${wk}</h4><img class="lineart" src="${lineArt[sceneKey(t.id)]}" alt="" width="800" height="1200"><h2>${t.title}</h2><small>${t.scripture.join('; ')}</small>${passage(t, l)}</section>
       <section><h4>${NAMES[l]} · Name: ____________</h4><h2>Questions: ${t.title}</h2>${t.questions.map((q, i) => `<div><p><b>${i + 1}. ${q.stem}</b><br>${q.options.map(o => `○ ${o.key}. ${o.text}`).join('<br>')}</p><p>Proof sentence: ______</p></div>`).join('')}</section>`).join('') + '</div>').join('') + answerSheets() + '</div>';

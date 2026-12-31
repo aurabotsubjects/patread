@@ -669,7 +669,61 @@ const DAYS9 = {
     whanau: 'Invite students to share sayings from home about pride or boasting.',
     scripture: 'Passages: Esther 5:9–14, 6:1–14 and 7:1–10. If students ask what happened to the Jews: they were delivered (Esther 8–9). Quiz passages: 2 Kings 18:17–37; Acts 19:23–41; Numbers 13:17–33 and 14:1–10; Acts 24:1–23.' },
 };
-export const DAYS = { 9: DAYS9, 8: DAYS8, 7: DAYS7, 1: DAYS1, 2: DAYS2, 3: DAYS3, 4: DAYS4, 5: DAYS5, 6: DAYS6 };
+const W10 = {
+  vocabNone: 'No new words are taught, so the test shows what students can do on their own.',
+  testScript: n => ['Say: “This is practice. It shows us what to work on, and it is not a score of who you are.”', 'Start practice test ' + n + ' and show the QR code. Check every student has joined and picked their own name.', 'Say: “Read the whole text first. You may go back. Check for blanks before you finish.”', 'Watch quietly. Note who rushes, who re-reads and who stops. Do not help with reading or answers.'],
+  testErrors: [['Answering from memory without looking back', 'Afterwards say: “Show me the line.”'], ['Leaving blanks', 'Say before the end: “Every question has a best answer. Choose it.”']],
+};
+const DAYS10 = {
+  d1: { title: 'Bring it all together', file: 'w10-d1', link: 'TD1, CS5.3 (draws supported conclusions), with CS5.1 and CS6.3.',
+    li: 'We are learning to choose the right reading move for each question.', sc: ['I can name the kind of question.', 'I can use clues from one place or several.', 'I can prove my answer.'],
+    prior: 'Weeks 1 to 9: all five question types.', vocab: 'immediately, sandals, holy.',
+    seq: ROUTINE('immediately, sandals, holy', 'think aloud on water question 4, naming the question type first', 'pairs answer the rest of the water questions, naming each type', 'the burning bush and its questions on paper, with proof sentences'),
+    glance: 'Skill: matching the reading move to the question. PAT type: all five. Why it matters: the real test mixes types, so students must notice which is which.',
+    script: ['Say: “Before you answer, tell me what kind of question it is.”', 'Put water question 4 on screen. Say: “One clue or two? Find what happens just before he sinks.”', '*Point to the wind.* “The wind was there all along. What changed?”', 'Say: “Now the bush. Work alone and write the proof number beside each answer.”'],
+    errors: [['Treating every question as retrieval', 'Say: “Is it written there, or do you have to work it out?”'], ['Choosing from memory of a familiar story', 'Say: “You know this story well. What does this page say?”']],
+    talk: ['Which kind of question do you find hardest, and why?', 'Has knowing a story already ever tripped you up?'], quick: ['Name the five kinds of question.', 'Which one needs the whole text?'],
+    tick: 'CS5.3 by quiz over time. Tick by observation when a student joins two clues without prompting.', afl: 'Listen for students naming the question type before choosing.', evidence: 'Marked Monday pages with proof numbers, kept for Tuesday.',
+    support: 'Work through the water story with a small group, one question at a time.', extension: 'Write one complex inference question about the burning bush, with one trap.',
+    whanau: 'Invite students to share how these accounts are told or remembered in their families and churches.', scripture: 'Matthew 14:22–33 and Exodus 3:1–12. Many students will know these, so ask them to prove answers from the page.' },
+  d2: { title: 'Learn from our mistakes', file: 'w10-d1', link: 'CS6.1 (refines inferences by comparing them with others’ interpretations), CS5.3.',
+    li: 'We are learning why a wrong answer can look right.', sc: ['I can name the trap I fell for.', 'I can explain why the right answer fits better.', 'I can say what I will do next time.'],
+    prior: 'Monday’s answers and proof numbers.', vocab: 'trap, evidence, extreme.',
+    seq: '0–5 Word work: trap, evidence, extreme. 5–12 The five question types and the traps. 12–22 Students tally their own mistakes. 22–38 Re-teach the most-missed questions, pairs explaining the trap first. 38–45 Each student writes one thing to do next time.',
+    glance: 'Skill: error analysis. Why it matters: a student who can name a trap is better able to avoid it.',
+    script: ['Say: “A wrong answer is a clue about how we were reading.”', 'Show the traps. Say: “Find one of yours. Which trap was it?”', '*Pick a question many missed.* “Why did the wrong one look good?”', 'Say: “Write one sentence: next time I will …”'],
+    errors: [['Saying “I just guessed”', 'Say: “Which words made that one look possible?”'], ['Feeling embarrassed by mistakes', 'Share one of your own reading slips and what you did about it.']],
+    talk: ['Which trap is the sneakiest? Why?', 'Did anyone’s reason change your mind?'], quick: ['Name two traps.', 'What will you do differently on Wednesday?'],
+    tick: 'CS6.1 by observation only: tick when a student changes or defends an answer after hearing another view.', afl: 'Listen for reasons that point to a line, not to a hunch.', evidence: 'The tally and the next-time sentence.',
+    support: 'Tally with the student and choose just one trap to watch for.', extension: 'Rewrite a wrong option so it becomes a harder trap, and explain it.',
+    whanau: 'Frame mistakes as normal learning, in the way students’ own families talk about getting better at something.', scripture: 'Same passages as Monday.' },
+  d3: { title: 'Practice test 1', file: 'w10p1-quiz', link: 'TD1 and the statements tagged on each question.',
+    li: 'We are showing what we can do on our own.', sc: ['I can read each text carefully.', 'I can use my habits without help.', 'I can finish with no blanks.'],
+    prior: 'Tuesday’s next-time sentence.', vocab: W10.vocabNone, seq: '0–8 Settle, test habits slides, join by QR. 8–40 Practice test 1: 4 texts, 18 questions. 40–45 Short reflection: which text was hardest?',
+    glance: 'A rehearsal of a longer reading test. It is practice, not a PAT score.', script: W10.testScript(1), errors: W10.testErrors,
+    talk: ['Which text took longest?', 'Which habit helped?'], quick: ['Did you check for blanks?', 'Name one question you went back to.'],
+    tick: 'Quiz evidence is recorded automatically.', afl: 'Watch for rushing and for students looking back at the text.', evidence: 'Saved results for practice test 1, by type and by statement.',
+    support: 'Check the reading level on the class list beforehand. Seat students who need quiet away from the door.', extension: 'Early finishers check each answer against a line, then read quietly.',
+    whanau: 'Tell students the purpose plainly so the test does not feel like a judgement of them.', scripture: 'Daniel 5; Exodus 17:1–7; Exodus 8:1–15; Acts 23:12–24.' },
+  d4: { title: 'Practice test 2', file: 'w10p2-quiz', link: 'TD1 and the statements tagged on each question.',
+    li: 'We are using our habits on new texts.', sc: ['I can practise one habit on purpose.', 'I can read a poem twice.', 'I can keep going when it is hard.'],
+    prior: 'Practice test 1.', vocab: W10.vocabNone, seq: '0–8 Review three most-missed questions from practice test 1, then join by QR. 8–40 Practice test 2: 4 texts, 18 questions. 40–45 Did your habit help?',
+    glance: 'The second half of the rehearsal, including a poem.', script: W10.testScript(2), errors: W10.testErrors,
+    talk: ['Did your one habit help?', 'What was different about the poem?'], quick: ['Name the habit you chose.', 'Where did you use it?'],
+    tick: 'Quiz evidence is recorded automatically.', afl: 'Watch how students handle the poem.', evidence: 'Saved results for practice test 2.',
+    support: 'Remind the student of their one habit before starting.', extension: 'Early finishers note which question was hardest and why.',
+    whanau: 'Acknowledge effort and calm, not only scores.', scripture: '2 Kings 2:1–14; 1 Samuel 7:7–13; 1 Kings 19:9–13; 1 Samuel 14:1–16.' },
+  d5: { title: 'My goal, then Quiz 10', link: 'IC5.1 (connects texts to own knowledge and experiences). Quiz statements as tagged.',
+    li: 'We are looking back and choosing one next step.', sc: ['I can name something I do better now.', 'I can set one goal.', 'I can use my habits in the quiz.'],
+    prior: 'The whole programme.', vocab: W10.vocabNone, seq: '0–10 Reflection and goal slides. 10–40 Quiz 10: 4 texts, 20 questions. 40–45 Celebrate and collect goal cards.',
+    glance: 'Reflection and the final quiz.', script: ['Say: “Ten weeks ago you did a first set of questions. What do you do now that you did not do then?”', 'Say: “Write one goal you can actually do.”', 'Start Quiz 10 and show the QR code.', 'Say: “Well done. You have kept going for ten weeks.”'],
+    errors: [['A goal that is too big, such as “get better at reading”', 'Say: “What will you do the next time you meet a hard question?”']],
+    talk: ['Which story will you remember?', 'What helped you most?'], quick: ['Say your goal to a partner.', 'When will you next use it?'],
+    tick: 'IC5.1 by observation: tick when a student connects a story to their own life or knowledge.', afl: 'Read the goal cards for honest, usable next steps.', evidence: 'Goal cards and Quiz 10 results. Compare with Week 1 on the curriculum map.',
+    support: 'Offer sentence starters for the goal.', extension: 'Write a short note to a future Year 5 reader giving one tip.',
+    whanau: 'Encourage students to share their goal at home.', scripture: 'Quiz 10: Numbers 22:21–35; 2 Kings 22–23; Matthew 7:24–27; Mark 5:21–43.' },
+};
+export const DAYS = { 10: DAYS10, 9: DAYS9, 8: DAYS8, 7: DAYS7, 1: DAYS1, 2: DAYS2, 3: DAYS3, 4: DAYS4, 5: DAYS5, 6: DAYS6 };
 
 const sentences = (t, l) => t.levels[l].flat();
 function proof(t, q, l) {
@@ -683,14 +737,14 @@ const headingOf = (t, q) => {
 };
 
 export async function planPage(root, d = 'd1', w = 1) {
-  const wd = DAYS[w] || DAYS[1], day = wd[d] ? d : 'd1', p = wd[day], texts = await loadTexts(p.file);
+  const wd = DAYS[w] || DAYS[1], day = wd[d] ? d : 'd1', p = wd[day], texts = p.file ? await loadTexts(p.file) : [];
   const nav = Object.entries(wd).map(([k, v], i) => k === day ? `<b>${'MTWTF'[i]}</b>` : `<a href="#/plan/${w}/${k}">${'MTWTF'[i]}</a>`).join(' · ');
   const keyQs = texts.map(t => `<h3>${esc(t.title)}</h3><ol>${t.questions.map(q => {
     const r = q.options.find(o => o.correct);
     return `<li>${esc(q.stem)}<br><b>Answer: ${r.key}. ${esc(r.text)}</b> (${TYPES[q.type]}). Proof, Levels A / B / C: sentence ${['A', 'B', 'C'].map(l => q.evidence[l].spans.map(s => s.sentence.slice(1)).join(', ')).join(' / ')}.${headingOf(t, q)}</li>`;
   }).join('')}</ol>`).join('');
   const rows = [['Curriculum link', 'English Phase 2, Years 5 and 6. ' + p.link], ['Learning intention', p.li], ['Success criteria', p.sc.join(' ')], ['Prior learning', p.prior],
-    ['Texts', texts.map(t => `${esc(t.title)} (${t.genre}; ${t.questions.length} questions; Levels A, B, C)`).join('; ')], ['Vocabulary', p.vocab], ['Sequence', esc(p.seq)],
+    ['Texts', texts.map(t => `${esc(t.title)} (${t.genre}; ${t.questions.length} questions; Levels A, B, C)`).join('; ') || 'No new lesson text today.'], ['Vocabulary', p.vocab], ['Sequence', esc(p.seq)],
     ['Key questions', 'See the answers and proof lines in the teacher guide. ' + texts.reduce((n, t) => n + t.questions.length, 0) + ' questions today.'],
     ['Differentiation', `${COMMON.levels} ${COMMON.ell} Support: ${p.support} Early finishers and extension: ${p.extension}`],
     ['Assessment for learning', p.afl], ['Evidence of progress', p.evidence], ['Whānau and culture', p.whanau], ['Reflection', '<br><br><br>']];

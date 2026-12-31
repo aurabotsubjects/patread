@@ -1,6 +1,6 @@
 import * as store from './store.js';
 import * as fx from './fx.js';
-import { pad } from './weeks.js';
+import { pad, quizName, weekOf } from './weeks.js';
 import { bold } from './content.js';
 import { loadTexts } from './content.js';
 import { STATEMENTS, LABEL, NOT_COVERED, applies, statusOf, refreshStrands } from './curriculum.js';
@@ -8,13 +8,14 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 const TYPES = ['R', 'LI', 'CI', 'I&I', 'C&E'];
 const TRAPS = { 'word-match': 'matches a word, not the meaning', 'one-fact': 'only one small fact', opposite: 'the opposite', 'not-in-text': 'not in the text', 'true-but-irrelevant': 'in the text, but not the answer' , 'wrong-tone': 'the wrong tone', 'too-extreme': 'too extreme' };
 const cell = ([ok, n] = [0, 0]) => n ? `${ok}/${n}` : '–';
-const nav = (on, w = 1) => `<p class="noprint"><a href="#/week/${w}">Back to Week ${w}</a> · ${[['results/' + w, 'Quiz results', 'results'], ['map', 'Curriculum map', 'map']].map(([h, t, k]) => k === on ? `<b>${t}</b>` : `<a href="#/${h}">${t}</a>`).join(' · ')}</p>`;
+const tests = w => weekOf(w) !== 10 ? '' : `<p class="noprint">${['10p1', '10p2', 10].map(t => String(t) === String(w) ? `<b>${quizName(t)}</b>` : `<a href="#/results/${t}">${quizName(t)}</a>`).join(' · ')}</p>`;
+const nav = (on, w = 1) => `<p class="noprint"><a href="#/week/${weekOf(w)}">Back to Week ${weekOf(w)}</a> · ${[['results/' + w, 'Quiz results', 'results'], ['map', 'Curriculum map', 'map']].map(([h, t, k]) => k === on ? `<b>${t}</b>` : `<a href="#/${h}">${t}</a>`).join(' · ')}</p>`;
 
 export async function results(root, w = 1) {
   await store.init();
   const WK = pad(w), bank = await loadTexts(WK + '-quiz'), qs = bank.flatMap(t => t.questions.map(q => ({ q, t })));
   const rs = store.students().map(s => ({ s, r: store.data.results[WK]?.[s.id] })).filter(x => x.r);
-  if (!rs.length) { root.innerHTML = `<div class="paper">${nav('results', w)}<h2>Quiz ${w} results</h2><p>No results yet. Run the quiz from Week ${w}, and they will appear here.</p></div>`; return; }
+  if (!rs.length) { root.innerHTML = `<div class="paper">${nav('results', w)}${tests(w)}<h2>${quizName(w)} results</h2><p>No results yet. Run it from Week ${weekOf(w)}, and they will appear here.</p></div>`; return; }
   const sum = (f, k) => rs.reduce((a, { r }) => { const v = f(r)[k]; return v ? [a[0] + v[0], a[1] + v[1]] : a; }, [0, 0]);
   const missed = qs.map(({ q, t }) => {
     const ans = rs.map(({ r }) => r.answers.find(a => a.qId === q.id)).filter(Boolean), wrong = ans.filter(a => !a.correct);
@@ -22,11 +23,11 @@ export async function results(root, w = 1) {
     return { q, t, n: ans.length, wrong: wrong.length, top };
   }).filter(m => m.wrong).sort((a, b) => b.wrong / b.n - a.wrong / a.n).slice(0, 3);
   const proof = (t, q, l) => q.evidence[l].spans.map(sp => t.levels[l].flat().find(s => s.id === sp.sentence)).filter(Boolean).map(s => `<sup>${s.id.slice(1)}</sup>${bold(esc(s.text))}`).join(' ');
-  root.innerHTML = `<div class="paper">${nav('results', w)}<h2>Quiz ${w} results</h2><p>Practice, not a PAT score. ${rs.length} students finished.</p>
+  root.innerHTML = `<div class="paper">${nav('results', w)}${tests(w)}<h2>${quizName(w)} results</h2><p>Practice, not a PAT score. ${rs.length} students finished.</p>
   <section><h3>By student</h3><table><tr><th>Name</th><th>Level</th><th>Score</th>${TYPES.map(t => `<th>${esc(t)}</th>`).join('')}</tr>
   ${rs.map(({ s, r }) => `<tr><td>${esc(s.displayName)}</td><td>${r.level}</td><td><b>${r.score}/${r.outOf}</b></td>${TYPES.map(t => `<td>${cell(r.byType[t])}</td>`).join('')}</tr>`).join('')}
   <tr><th colspan="2">Class</th><th>${cell(rs.reduce((a, { r }) => [a[0] + r.score, a[1] + r.outOf], [0, 0]))}</th>${TYPES.map(t => `<th>${cell(sum(r => r.byType, t))}</th>`).join('')}</tr></table></section>
-  <section><h3>Monday review: the three most-missed questions</h3>${missed.length ? missed.map(({ q, t, n, wrong, top }, i) => `<div class="missed"><p><b>${i + 1}. ${esc(q.stem)}</b><br>${wrong} of ${n} got it wrong. <small>${esc(t.title)}</small></p>
+  <section><h3>Review: the three most-missed questions</h3>${missed.length ? missed.map(({ q, t, n, wrong, top }, i) => `<div class="missed"><p><b>${i + 1}. ${esc(q.stem)}</b><br>${wrong} of ${n} got it wrong. <small>${esc(t.title)}</small></p>
     <p>Answer: <b>${q.options.find(o => o.correct).key}. ${esc(q.options.find(o => o.correct).text)}</b>${top ? `<br>Most common trap: ${TRAPS[top] || top}.` : ''}</p>
     ${['A', 'B', 'C'].map(l => `<p class="proofline"><mark>${l === 'A' ? '● A' : l === 'B' ? '▲ B' : '■ C'}</mark> ${proof(t, q, l)}</p>`).join('')}</div>`).join('') : '<p>Everyone answered every question correctly.</p>'}</section></div>`;
 }
