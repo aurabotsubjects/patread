@@ -1,0 +1,1271 @@
+[
+ {
+  "id": "w05-furnace-01",
+  "title": "The King Who Changed His Mind",
+  "genre": "narrative",
+  "scripture": [
+   "Daniel 3:13-30"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "The furious king had Shadrach, Meshach and Abednego brought to him and asked if it was true they would not worship his image",
+   "F2": "He said he would throw them into the furnace and asked what god could save them from his hands",
+   "F3": "They answered that their God was able to save them, but even if he did not, they would not worship the image",
+   "F4": "In great anger the king had the furnace heated seven times hotter and had them tied and thrown in",
+   "F5": "The king was astonished to see four men walking unharmed in the fire, the fourth like a son of the gods",
+   "F6": "He called them out, calling them servants of the Most High God",
+   "F7": "Their bodies, hair and clothes were not harmed and they did not even smell of fire",
+   "F8": "The king praised their God, made a law that no one may speak against him, and gave the three men higher positions"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Angry King Nebuchadnezzar sent for Shadrach, Meshach and Abednego.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"Will you not worship my gold statue?\" he asked.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "\"If you will not bow down to it, you will be thrown into a fiery furnace,\" he said.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "\"What god can save you from my hands?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Our God can save us,\" they said.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"But even if he does not, we will not worship your statue.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "In a rage, the king had the furnace made seven times hotter.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The three were tied up and thrown in.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Then the king jumped up in shock.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"I see four men walking in the fire!\" he said.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"They are not hurt. The fourth looks like a son of the gods.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The king went near the furnace.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Servants of the Most High God, come out!\" he called.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Out they came.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Their hair and clothes were not burnt. They did not even smell of smoke.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then the king praised their God, who had sent his angel to save them.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "He made a law that no one could speak against this God.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "He gave the men better jobs.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "King Nebuchadnezzar was in a rage, and he ordered that Shadrach, Meshach and Abednego be brought before him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"Is it true,\" he demanded, \"that you do not serve my god or worship the golden image I set up?\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "He offered them one more chance, and then he made his threat.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "If they refused, they would be thrown that very hour into a burning furnace. \"And what god can rescue you from my hands?\" he asked.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "The three did not beg.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"The God we serve is able to deliver us,\" they said. \"But even if he does not, we will not serve your gods or worship your golden image.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The king’s face changed with fury.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "He commanded that the furnace be heated seven times hotter than usual, and had the three tied up in their clothes and thrown into it.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Suddenly the king leapt to his feet.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Didn’t we throw three men into the fire, tied up?\" he asked. \"Look! I see four men walking about, free and unharmed, and the fourth looks like a son of the gods!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "He went to the mouth of the furnace and shouted, \"Shadrach, Meshach and Abednego, servants of the Most High God, come out!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Out they walked.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The officials crowded round and saw that the fire had not touched their bodies. Not a hair was singed, their clothes were the same, and there was no smell of fire on them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Then Nebuchadnezzar said, \"Blessed be the God of Shadrach, Meshach and Abednego, who has sent his angel to save his servants!\"",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He made a decree that no one was to speak against their God, and he promoted the three men in the land of Babylon.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "A king who is used to being obeyed does not take kindly to the word no.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Nebuchadnezzar, in rage and fury, had Shadrach, Meshach and Abednego marched before him.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Is it on purpose,\" he asked, \"that you neither serve my god nor worship the image of gold which I have set up?\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "He would give them another chance, he said, but only one.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Bow when the music sounds, or be flung that same hour into the burning fiery furnace, \"and who is the god that can deliver you out of my hands?\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "It was a question meant to have no answer, yet the three answered it.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Their God, they said, was able to deliver them from the furnace and from the king.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"But even if he does not,\" they went on, \"know this, O king: we will not serve your gods or worship the golden image.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The king’s very face was twisted with anger.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "He ordered the furnace stoked seven times hotter than usual, and strong soldiers bound the three, clothes and all, and threw them into the middle of the flames.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Then something happened that no king’s command could explain.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Nebuchadnezzar rose in haste, astonished.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "\"Look,\" he cried, \"I see four men loose, walking in the midst of the fire, and they are not hurt, and the fourth looks like a son of the gods!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Now it was the king who came close to the furnace door, and the king who called out.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Shadrach, Meshach and Abednego, you servants of the Most High God, come out!\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "When they stepped from the flames, the governors and counsellors gathered to stare.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The fire had had no power over their bodies: their hair was not singed, their clothes were unchanged, and not even the smell of burning clung to them.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "The man who had asked what god could save them now blessed their God, who had sent his angel to rescue servants that trusted him.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "He issued a new decree, with a fierce punishment for anyone who spoke against this God, and he promoted the three in the province of Babylon.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Daniel 3:13-30 in the order of the verses.",
+   "Narrator: “A king who is used to being obeyed…”, “The three did not beg”, “It was a question meant to have no answer”, “something happened that no king’s command could explain” and “Now it was the king who…” are comments that draw out the change in the king.",
+   "Sensory: “marched”, “stepped from the flames”, “gathered to stare”.",
+   "Restraint: the deaths of the soldiers (3:22) are told in Friday’s text only. The punishment in 3:29 is called “fierce” without its detail.",
+   "Translation point: 3:25 reads “a son of the gods” in the World English Bible; the King James Version reads “the Son of God”."
+  ],
+  "questions": [
+   {
+    "id": "w05-furnace-01-q01",
+    "passage": "w05-furnace-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the king get so very angry?",
+    "options": [
+     {
+      "text": "The furnace was not as hot as he had wanted",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "The officials had laughed at him in public",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The three would not obey, even when threatened",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The music had not been played loudly enough",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "will not worship",
+       "rage"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "will not serve",
+       "fury"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "will not serve",
+       "anger"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-01-q02",
+    "passage": "w05-furnace-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What do the words “But even if he does not” show about the three men?",
+    "options": [
+     {
+      "text": "They were quite sure that nothing could ever hurt them",
+      "trap": "too-extreme",
+      "key": "A"
+     },
+     {
+      "text": "They would stay faithful whatever happened",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They did not believe God was able to help",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "They were ready to change their minds later",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "even if he does not",
+       "But even if he does not"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "even if he does not",
+       "But even if he does not"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "even if he does not",
+       "But even if he does not"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-01-q03",
+    "passage": "w05-furnace-01",
+    "type": "CI",
+    "strands": [
+     "CS6.2"
+    ],
+    "stem": "How does the king change from the start of the story to the end?",
+    "options": [
+     {
+      "text": "He goes from praising their God to mocking and scorning him",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He goes from liking the three men to punishing them",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He goes from scorning their God to praising him",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He goes from being angry to being frightened of fire",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "What god",
+       "praised"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rage",
+       "what god",
+       "Blessed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "rage",
+       "what god",
+       "blessed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-01-q04",
+    "passage": "w05-furnace-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the king call them “servants of the Most High God”?",
+    "options": [
+     {
+      "text": "He had heard the music play once more",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They had told him to use that title",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They had agreed to worship his statue",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He had seen them kept safe in the fire",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four men",
+       "not hurt",
+       "Most High God"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four men",
+       "unharmed",
+       "Most High God"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four men",
+       "not hurt",
+       "Most High God"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-01-q05",
+    "passage": "w05-furnace-01",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is the main message of this story?",
+    "options": [
+     {
+      "text": "Kings should always be obeyed without question",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "A very hot furnace is a dangerous place for anyone",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "Trusting God can matter more than a king’s command",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Important jobs are given to people who wait",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "God",
+       "trusted"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

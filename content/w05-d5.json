@@ -1,0 +1,1095 @@
+[
+ {
+  "id": "w05-furnace-02",
+  "title": "Three Men and a Furnace",
+  "genre": "narrative",
+  "scripture": [
+   "Daniel 3:1-12",
+   "Daniel 3:19-25"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "King Nebuchadnezzar made a gold image sixty cubits high and six cubits wide and set it up on the plain of Dura",
+   "F2": "He gathered all his officials to its dedication",
+   "F3": "A herald announced that when the music played, everyone must fall down and worship it, or be thrown into a burning furnace",
+   "F4": "When the music sounded, all the peoples fell down and worshipped",
+   "F5": "Some Chaldeans told the king that Shadrach, Meshach and Abednego did not worship the image",
+   "F6": "The three would not obey, and the angry king had the furnace heated seven times hotter",
+   "F7": "They were tied up in their clothes and thrown in, and the fierce heat killed the men who took them there",
+   "F8": "The astonished king saw four men walking free and unharmed in the fire"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "King Nebuchadnezzar made a huge gold statue.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "It was sixty cubits high and six cubits wide.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He set it up on a plain called Dura.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Then he called all his leaders to the dedication, when the statue was first opened.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "A man shouted out the king’s order.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"When you hear the music, bow down and worship the statue! If you do not, you will be thrown into a burning furnace.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The music played.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "All the people bowed down.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "But some men went to the king.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Shadrach, Meshach and Abednego do not worship your statue,\" they said.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The king asked the three men about it.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "They would not bow.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The angry king had the furnace made seven times hotter.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The three were tied up, with all their clothes on, and thrown in.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The fire was so hot that it killed the soldiers who took them there.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Then the king jumped up.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "He saw four men walking in the fire.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "They were free, and they were not hurt.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "King Nebuchadnezzar made an image of gold, sixty cubits high and six cubits wide, and set it up on the plain of Dura in Babylon.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "He summoned the governors, judges, treasurers and every other official to its dedication, and they came and stood before it.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Then a herald cried aloud, \"When you hear the horn, the flute, the harp and all kinds of music, you must fall down and worship the golden image.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Whoever does not will be thrown into a burning fiery furnace.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "So when the music sounded, all the peoples fell down and worshipped.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Some of the Chaldeans, however, came to the king with an accusation.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"There are certain Jews you have put in charge of the province,\" they said, \"Shadrach, Meshach and Abednego. They do not worship your golden image.\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The three were brought before the king and still refused.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "In a fury, he ordered the furnace to be heated seven times more than usual.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Strong soldiers tied up the three men, still in their robes and other clothes, and threw them in.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The king’s order was so urgent and the furnace so hot that the flames killed the soldiers who carried them up.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "All at once the king jumped up in amazement.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He could see four men, not three, walking about in the fire, untied and unharmed.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Picture a plain, wide and flat, and rising from it something that flashed in the sun: an image of gold, sixty cubits tall and only six across, which King Nebuchadnezzar had set up at Dura.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "To its dedication he called the whole machinery of his kingdom, the governors and judges, the treasurers and counsellors, and they stood before it in their ranks.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "A herald’s voice rang over the crowd.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "At the sound of horn, flute, zither, lyre, harp and pipe, every person was to fall down and worship, and anyone who did not would be thrown that same hour into a burning fiery furnace.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "It left no room for doubt.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "The music began, and like grass before a wind, peoples and nations and languages bowed to the ground.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "But not quite all.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "Certain Chaldeans went to the king to accuse some Jews whom he himself had placed over the affairs of the province: Shadrach, Meshach and Abednego.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "These men, they said, paid him no respect and would not worship the golden image.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Brought face to face with the king, the three would not give way.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "His whole expression changed with rage, and he commanded that the furnace be heated to seven times its usual strength.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Some of the mightiest men in his army bound them in their trousers, tunics and cloaks and cast them into the flames.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "So fierce was the heat that it took the lives of the very soldiers who lifted them to the furnace.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The king, who had been so sure of what fire would do, suddenly sprang up.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Didn’t we throw three men bound into the fire?\" There, walking in the midst of it, were four, loose and unharmed.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Daniel 3:1-12 and 3:19-25. Verses 13-18 (the king’s questions and the three men’s answer) are summed up in one sentence, as they were Wednesday’s reading.",
+   "Narrator: “It left no room for doubt”, “Picture a plain…”, “But not quite all” and “who had been so sure of what fire would do” are comments.",
+   "Figurative: “like grass before a wind” and “the whole machinery of his kingdom”.",
+   "Sensory: “flashed in the sun”.",
+   "Units: sixty cubits by six is roughly 27 metres by 3 metres (conversion from outside Scripture).",
+   "Restraint: the soldiers’ deaths (3:22) are stated once, without detail."
+  ],
+  "questions": [
+   {
+    "id": "w05-furnace-02-q01",
+    "passage": "w05-furnace-02",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did it matter what some men told the king?",
+    "options": [
+     {
+      "text": "It showed the king how tall the golden image was",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "It told the king that the officials had not come",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "It told the king that the music had been played too quietly",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "It showed the king that some had not obeyed his order",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "bow",
+       "music"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "music"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "bow",
+       "music"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-02-q02",
+    "passage": "w05-furnace-02",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does “dedication” most likely mean in this story?",
+    "options": [
+     {
+      "text": "A ceremony to officially open the image",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "A lesson on how to make a gold image",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "A meal shared by the king’s soldiers",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "A punishment for the people who refused to bow",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "opened",
+       "dedication",
+       "called"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dedication",
+       "stood before"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "dedication",
+       "stood before",
+       "called"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-02-q03",
+    "passage": "w05-furnace-02",
+    "type": "CI",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What shows how powerful the king thought he was?",
+    "options": [
+     {
+      "text": "He asked the people what they would like to worship",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He let every one of his officials decide whether to bow",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He made a statue that was only six cubits wide",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "He made everyone bow and threatened any who refused",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bow",
+       "worship",
+       "furnace",
+       "statue"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "furnace",
+       "image"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "furnace",
+       "image"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-02-q04",
+    "passage": "w05-furnace-02",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What does the death of the soldiers tell us about the furnace?",
+    "options": [
+     {
+      "text": "It was far hotter than was safe for anyone",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "The soldiers had not done as they were told",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "It was not yet hot enough to burn a person",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "The three men had pushed the soldiers inside",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hot",
+       "hotter"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hot",
+       "heat"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "heat",
+       "fierce"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-furnace-02-q05",
+    "passage": "w05-furnace-02",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why was the king so amazed at what he saw?",
+    "options": [
+     {
+      "text": "People who should have died were walking free",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "The three men had at last bowed to his image",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "The furnace had been heated more than usual",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "The music had started to play all over again",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four",
+       "walking",
+       "not hurt"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four",
+       "walking",
+       "unharmed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "four",
+       "walking",
+       "unharmed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

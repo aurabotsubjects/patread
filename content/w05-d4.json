@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "w05-wreck-01",
+  "title": "The Wreck on Malta",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 27:39-44",
+   "Acts 28:1-6"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "At daylight they did not know the land, but saw a bay with a beach and tried to run the ship onto it",
+   "F2": "The ship ran aground; the front stuck fast and the back broke up in the waves",
+   "F3": "The soldiers wanted to kill the prisoners, but the centurion, wishing to save Paul, stopped them",
+   "F4": "Those who could swim went first and the rest floated on planks and pieces of the ship, and all reached land safely",
+   "F5": "They learned the island was Malta, and the islanders kindly lit a fire because of the rain and cold",
+   "F6": "As Paul put sticks on the fire, a viper came out and fastened on his hand",
+   "F7": "The islanders thought he must be a murderer who would not be allowed to live",
+   "F8": "Paul shook the snake into the fire and was not harmed",
+   "F9": "After watching a long time and seeing nothing bad happen, they changed their minds and said he was a god"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "No one knew what land they saw at daybreak.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "But they saw a bay with a beach.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "They tried to sail the ship onto it.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The ship hit the bottom.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The front stuck fast.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The waves began to break up the back.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The soldiers wanted to kill the prisoners, so none could swim away.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "But Julius wanted to save Paul, so he stopped them.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Swimmers jumped in first.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The others held on to bits of the ship.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "All got safely to land.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "The island was Malta.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "The people there were very kind.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "It was cold and rainy, so they lit a fire.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Paul picked up some sticks and put them on the fire.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "A poisonous snake came out and held on to his hand.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "\"This man must be a murderer,\" the people said.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "\"He got away from the sea, but now he is being punished.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "Paul shook the snake off into the fire.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "He was not hurt.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "They watched for a long time.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "Nothing bad happened.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s23",
+      "text": "So they changed their minds and said he was a god.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "When daylight came, the sailors did not recognise the land, but they noticed a bay with a sandy beach and decided to run the ship onto it.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "They cut the anchors loose, hoisted a small sail and headed for the shore.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "But the ship struck a place where two currents met. The front jammed fast, while the pounding waves began to break the back apart.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "The soldiers planned to kill the prisoners, in case any should swim off and escape.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "The centurion, however, wanted to save Paul, so he stopped them.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "He ordered those who could swim to jump overboard first.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "The rest followed on planks and pieces of the ship, and so every single person reached land safely.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Only then did they learn that the island was called Malta.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The islanders were unusually kind: since it was raining and cold, they lit a fire and welcomed everyone.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "Paul gathered a bundle of sticks and laid it on the flames.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "The heat drove out a viper, which fastened itself on his hand.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "\"No doubt this man is a murderer,\" the islanders whispered to each other. \"He escaped the sea, but Justice will not let him live.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Paul simply shook the creature off into the fire and suffered no harm.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "They waited for him to swell up or drop dead.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "After a long time, when nothing happened, they changed their minds completely and said that he was a god.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Morning showed them a coast that nobody could name.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "What they could make out was a bay with a beach, and they resolved, if it could be done, to drive the ship ashore there.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Casting off the anchors, loosing the rudder ropes and raising the foresail to the wind, they made straight for the sand.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "But the vessel ran aground where two seas met; her bow stuck and would not budge, and her stern began to shatter under the violence of the waves.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "In the confusion, the soldiers proposed killing the prisoners, so that none could swim away.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The centurion would not allow it, because he was determined to save Paul.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Instead, he commanded the swimmers to leap overboard first and strike out for land, while the others came after on planks and wreckage.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "The ship was lost, yet every person aboard came safely to shore, just as Paul had said they would.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The island, they now discovered, was Malta.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Its people showed the soaked strangers uncommon kindness, kindling a fire against the rain and the cold.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Picture Paul, fresh from the sea, not resting but gathering sticks for that fire.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "As he laid the bundle on the flames, a viper, roused by the heat, shot out and clung to his hand.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The islanders saw the creature dangling there and drew their own conclusion.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "\"This man must be a murderer,\" they said. \"The sea could not take him, but Justice has not allowed him to live.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Paul, however, shook the snake into the fire and was none the worse for it.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "They kept their eyes on him, expecting him to swell or suddenly fall dead.",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The minutes stretched on and nothing of the kind occurred, until they swung from one opinion to its opposite and declared that he was a god.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Acts 27:39-44 and 28:1-6 in the order of the verses.",
+   "Narrator: “Picture Paul…”, “drew their own conclusion” and “just as Paul had said they would” (the last refers to 27:22-26).",
+   "Sensory: “soaked strangers”, “pounding waves”, “The minutes stretched on”.",
+   "Added wording: “whispered” in Level B; the text says only that they said it to one another. “Sandy” describes the beach and is not in the verse.",
+   "Note: the islanders’ two opinions (murderer, then god) are their own words; the passage does not say either is true.",
+   "Note: “Justice” in 28:4 is a name the islanders used for a power that punishes wrongdoers (explanation from outside Scripture)."
+  ],
+  "questions": [
+   {
+    "id": "w05-wreck-01-q01",
+    "passage": "w05-wreck-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the soldiers want to kill the prisoners?",
+    "options": [
+     {
+      "text": "Because the prisoners had wrecked the ship",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Because there would not be enough food on the island",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "So that no prisoner could swim off and escape",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Because the prisoners could not swim to land",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "swim away"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "escape",
+       "swim off"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "swim away"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-wreck-01-q02",
+    "passage": "w05-wreck-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What does the story show about Julius?",
+    "options": [
+     {
+      "text": "He told everyone to stay on the broken ship",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He cared more about the ship than about the people",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He always let his soldiers do whatever they wanted to do",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "He protected Paul, even when his soldiers wanted otherwise",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "save Paul",
+       "stopped",
+       "swim"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "save Paul",
+       "stopped",
+       "swim"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "save Paul",
+       "would not allow",
+       "swim",
+       "swimmers"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-wreck-01-q03",
+    "passage": "w05-wreck-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the islanders think at first that Paul was a murderer?",
+    "options": [
+     {
+      "text": "He had thrown a snake into their warm fire",
+      "trap": "true-but-irrelevant",
+      "key": "A"
+     },
+     {
+      "text": "He told them about something bad he had done",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The soldiers had told them that he had killed someone",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They thought the snake on his hand was his punishment",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "snake",
+       "murderer"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "viper",
+       "murderer"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "viper",
+       "creature",
+       "murderer"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-wreck-01-q04",
+    "passage": "w05-wreck-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did the islanders change their minds about Paul?",
+    "options": [
+     {
+      "text": "He had gathered sticks to help them with the fire",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "The centurion told them that Paul was a good man",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He shook the snake off into the burning fire",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "What they expected to happen to him did not happen",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s23",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "not hurt",
+       "Nothing",
+       "changed their minds"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "no harm",
+       "nothing",
+       "changed their minds"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "none the worse",
+       "nothing",
+       "swung"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-wreck-01-q05",
+    "passage": "w05-wreck-01",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What made the people’s kindness especially welcome to those from the ship?",
+    "options": [
+     {
+      "text": "The island had a beach that was good for ships",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "Paul’s hand was hurt and he had to be carried",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The soldiers had promised to pay for the fire",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "They had come from the wreck into rain and cold",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cold",
+       "rain",
+       "safely"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cold",
+       "rain",
+       "safely"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "cold",
+       "rain",
+       "safely"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

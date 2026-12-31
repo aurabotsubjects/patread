@@ -1,0 +1,4412 @@
+[
+ {
+  "id": "w05-quiz-saul",
+  "title": "The Light on the Damascus Road",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 9:1-19"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Saul was threatening the Lord’s followers and got letters from the high priest so he could bring them bound to Jerusalem",
+   "F2": "Near Damascus a light from the sky shone around him and he fell to the ground",
+   "F3": "A voice asked why Saul was persecuting him, and said, I am Jesus",
+   "F4": "Saul was told to go into the city, where he would be told what to do",
+   "F5": "The men with him stood speechless, hearing the sound but seeing no one",
+   "F6": "Saul could not see; he was led by the hand and for three days did not eat or drink",
+   "F7": "The Lord told a disciple named Ananias to go to Saul on Straight Street",
+   "F8": "Ananias was wary because of the harm Saul had done, but the Lord said he had chosen Saul",
+   "F9": "Ananias laid hands on Saul and called him brother; Saul saw again, was baptized and ate"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Saul hated the followers of Jesus.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He got letters from the high priest, so he could tie them up and take them to Jerusalem.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Saul was nearly at Damascus.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Suddenly a light from the sky flashed around him, and he fell down.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "A voice said, \"Saul, Saul, why do you persecute me?\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Who are you, Lord?\" asked Saul.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"I am Jesus,\" said the voice.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Get up and go into the city. You will be told what to do.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "The men with Saul could not speak.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "They heard a sound but saw no one.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Saul could not see.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "The men led him by the hand.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "For three days he did not eat or drink.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The Lord spoke to Ananias.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Go to Straight Street and find Saul,\" he said.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Ananias did not want to go at first.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"Lord, this man has hurt your people,\" he said.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "But the Lord said, \"Go. I have chosen him.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "Ananias put his hands on Saul and called him \"Brother\".",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "At once Saul could see. He was baptized, and then he ate.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Saul was still breathing threats against the followers of the Lord.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He asked the high priest for letters to Damascus, so that he could bring any believers he found back to Jerusalem as prisoners.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "He was almost there when, without warning, a light from heaven blazed around him and he fell to the ground.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Then he heard a voice. \"Saul, Saul, why do you persecute me?\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"Who are you, Lord?\" he asked. The answer came, \"I am Jesus, whom you are persecuting.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Get up and go into the city, and you will be told what you must do.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "The men travelling with him stood speechless, for they heard the sound but could see nobody.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "When Saul got up and opened his eyes, he could see nothing at all.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The proud hunter had to be led by the hand into Damascus, where for three days he neither ate nor drank.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "In the same city lived a disciple named Ananias. The Lord told him in a vision to go to Straight Street and ask for Saul.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Ananias hesitated. \"Lord, I have heard how much harm this man has done to your people,\" he said.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "But the Lord replied, \"Go, for I have chosen him to carry my name to nations and kings.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "So Ananias went, laid his hands on Saul and called him \"Brother Saul.\"",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Something like scales fell from Saul’s eyes. He could see again, and he was baptized and took some food.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Some journeys end exactly where the traveller planned, and some do not.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Saul set out burning with anger against the disciples of the Lord.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He carried letters from the high priest, which would let him drag any man or woman of \"the Way\" back to Jerusalem in chains.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Damascus was close when a light from the sky flashed all around him, and down he went to the earth.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Saul, Saul, why do you persecute me?\" said a voice.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"Who are you, Lord?\" The reply must have struck him harder than the fall: \"I am Jesus, whom you are persecuting.\"",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"But rise, go into the city, and you will be told what you must do.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "His companions stood rooted and dumb, hearing the sound yet seeing no one.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Saul rose, opened his eyes and found only darkness.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Think how strange that must have felt.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "The man who had meant to march prisoners out of Damascus was himself led into it by the hand, and for three days he took neither food nor water.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Meanwhile the Lord spoke in a vision to a disciple called Ananias, sending him to the street named Straight, where Saul of Tarsus was praying.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Ananias was not eager.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "He had heard from many people about the evil this man had done in Jerusalem, and he said so.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The Lord’s answer was firm: \"Go your way, for he is my chosen vessel to carry my name before nations, kings and the children of Israel.\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Ananias went. Laying his hands on the man he had feared, he began with two words: \"Brother Saul.\"",
+      "facts": [
+       "F9"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "At once something like scales dropped from Saul’s eyes; he saw, he rose, he was baptized, and he ate and grew strong again.",
+      "facts": [
+       "F9"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Acts 9:1-19 in the order of the verses.",
+   "Narrator: “Some journeys end…”, “The proud hunter”, “The man who had meant to march prisoners out…” and “the man he had feared” are comments.",
+   "Hedged: “The reply must have struck him harder than the fall”.",
+   "Added wording: “in chains” and “drag” for “bring them bound” (9:2).",
+   "Depicting Jesus: only a voice and a light, as in the verses.",
+   "Note: Acts 9:7 and 22:9 differ on what the companions heard; only 9:7 is used here."
+  ],
+  "questions": [
+   {
+    "id": "w05-quiz-saul-q01",
+    "passage": "w05-quiz-saul",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Why did Saul want letters from the high priest?",
+    "options": [
+     {
+      "text": "So he could ask the high priest to travel with him",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "So he could buy a house in the city of Damascus",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "So he could tell the believers they were welcome",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "So he could take believers to Jerusalem as prisoners",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jerusalem",
+       "tie them up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jerusalem",
+       "prisoners"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jerusalem",
+       "chains"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-saul-q02",
+    "passage": "w05-quiz-saul",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does “persecute” most likely mean?",
+    "options": [
+     {
+      "text": "Treat people cruelly because of what they believe",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "Help people find their way when they are lost",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "Send letters to people who live a long way away",
+      "trap": "word-match",
+      "key": "C"
+     },
+     {
+      "text": "Follow someone very closely in order to learn from them",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "persecute",
+       "hated"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "persecute",
+       "threats"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "persecute",
+       "anger"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-saul-q03",
+    "passage": "w05-quiz-saul",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did Saul need to be led by the hand?",
+    "options": [
+     {
+      "text": "He could not see the way",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He did not want to go",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He had badly hurt his feet",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was too weak to eat",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "could not see",
+       "led"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "see nothing",
+       "led"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "darkness",
+       "led"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-saul-q04",
+    "passage": "w05-quiz-saul",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why was Ananias unwilling at first to visit Saul?",
+    "options": [
+     {
+      "text": "He did not know where Straight Street was",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He had already heard that Saul could no longer see",
+      "trap": "true-but-irrelevant",
+      "key": "B"
+     },
+     {
+      "text": "He was too busy praying to leave his house",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He knew Saul had hurt the Lord’s people",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hurt your people"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "harm",
+       "hesitated"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "evil",
+       "not eager"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-saul-q05",
+    "passage": "w05-quiz-saul",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How was Saul’s arrival in Damascus different from what he had planned?",
+    "options": [
+     {
+      "text": "He came after dark because of the bright light",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "He went straight back to Jerusalem with letters",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "He came with more men than he had set out with",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He came needing help instead of taking prisoners",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jerusalem",
+       "led"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jerusalem",
+       "prisoners",
+       "led"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Jerusalem",
+       "prisoners",
+       "led"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w05-quiz-chariot",
+  "title": "Philip and the Chariot",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 8:26-40"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "An angel of the Lord told Philip to go south to the desert road from Jerusalem to Gaza",
+   "F2": "A man from Ethiopia, an important officer in charge of the queen’s treasure, was going home after worshipping in Jerusalem",
+   "F3": "He was sitting in his chariot reading the prophet Isaiah",
+   "F4": "The Spirit told Philip to go near, and Philip ran and asked if he understood what he was reading",
+   "F5": "The man said he could not unless someone explained it, and invited Philip to sit with him",
+   "F6": "He asked who the prophet was speaking about, and Philip began with that Scripture and told him about Jesus",
+   "F7": "They came to water, the man asked to be baptized, and Philip baptized him",
+   "F8": "The Spirit took Philip away, and the man went on his way full of joy"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "An angel told Philip to go south.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "He was to walk on the desert road from Jerusalem to Gaza.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "On that road was a man from Ethiopia.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He looked after all the queen’s money.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He was going home after worshipping God in Jerusalem.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "The man sat in his chariot.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "He was reading the book of Isaiah.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "God’s Spirit told Philip to go up to the chariot.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Philip ran to it.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Do you understand what you are reading?\" he asked.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "\"How can I, unless someone explains it?\" said the man.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "He asked Philip to climb up and sit with him.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "The words were about one who was led like a sheep.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "\"Who is the prophet talking about?\" asked the man.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "So Philip began with those words and told him about Jesus.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "Soon they came to some water.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "\"Look, water!\" said the man. \"Can I be baptized?\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "They both went down into the water, and Philip baptized him.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s19",
+      "text": "When they came up, the Spirit took Philip away.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "The man went on his way full of joy.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "An angel of the Lord told Philip to get up and go south, to the desert road that runs from Jerusalem down to Gaza.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Travelling on that road was a man from Ethiopia, an important official who was in charge of all the treasure of the queen.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "He had been to Jerusalem to worship and was now on his way home.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "As his chariot rolled along, he sat reading aloud from the prophet Isaiah.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "\"Go up and join that chariot,\" the Spirit said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Philip ran over, heard what the man was reading, and asked, \"Do you understand it?\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"How can I,\" the man replied, \"unless someone explains it to me?\" Then he begged Philip to climb up beside him.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The passage told of one who was led like a sheep and stayed as silent as a lamb.",
+      "facts": []
+     },
+     {
+      "id": "s9",
+      "text": "\"Tell me,\" said the official, \"is the prophet talking about himself, or about someone else?\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "Philip started from those very words and told him the good news about Jesus.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Further along the road they came to some water.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Look, here is water!\" said the man. \"What stops me from being baptized?\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "He ordered the chariot to halt, they both went down into the water, and Philip baptized him.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "As they came up, the Spirit of the Lord took Philip away, and the official did not see him again.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "Yet he carried on along his road rejoicing.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "It was an odd instruction to give a busy preacher: leave, go south, and walk a desert road.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Yet the angel of the Lord told Philip to take the way from Jerusalem to Gaza, and Philip got up and went.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Along that lonely road came a chariot, and in it a man from Ethiopia, a high official of Candace the queen, trusted with all her treasure.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He had travelled to Jerusalem to worship, and now he was going home.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "He was not dozing on the journey, nor gazing idly at the dry country sliding past; he was reading the prophet Isaiah.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"Go near,\" said the Spirit, \"and join yourself to this chariot.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "Philip ran, caught the sound of familiar words, and asked, \"Do you understand what you are reading?\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "The great man made no show of knowing.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"How can I,\" he said, \"unless someone explains it to me?\" and he urged Philip to come up and sit with him.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The words before them spoke of one led like a sheep to the slaughter, silent as a lamb before its shearer.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "The official wanted to know whether the prophet meant himself or some other person.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "It was the very question a good teacher hopes to hear.",
+      "facts": []
+     },
+     {
+      "id": "s13",
+      "text": "Then Philip opened his mouth and, starting from that very Scripture, told him about Jesus.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The wheels rolled on until water came into sight.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "\"Here is water,\" said the Ethiopian. \"What is keeping me from being baptized?\"",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "At his command the chariot stood still, both men went down into the water, and Philip baptized him.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s17",
+      "text": "No sooner had they come up than the Spirit of the Lord caught Philip away.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "One might expect the man to be dismayed at losing his teacher so suddenly, but he went on his way rejoicing.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Acts 8:26-39 in the order of the verses (verse 40, about Azotus and Caesarea, is left out).",
+   "Narrator: “It was an odd instruction…”, “It was the very question a good teacher hopes to hear”, “He was not dozing”, “The great man made no show of knowing” and “One might expect the man to be dismayed” are comments.",
+   "Added wording: “lonely” road; “a busy preacher” draws on 8:4-13; “familiar words” is the writer’s comment.",
+   "Textual variant: Acts 8:37 (the man’s confession of faith) is missing from many early manuscripts and left out by the World English Bible main text. It is not used here.",
+   "Note: Isaiah 53:7-8 is quoted in 8:32-33; it is summed up in new words."
+  ],
+  "questions": [
+   {
+    "id": "w05-quiz-chariot-q01",
+    "passage": "w05-quiz-chariot",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "What was the Ethiopian’s job?",
+    "options": [
+     {
+      "text": "He was the driver of the queen’s chariot",
+      "trap": "word-match",
+      "key": "A"
+     },
+     {
+      "text": "He was a teacher of the book of the prophet Isaiah",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "He was in charge of the queen’s treasure",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "He was a guard on the road to Gaza",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "queen’s money"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "treasure"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "treasure"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-chariot-q02",
+    "passage": "w05-quiz-chariot",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the man invite Philip to sit with him?",
+    "options": [
+     {
+      "text": "He had found out that Philip was also going to Ethiopia",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He wanted help to understand what he read",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He could see that Philip was tired from running",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He wanted someone to drive the chariot for him",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "understand",
+       "explains"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "understand",
+       "explains"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "understand",
+       "explains"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-chariot-q03",
+    "passage": "w05-quiz-chariot",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What shows that the man truly wanted to learn about God?",
+    "options": [
+     {
+      "text": "He let Philip run beside him without speaking",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "He was on the desert road that leads down to Gaza",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "He was a rich official who travelled in his own chariot",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "He had gone to worship, was reading, and asked questions",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "reading",
+       "explains",
+       "Who is",
+       "prophet"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "reading",
+       "explains",
+       "prophet"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "worship",
+       "reading",
+       "explains",
+       "prophet"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-chariot-q04",
+    "passage": "w05-quiz-chariot",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "How can we tell that the man believed what Philip told him?",
+    "options": [
+     {
+      "text": "He sent Philip back to Jerusalem by chariot",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He asked who the prophet was talking about",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "He stopped reading and put the book away",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He asked to be baptized and went on with joy",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "baptized",
+       "joy"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "baptized",
+       "rejoicing"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "baptized",
+       "rejoicing"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-chariot-q05",
+    "passage": "w05-quiz-chariot",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is the main idea of this story?",
+    "options": [
+     {
+      "text": "God led Philip to someone who was ready to learn",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "People should read aloud when they travel",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "Chariots were a good way to travel long roads",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "Important officials do not need any help",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angel",
+       "Spirit",
+       "understand",
+       "explains"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angel",
+       "Spirit",
+       "understand",
+       "explains"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "angel",
+       "Spirit",
+       "understand",
+       "explains"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w05-quiz-gate",
+  "title": "At the Beautiful Gate",
+  "genre": "narrative",
+  "scripture": [
+   "Acts 3:1-10"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Peter and John were going up to the temple at the hour of prayer, the ninth hour",
+   "F2": "A man who had been lame from birth was carried and laid daily at the temple gate called Beautiful to beg",
+   "F3": "He asked Peter and John for gifts",
+   "F4": "Peter looked at him and said, Look at us, and the man expected to receive something",
+   "F5": "Peter said he had no silver or gold but gave what he had: in the name of Jesus, get up and walk",
+   "F6": "Peter took him by the right hand and raised him, and at once his feet and ankles became strong",
+   "F7": "He leapt up, walked and went into the temple walking, leaping and praising God",
+   "F8": "The people recognised him as the beggar and were filled with wonder and amazement"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Peter and John went up to the temple.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "It was the time for prayer, about three in the afternoon.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "A man sat at the gate called Beautiful.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "He was lame: he had never been able to walk.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "Every day people carried him there so he could beg.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "He asked Peter and John for money.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Peter looked at him.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Look at us,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "The man looked up. He hoped to get something.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"I have no silver or gold,\" said Peter.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s11",
+      "text": "\"But I will give you what I have. In the name of Jesus Christ of Nazareth, get up and walk!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Peter took him by the right hand and helped him up.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "At once his feet and ankles became strong.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "The man jumped up and began to walk.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "He went into the temple with them, walking and leaping and praising God.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "All the people saw him.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "They knew he was the man who used to beg at the gate.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "They were amazed.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "One afternoon, at the hour of prayer, Peter and John were going up to the temple.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "At the gate called Beautiful there was a man who had been lame since he was born.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "Each day he was carried there and set down, so that he could beg from the people going in.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "When he saw Peter and John about to enter, he asked them for a gift.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "Peter fixed his eyes on the man and said, \"Look at us.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The man gave them his full attention, expecting to be handed something.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"Silver and gold I do not have,\" said Peter, \"but what I have I give you.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "In the name of Jesus Christ of Nazareth, get up and walk!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Then he took him by the right hand and pulled him up, and immediately strength came into the man’s feet and ankles.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "He did not simply stand. He sprang up, began to walk, and went with them into the temple, walking, leaping and praising God.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The people saw him and recognised him as the very man who used to sit begging at the Beautiful Gate, and they were filled with wonder and amazement.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Picture a gate so fine that people called it Beautiful, and on the ground beside it, someone whom most of the crowd had long since stopped noticing.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "Toward that gate, at the ninth hour, the hour of prayer, came Peter and John.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "The man there had been lame from the day of his birth.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "Day after day others carried him to the spot and laid him down to ask for gifts from those going in to worship.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "He could watch feet walk past him all day, while his own had never taken a step.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "So he did what he always did: as the two were about to pass inside, he begged them for something.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Peter did not hurry by. He looked straight at him and said, \"Look at us.\"",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Up came the man’s eyes, full of expectation, for surely a coin was coming.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "\"I have no silver or gold,\" said Peter.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "The man’s heart may have sunk, but Peter had not finished: \"What I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "He gripped the man by the right hand and raised him, and at once feet and ankles that had never carried him received their strength.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "No careful first steps for him. He leapt up, stood, walked, and passed with them into the temple, walking and leaping and praising God as he went.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Such a sight could hardly be missed in a temple full of people at prayer time.",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "Those who had seen him sitting there day after day knew him at once.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "The beggar from the Beautiful Gate was on his feet, and they were filled with wonder and amazement.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Acts 3:1-10 in the order of the verses.",
+   "Narrator: “Picture a gate…”, “someone whom most of the crowd had long since stopped noticing” and “He could watch feet walk past him all day” (not stated), “He did not simply stand” and “No careful first steps for him” are comments.",
+   "Hedged: “The man’s heart may have sunk” and “surely a coin was coming”.",
+   "Units: the ninth hour is about three in the afternoon (conversion, counting from about six in the morning).",
+   "Level A says “money” for “gifts for the needy”."
+  ],
+  "questions": [
+   {
+    "id": "w05-quiz-gate-q01",
+    "passage": "w05-quiz-gate",
+    "type": "R",
+    "strands": [
+     "TD1"
+    ],
+    "stem": "Where was the lame man laid each day?",
+    "options": [
+     {
+      "text": "On the road where Peter lived",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "At the city gate, next to a market",
+      "trap": "word-match",
+      "key": "B"
+     },
+     {
+      "text": "At the temple gate called Beautiful",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Inside the temple, beside the altar",
+      "trap": "word-match",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Beautiful"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Beautiful"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Beautiful",
+       "spot"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-gate-q02",
+    "passage": "w05-quiz-gate",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What does “lame” mean in this story?",
+    "options": [
+     {
+      "text": "Not able to see clearly",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "Not able to hear sounds",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "Not able to walk properly",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "Not able to speak at all",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "never been able to walk",
+       "lame",
+       "strong"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lame",
+       "strength"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lame",
+       "strength"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-gate-q03",
+    "passage": "w05-quiz-gate",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the man look up at Peter and John?",
+    "options": [
+     {
+      "text": "He had seen them heal many people at the gate",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "He thought they were about to give him something",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "He wanted them to carry him into the temple",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He knew that they were friends from long ago",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "hoped to get"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "expecting"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "expectation",
+       "coin"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-gate-q04",
+    "passage": "w05-quiz-gate",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why were the people so amazed?",
+    "options": [
+     {
+      "text": "They had never seen anyone beg at that gate",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They knew he had not been able to walk before",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "They saw Peter and John going up to pray",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "They heard a man praising God in the temple",
+      "trap": "one-fact",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "never been able to walk",
+       "lame",
+       "beg",
+       "amazed"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lame",
+       "beg",
+       "begging",
+       "amazement"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lame",
+       "beg",
+       "amazement"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-gate-q05",
+    "passage": "w05-quiz-gate",
+    "type": "C&E",
+    "strands": [
+     "TF5.3"
+    ],
+    "stem": "Why does the writer describe the man as “walking and leaping and praising God”?",
+    "options": [
+     {
+      "text": "To show that the temple was a very crowded and noisy place",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To show how complete the healing and his joy were",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To show that he was still finding it hard to walk",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To show that he was upset about receiving no money",
+      "trap": "wrong-tone",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leaping",
+       "praising",
+       "jumped"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leaping",
+       "praising"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "leaping",
+       "praising"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "w05-quiz-roof",
+  "title": "Through the Roof",
+  "genre": "narrative",
+  "scripture": [
+   "Mark 2:1-12"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "Jesus was at a house in Capernaum and so many gathered that there was no room, even at the door",
+   "F2": "Four people carried a paralysed man to him",
+   "F3": "Unable to get near because of the crowd, they opened the roof and let the man’s mat down",
+   "F4": "Seeing their faith, Jesus told the man his sins were forgiven",
+   "F5": "Some scribes thought in their hearts that only God can forgive sins and that Jesus was speaking against God",
+   "F6": "Jesus knew their thoughts and asked which was easier to say",
+   "F7": "To show he had authority to forgive sins, Jesus told the man to get up, take his mat and go home",
+   "F8": "The man got up at once and walked out in front of them all, and they were amazed and praised God"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Jesus was in a house in the town of Capernaum.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "So many people came that there was no room, not even at the door.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Four people came carrying a man who could not move his legs.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "They could not get near Jesus because of the crowd.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "So they made a hole in the roof.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "Then they let the man down on his mat.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Jesus saw their faith.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "\"Son, your sins are forgiven,\" he said.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Some teachers of the law were sitting there.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "They thought, \"Only God can forgive sins. He should not say that!\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Jesus knew what they were thinking.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "\"Which is easier to say,\" he asked, \"your sins are forgiven, or get up and walk?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "\"I will show you that the Son of Man has the right to forgive sins,\" said Jesus.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Then he said to the man, \"Get up, pick up your mat and go home.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "The man got up at once.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He picked up his mat and walked out in front of everyone.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "They were all amazed and praised God.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "Word spread that Jesus was at home in Capernaum, and so many people crowded in that there was no space left, not even around the door.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s2",
+      "text": "Four people arrived, carrying a paralysed man.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "They could not push through the crowd, but they did not turn back.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s4",
+      "text": "They broke open the roof above Jesus and lowered the mat with the man lying on it.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s5",
+      "text": "When Jesus saw their faith, he said to the man, \"Son, your sins are forgiven you.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "Some scribes, teachers of the law, were sitting nearby.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "They said nothing aloud, but in their hearts they asked, \"Why does this man speak like this? Who can forgive sins but God alone?\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "Jesus knew at once what they were thinking.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "\"Which is easier,\" he asked, \"to say ‘Your sins are forgiven’, or to say ‘Get up, take your mat and walk’?\"",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "\"But so that you may know that the Son of Man has authority on earth to forgive sins,\" he said, turning to the man, \"I tell you, get up, take your mat and go home.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "The man stood up, picked up his mat straight away and walked out in front of them all.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Everyone was astonished, and they praised God, saying they had never seen anything like it.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "There are some crowds that nothing will get through, at least not by the door.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Jesus was in a house at Capernaum, and the news had packed it so tightly that even the doorway was jammed.",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s3",
+      "text": "Up the street came four people bearing a man who was paralysed, his mat slung between them and his hopes, we may guess, riding with him.",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "Anyone might have gone home.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "But these four were not the going-home kind.",
+      "facts": []
+     },
+     {
+      "id": "s6",
+      "text": "Instead, finding no way in, they opened up the roof over the place where Jesus was, and down through the gap, mat and all, came their friend.",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Jesus looked, and what he saw was faith.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "Yet his first words were not about legs at all: \"Son, your sins are forgiven you.\"",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "Certain scribes sitting there bristled, though not a word passed their lips.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "\"Why does this man speak blasphemy?\" they reasoned in their hearts. \"Who can forgive sins but God alone?\"",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "It was a silent quarrel, or so they thought.",
+      "facts": []
+     },
+     {
+      "id": "s12",
+      "text": "Jesus perceived it in his spirit and answered the question they had not asked aloud.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Which, he said, was easier: to tell the paralysed man that his sins were forgiven, or to tell him to rise, take up his bed and walk?",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Anybody can say words that no one is able to check.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "So that they might know the Son of Man has authority on earth to forgive sins, he gave a command whose result everyone could see: \"Arise, take up your mat and go to your house.\"",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "At once the man rose, took up the very mat that had carried him, and walked out before them all.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "Amazement swept the room, and they glorified God: \"We never saw anything like this!\"",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Narrative: Mark 2:1-12 in the order of the verses.",
+   "Narrator: “There are some crowds…”, “Anyone might have gone home”, “Yet his first words were not about legs at all”, “Anybody can say words that no one is able to check” and “the very mat that had carried him” are comments.",
+   "Added wording: “their friend”: the verses do not say the four were his friends (used in Level C only).",
+   "Sensory: “bristled” is a reading of their reaction.",
+   "Depicting Jesus: by his words and actions only."
+  ],
+  "questions": [
+   {
+    "id": "w05-quiz-roof-q01",
+    "passage": "w05-quiz-roof",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "Why did the man need to be carried to Jesus?",
+    "options": [
+     {
+      "text": "He could not walk there on his own",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He did not want to meet Jesus at all",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "He had fallen asleep on his soft mat",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He was too shy to walk into a large crowd",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "carrying",
+       "could not move"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "carrying",
+       "paralysed"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "bearing",
+       "paralysed"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-roof-q02",
+    "passage": "w05-quiz-roof",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the four make a hole in the roof?",
+    "options": [
+     {
+      "text": "The house had no door for people to use",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "The crowd stopped them getting in by the door",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "The man wanted to look down on the crowd",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "Jesus asked them to come in from above",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crowd",
+       "no room",
+       "roof"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "crowd",
+       "no space",
+       "roof"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "doorway",
+       "roof"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-roof-q03",
+    "passage": "w05-quiz-roof",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "What do the actions of the four people show about them?",
+    "options": [
+     {
+      "text": "They wanted to damage the house of a stranger",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "They gave up when they saw how many had come",
+      "trap": "opposite",
+      "key": "B"
+     },
+     {
+      "text": "They were strong enough to carry a mat",
+      "trap": "one-fact",
+      "key": "C"
+     },
+     {
+      "text": "They were determined to get the man to Jesus",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "roof",
+       "faith",
+       "crowd"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "roof",
+       "faith",
+       "crowd"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "roof",
+       "faith"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-roof-q04",
+    "passage": "w05-quiz-roof",
+    "type": "CI",
+    "strands": [
+     "CS5.3"
+    ],
+    "stem": "Why did Jesus tell the man to get up and walk?",
+    "options": [
+     {
+      "text": "To make sure the man did not block the doorway",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "So they could see he had the right to forgive",
+      "correct": true,
+      "key": "B"
+     },
+     {
+      "text": "To agree with them that only words were needed",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To show that the roof would soon need mending",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgive sins",
+       "right",
+       "got up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgive sins",
+       "authority",
+       "stood up"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgive sins",
+       "authority",
+       "rose"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-quiz-roof-q05",
+    "passage": "w05-quiz-roof",
+    "type": "I&I",
+    "strands": [
+     "CS6.3"
+    ],
+    "stem": "What is this story mainly showing about Jesus?",
+    "options": [
+     {
+      "text": "He has authority to forgive as well as to heal",
+      "correct": true,
+      "key": "A"
+     },
+     {
+      "text": "He liked to teach inside very crowded houses",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "He would only help people who asked him out loud",
+      "trap": "not-in-text",
+      "key": "C"
+     },
+     {
+      "text": "He agreed with the teachers about who he was",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgiven",
+       "forgive",
+       "walk",
+       "walked"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s11",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgiven",
+       "forgive",
+       "walk",
+       "walked"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "forgiven",
+       "forgive",
+       "walk",
+       "walked"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

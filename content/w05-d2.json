@@ -1,0 +1,1161 @@
+[
+ {
+  "id": "w05-storm-01",
+  "title": "The Storm and the Angel",
+  "genre": "recount",
+  "scripture": [
+   "Acts 27:21-38"
+  ],
+  "headings": null,
+  "week": 5,
+  "reviewed": null,
+  "anchorFacts": {
+   "F1": "After a long time without food, Paul stood up and told them to take courage, because no life would be lost, only the ship",
+   "F2": "Paul said an angel of God told him not to be afraid, that he must stand before Caesar, and that God had given him all who sailed with him",
+   "F3": "Paul believed God and said they must run aground on an island",
+   "F4": "On the fourteenth night, the sailors sensed land, measured the depth and found the water getting shallower",
+   "F5": "They let down four anchors and wished for daylight",
+   "F6": "Some sailors tried to escape in the small boat, Paul warned the centurion, and the soldiers cut the boat loose",
+   "F7": "At dawn Paul urged everyone to eat, gave thanks to God, broke bread and ate, and all were encouraged and ate",
+   "F8": "There were 276 people on board, and after eating they threw the wheat into the sea"
+  },
+  "levels": {
+   "A": [
+    [
+     {
+      "id": "s1",
+      "text": "Paul stood up.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s2",
+      "text": "\"Cheer up!\" he said.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"No one will die. Only the ship will be lost.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "\"Last night an angel from God stood by me,\" said Paul.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s5",
+      "text": "\"He told me not to be afraid. I must stand before Caesar, and God will keep all of you safe.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s6",
+      "text": "\"I believe God,\" said Paul.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s7",
+      "text": "\"But we must run onto an island.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s8",
+      "text": "On the fourteenth night, the sailors thought land was near.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "They let down a line to measure the water.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "It was getting less deep.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "They dropped four anchors.",
+      "facts": [
+       "F5"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "Then they wished for morning.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Some sailors tried to get away in the small boat.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "Paul told Julius, \"If these men do not stay, you cannot be saved.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s15",
+      "text": "So the soldiers cut the ropes and let the boat fall.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s16",
+      "text": "As day came, Paul asked everyone to eat.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "He took bread and thanked God.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s18",
+      "text": "He broke it and ate.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Then the others felt braver and ate too.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s20",
+      "text": "There were 276 people on the ship.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s21",
+      "text": "When they were full, they threw the wheat into the sea to make the ship lighter.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "B": [
+    [
+     {
+      "id": "s1",
+      "text": "The storm had raged for days, and the people on board had gone a long time without food.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Then Paul stood up among them.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"You should have listened to me,\" he said, \"but now take courage, because not one of you will lose your life. Only the ship will be lost.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "He told them why he was so sure.",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"Last night an angel of the God I serve stood by me,\" said Paul.",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "\"He said, ‘Don’t be afraid, Paul. You must stand before Caesar, and God has given you all those who sail with you.’\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "\"So cheer up,\" Paul went on, \"for I believe God that it will happen just as I was told.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s8",
+      "text": "But we must run aground on an island.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s9",
+      "text": "On the fourteenth night, about midnight, the sailors sensed that land was near.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s10",
+      "text": "They dropped a weighted line and found the water was twenty fathoms deep, and a little later only fifteen.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s11",
+      "text": "Afraid of hitting rocks, they let down four anchors from the back of the ship and wished for daylight.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s12",
+      "text": "Some of the sailors then tried to escape, lowering the small boat and pretending to set more anchors.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s13",
+      "text": "Paul warned the centurion and the soldiers, \"Unless these men stay in the ship, you cannot be saved.\"",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s14",
+      "text": "At once the soldiers cut the ropes and let the boat drop away.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s15",
+      "text": "Just before dawn, Paul urged them all to eat something.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "He took bread, gave thanks to God in front of everyone, broke it and began to eat.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "They were all encouraged, and they ate too.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "There were 276 people on board.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "When they had eaten enough, they made the ship lighter by throwing the wheat into the sea.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ],
+   "C": [
+    [
+     {
+      "id": "s1",
+      "text": "Think how a ship sounds after many days of storm: the groaning timbers, the slap of water, and people worn out, who have gone a long time without food.",
+      "facts": []
+     },
+     {
+      "id": "s2",
+      "text": "Into that misery Paul stood up.",
+      "facts": [
+       "F1"
+      ]
+     },
+     {
+      "id": "s3",
+      "text": "\"Sirs, you should have listened to me,\" he began, \"yet now I urge you to take heart, for there will be no loss of life among you, but only of the ship.\"",
+      "facts": [
+       "F1"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s4",
+      "text": "How could a prisoner be so certain?",
+      "facts": []
+     },
+     {
+      "id": "s5",
+      "text": "\"This very night,\" he explained, \"an angel of the God whose I am, and whom I serve, stood beside me.\"",
+      "facts": [
+       "F2"
+      ]
+     },
+     {
+      "id": "s6",
+      "text": "The angel had said, \"Don’t be afraid, Paul. You must stand before Caesar, and see, God has granted you all who are sailing with you.\"",
+      "facts": [
+       "F2"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s7",
+      "text": "Paul did not say that the danger was over.",
+      "facts": []
+     },
+     {
+      "id": "s8",
+      "text": "\"I believe God,\" he declared, \"that it will be exactly as I have been told.",
+      "facts": [
+       "F3"
+      ]
+     },
+     {
+      "id": "s9",
+      "text": "Nevertheless, we must be driven aground on some island.\"",
+      "facts": [
+       "F3"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s10",
+      "text": "The fourteenth night came.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Around midnight, as the ship was tossed to and fro, the sailors began to suspect that land was close.",
+      "facts": [
+       "F4"
+      ]
+     },
+     {
+      "id": "s12",
+      "text": "They let down a sounding line and measured twenty fathoms, and a little further on, fifteen: the sea floor was rising to meet them.",
+      "facts": [
+       "F4"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s13",
+      "text": "Fearing rocks in the darkness, they flung out four anchors from the stern and longed for the day.",
+      "facts": [
+       "F5"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s14",
+      "text": "Not everyone meant to wait.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "Some sailors lowered the small boat, pretending that they were about to set anchors from the bow, when really they meant to flee.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s16",
+      "text": "Paul saw it and told the centurion and his soldiers that unless those men stayed in the ship, the rest could not be saved.",
+      "facts": [
+       "F6"
+      ]
+     },
+     {
+      "id": "s17",
+      "text": "The soldiers acted at once: they slashed the ropes and let the boat fall away.",
+      "facts": [
+       "F6"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s18",
+      "text": "As daylight crept nearer, Paul pleaded with them all to eat, for they had taken nothing through fourteen days of waiting.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s19",
+      "text": "Then he took bread, thanked God before them all, broke it and began to eat, as calmly as if he sat at a quiet table.",
+      "facts": [
+       "F7"
+      ]
+     },
+     {
+      "id": "s20",
+      "text": "Courage spread from one to another, and they all took food.",
+      "facts": [
+       "F7"
+      ]
+     }
+    ],
+    [
+     {
+      "id": "s21",
+      "text": "Two hundred and seventy-six souls were aboard that ship.",
+      "facts": [
+       "F8"
+      ]
+     },
+     {
+      "id": "s22",
+      "text": "Strengthened by their meal, they heaved the wheat into the sea so that she would ride higher in the water.",
+      "facts": [
+       "F8"
+      ]
+     }
+    ]
+   ]
+  },
+  "ledger": [
+   "Recount: Acts 27:21-38 in the order of the verses.",
+   "Narrator: “Think how a ship sounds…”, “How could a prisoner be so certain?”, “Paul did not say that the danger was over” and “Not everyone meant to wait” are comments.",
+   "Sensory and figurative: “groaning timbers”, “as calmly as if he sat at a quiet table”, “Courage spread from one to another”, “the sea floor was rising to meet them”.",
+   "Inferred: “so that she would ride higher in the water” are the writer’s reading of 27:32 and 27:38.",
+   "Units: a fathom is about 1.8 metres, so twenty and fifteen fathoms are roughly 37 and 27 metres (conversion from outside Scripture).",
+   "Textual variant: in 27:37 a few early manuscripts give 76 rather than 276. [Please verify against a critical edition.]"
+  ],
+  "questions": [
+   {
+    "id": "w05-storm-01-q01",
+    "passage": "w05-storm-01",
+    "type": "LI",
+    "strands": [
+     "V5.1",
+     "CS5.1"
+    ],
+    "stem": "What did Paul mean when he told them to “cheer up” or “take heart”?",
+    "options": [
+     {
+      "text": "They should give up trying",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "They should sing a loud song",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "They should feel hope again",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "They should go to sleep now",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Cheer up"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "take courage"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "take heart"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-storm-01-q02",
+    "passage": "w05-storm-01",
+    "type": "CI",
+    "strands": [
+     "CS5.2"
+    ],
+    "stem": "Which sentence best sums up what Paul told the people?",
+    "options": [
+     {
+      "text": "They would have to run aground on an island",
+      "trap": "one-fact",
+      "key": "A"
+     },
+     {
+      "text": "An angel had come and stood beside him in the night",
+      "trap": "one-fact",
+      "key": "B"
+     },
+     {
+      "text": "All would live, though the ship would be lost",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The ship and everyone on it would reach Rome",
+      "trap": "opposite",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s4",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "No one will die",
+       "ship",
+       "angel",
+       "island"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s7",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "lose your life",
+       "ship",
+       "angel",
+       "island"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s5",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s6",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s8",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s9",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "no loss of life",
+       "ship",
+       "angel",
+       "island"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-storm-01-q03",
+    "passage": "w05-storm-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "What did Paul say would happen if the sailors did not stay on the ship?",
+    "options": [
+     {
+      "text": "The soldiers would row away instead",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "The wheat could not be thrown out",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "The others could not be saved",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "The angel would not come back again",
+      "trap": "not-in-text",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saved",
+       "stay"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saved",
+       "stay"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "saved",
+       "stay"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-storm-01-q04",
+    "passage": "w05-storm-01",
+    "type": "LI",
+    "strands": [
+     "CS5.1"
+    ],
+    "stem": "Why did the soldiers cut the ropes of the small boat?",
+    "options": [
+     {
+      "text": "To give Paul a way to get ashore",
+      "trap": "not-in-text",
+      "key": "A"
+     },
+     {
+      "text": "To make the ship sail much faster",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "To help the sailors set an anchor",
+      "trap": "opposite",
+      "key": "C"
+     },
+     {
+      "text": "To stop the sailors leaving in it",
+      "correct": true,
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "get away",
+       "cut",
+       "boat"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s12",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "escape",
+       "cut",
+       "boat"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "flee",
+       "slashed",
+       "boat"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "w05-storm-01-q05",
+    "passage": "w05-storm-01",
+    "type": "CI",
+    "strands": [
+     "CS6.2"
+    ],
+    "stem": "How do things change for the people from the start of this text to the end?",
+    "options": [
+     {
+      "text": "From feeling calm to being too afraid to eat",
+      "trap": "opposite",
+      "key": "A"
+     },
+     {
+      "text": "From sailing safely to being lost in a storm",
+      "trap": "not-in-text",
+      "key": "B"
+     },
+     {
+      "text": "From going hungry to eating and feeling braver",
+      "correct": true,
+      "key": "C"
+     },
+     {
+      "text": "From having one angel to having four anchors",
+      "trap": "true-but-irrelevant",
+      "key": "D"
+     }
+    ],
+    "evidence": {
+     "A": {
+      "spans": [
+       {
+        "sentence": "s1",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "braver",
+       "ate"
+      ]
+     },
+     "B": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s15",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s16",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s17",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "encouraged",
+       "ate"
+      ]
+     },
+     "C": {
+      "spans": [
+       {
+        "sentence": "s2",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s3",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s18",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s19",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s20",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s21",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s22",
+        "from": 0,
+        "to": -1
+       }
+      ],
+      "clues": [
+       "Courage",
+       "ate"
+      ]
+     }
+    },
+    "levelsAvailable": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  ]
+ }
+]

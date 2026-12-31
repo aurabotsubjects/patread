@@ -327,7 +327,7 @@ for k,ts in days.items():
             for l in 'ABC':
                 ids={s['id'] for p in t['levels'][l] for s in p}; sp=q['evidence'].get(l,{}).get('spans')
                 if not sp or any(x['sentence'] not in ids for x in sp): errors.append(f"{q['id']} {l}: no evidence")
-open('../review-week3.html','w',encoding='utf8').write(''.join(page))
+open('../review-week4.html','w',encoding='utf8').write(''.join(page))
 qq=[q for t in (H,PS,WD,CH) for q in t['questions']]
 from collections import Counter; print('quiz mix',Counter(q['type'] for q in qq),len(qq))
 print('\n'.join(errors) or 'Validator passed')

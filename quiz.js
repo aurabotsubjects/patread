@@ -88,7 +88,7 @@ export async function join(root, code, w = 1) {
   let onSaved, finished, gone;
   const persist = () => { try { localStorage.setItem(KEY, JSON.stringify({ name, level, answers })); } catch {} };
   const note = t => { const m = root.querySelector('#msg'); if (m) m.textContent = t; };
-  root.innerHTML = '<div class="paper"><h2>Quiz ${w}</h2><p>Connecting to your teacher…</p></div>';
+  root.innerHTML = `<div class="paper"><h2>Quiz ${w}</h2><p>Connecting to your teacher…</p></div>`;
   const form = () => root.innerHTML = `<div class="paper"><h2>Who are you?</h2>${names.length ? names.map(s => `<p><button data-n="${esc(s.name)}" data-l="${s.level}" type="button">${esc(s.name)}</button></p>`).join('') : `<p>Could not reach the teacher’s computer. You can still do the quiz. At the end you will get a code to give your teacher.</p><p><label>Name: <input id="nm" autocomplete="off"></label> Level: ${['A', 'B', 'C'].map(l => `<button data-l2="${l}" type="button">${NAMES[l]}</button>`).join(' ')}</p>`}</div>`;
   const quiz = () => {
     root.innerHTML = `<div class="paper"><h2>Quiz ${w}</h2><p>Read, then choose. You can change answers.</p>${bank.map(t => `<section><h3>${esc(t.title)}</h3>${t.levels[level].map(p => `<p${t.genre === 'poem' ? ' class="poem"' : ''}>${p.map(s => `<sup>${s.id.slice(1)}</sup>${bold(esc(s.text))}`).join(t.genre === 'poem' ? '<br>' : ' ')}</p>`).join('')}${t.questions.map((q, i) => `<fieldset><legend><b>${i + 1}. ${esc(q.stem)}</b></legend>${q.options.map(o => `<label><input type="radio" name="${q.id}" value="${o.key}"> ${o.key}. ${esc(o.text)}</label><br>`).join('')}</fieldset>`).join('')}</section>`).join('')}<p><button id="fin" type="button">Finish</button></p><p id="msg"></p></div>`;

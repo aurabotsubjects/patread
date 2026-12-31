@@ -1,8 +1,8 @@
 // Per-week settings shared by every screen.
 export const pad = w => 'w' + String(w).padStart(2, '0');
 // Which story picture a text uses.
-export const sceneKey = id => /flood/.test(id) ? 'flood' : /jonah/.test(id) ? 'jonah' : /jordan/.test(id) ? 'jordan' : /ark-/.test(id) ? 'ark-inside' : /manna/.test(id) ? 'red-sea' : /sea-|walls/.test(id) ? 'red-sea' : /carmel|fire-/.test(id) ? 'carmel' : /jericho/.test(id) ? 'jericho' : /gideon|jars/.test(id) ? 'gideon' : /daniel/.test(id) ? 'daniel' : 'goliath';
-export const OPEN_WEEKS = 4;
+export const sceneKey = id => /furnace/.test(id) ? 'furnace' : /voyage|w05-storm|wreck/.test(id) ? 'storm-at-sea' : /flood/.test(id) ? 'flood' : /jonah/.test(id) ? 'jonah' : /jordan/.test(id) ? 'jordan' : /ark-/.test(id) ? 'ark-inside' : /manna/.test(id) ? 'red-sea' : /sea-|walls/.test(id) ? 'red-sea' : /carmel|fire-/.test(id) ? 'carmel' : /jericho/.test(id) ? 'jericho' : /gideon|jars/.test(id) ? 'gideon' : /daniel/.test(id) ? 'daniel' : 'goliath';
+export const OPEN_WEEKS = 5;
 export const WEEKS = {
   1: { stories: [['goliath', 'David and Goliath', 'David stands with his sling while Goliath towers behind him.'], ['jericho', 'The Fall of Jericho', 'Priests blow rams’ horns beside the walls of Jericho.']],
     days: [['d1', 'Mon', 'Show what you can do'], ['d2', 'Tue', 'Find what the text says'], ['d3', 'Wed', 'Headings and captions'], ['d4', 'Thu', 'Word parts'], ['d5', 'Fri', 'Prove it, then Quiz 1']] },
@@ -12,4 +12,6 @@ export const WEEKS = {
     days: [['d1', 'Mon', 'Context clues'], ['d2', 'Tue', 'Roots and affix chains'], ['d3', 'Wed', 'Idioms and expressions'], ['d4', 'Thu', 'Similes, metaphors and mood'], ['d5', 'Fri', 'Poetry questions, then Quiz 3']] },
   4: { stories: [['flood', 'How the Flood Came and Went', 'The ark floats on dark flood water with a dove above it.'], ['jonah', 'Jonah and the Great Fish', 'A huge fish rises from stormy water near a small ship.']],
     days: [['d1', 'Mon', 'Cause and effect'], ['d2', 'Tue', 'Reports: headings and topics'], ['d3', 'Wed', 'Procedures: the order of steps'], ['d4', 'Thu', 'Diagrams, captions, bold words'], ['d5', 'Fri', 'Non-fiction questions, then Quiz 4']] },
+  5: { stories: [['storm-at-sea', 'Paul’s Voyage and Shipwreck', 'A wooden ship tilts in a storm at sea while sailors haul on ropes.'], ['furnace', 'Three Men and a Furnace', 'Three young men stand calmly in a glowing furnace with a fourth shining figure beside them.']],
+    days: [['d1', 'Mon', 'Follow the clue chain'], ['d2', 'Tue', 'Sum it up in three sentences'], ['d3', 'Wed', 'How a character changes'], ['d4', 'Thu', 'The one-fact trap'], ['d5', 'Fri', 'Put the clues together, then Quiz 5']] },
 };
