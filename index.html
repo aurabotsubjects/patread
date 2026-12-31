@@ -3,60 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Story Squad</title>
-<link rel="preload" href="fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/app.css">
+<title>Lantern Readers</title>
+<link rel="icon" href="art/icon-180.png"><link rel="apple-touch-icon" href="art/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="home">
-<header class="hero">
-  <div class="hero-title">
-    <h1 id="appName">Story Squad</h1>
-    <p>A story, a hunt and a sentence of your own, every day.</p>
-  </div>
-  <img class="hero-art" src="img/banner/home.webp" width="1672" height="941" alt="The five squad characters leaping out of a giant open book">
-</header>
-
-<main class="wrap">
-  <section class="today" id="todayBar">
-    <img id="todayFace" alt="" hidden>
-    <p id="todayText" aria-live="polite"></p>
-    <button id="todayBtn" type="button">Today</button>
-  </section>
-
-  <p><a id="lastDay" hidden></a> <a href="print.html">Print centre</a></p>
-
-  <p id="loadError" class="error" hidden></p>
-
-  <section aria-labelledby="squadHead">
-    <h2 id="squadHead">Who’s coming?</h2>
-    <ul class="squad" id="squad"></ul>
-  </section>
-
-  <section aria-labelledby="termHead">
-    <h2 id="termHead">Pick a term</h2>
-    <div class="doors" id="doors"></div>
-  </section>
-</main>
-
-<footer>
-  <label><input type="checkbox" id="sound"> Sound</label>
-  <label><input type="checkbox" id="noMotion"> Animations off</label>
-</footer>
-
-<dialog id="termDialog" aria-labelledby="dlgTitle">
-  <div class="dlg-head">
-    <h2 id="dlgTitle"></h2>
-    <form method="dialog"><button>Close</button></form>
-  </div>
-  <p id="dlgNote"></p>
-  <ol class="weeks" id="dlgWeeks"></ol>
-</dialog>
-
-<script src="js/fx.js"></script>
-<script src="js/app.js"></script>
-<script>
-try { var last = JSON.parse(FX.store.get("last")); if (last) { var a = document.getElementById("lastDay"); a.href = "day.html" + last.q; a.textContent = "Last opened: " + last.text; a.hidden = false; } } catch (e) {}
-</script>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header><a class="brand" href="#/"><img src="art/logo.webp" alt="">Lantern Readers</a><a id="class" href="#/class">Class</a><a id="settings" href="#/settings">Settings</a><button id="calm" type="button" aria-pressed="false">Calm mode</button></header>
+<main id="app" tabindex="-1"></main>
+<script type="module" src="app.js"></script>
 </body>
 </html>
