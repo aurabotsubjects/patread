@@ -904,7 +904,7 @@
     "stem": "Why did the Lord tell Elijah to hide?",
     "options": [
      {
-      "text": "The brook was about to dry up",
+      "text": "The brook was about to dry up, and Elijah would need to find water somewhere else",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -1123,7 +1123,7 @@
     "stem": "What does it show that the ravens came every morning and evening?",
     "options": [
      {
-      "text": "Elijah was very hungry",
+      "text": "Elijah was always very hungry at those times",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -1331,7 +1331,7 @@
       "key": "C"
      },
      {
-      "text": "He asked the ravens for money",
+      "text": "He asked the ravens to bring him money as well",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -2563,7 +2563,7 @@
     "stem": "Why did Andrew doubt the boy’s food would be enough?",
     "options": [
      {
-      "text": "The boy would not share it",
+      "text": "The boy did not want to share his food with any of them",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -2760,7 +2760,7 @@
       "key": "B"
      },
      {
-      "text": "There was a real table on the hill",
+      "text": "There was a real wooden table set up on the side of the hill",
       "trap": "opposite",
       "key": "C"
      },
@@ -3037,7 +3037,7 @@
       "key": "B"
      },
      {
-      "text": "Boys should not carry their lunch",
+      "text": "Boys should not carry their own lunch to big meetings",
       "trap": "not-in-text",
       "key": "C"
      },
@@ -4199,7 +4199,7 @@
       "key": "C"
      },
      {
-      "text": "They were afraid of him and ran away",
+      "text": "They were so afraid of him that they ran away and did not come back",
       "trap": "opposite",
       "key": "D"
      }
@@ -4712,7 +4712,7 @@
     "stem": "Why did Saul’s friends take him out at night?",
     "options": [
      {
-      "text": "The gates were closed for the night",
+      "text": "The gates of the city were always shut tight during the night",
       "trap": "true-but-irrelevant",
       "key": "A"
      },
@@ -5089,7 +5089,7 @@
       "key": "B"
      },
      {
-      "text": "It was a joke that no one took seriously",
+      "text": "It was only a joke that nobody in the city took very seriously",
       "trap": "opposite",
       "key": "C"
      },
@@ -5244,7 +5244,7 @@
       "key": "A"
      },
      {
-      "text": "The men at the gate found him",
+      "text": "The men watching at the gate found him",
       "trap": "opposite",
       "key": "B"
      },

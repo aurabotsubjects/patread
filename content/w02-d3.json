@@ -688,7 +688,7 @@
       "key": "A"
      },
      {
-      "text": "They wanted Daniel’s work to be easier",
+      "text": "They wanted to make Daniel’s work much easier for him",
       "trap": "opposite",
       "key": "B"
      },
@@ -833,7 +833,7 @@
     "stem": "What does it show that Daniel prayed three times a day after the law was signed?",
     "options": [
      {
-      "text": "He had not heard about the law",
+      "text": "He had not yet heard anything about the new law at all",
       "trap": "opposite",
       "key": "A"
      },

@@ -4,7 +4,7 @@
   "title": "Haman’s Report to the King",
   "genre": "persuasive",
   "scripture": [
-   "Esther 3:1-11"
+   "Esther 3:1-15"
   ],
   "week": 9,
   "reviewed": null,
@@ -155,80 +155,90 @@
       "facts": [
        "F3"
       ]
+     },
+     {
+      "id": "s5",
+      "text": "Haman even had lots cast to choose the day for carrying out his plan.",
+      "facts": []
      }
     ],
     [
      {
-      "id": "s5",
+      "id": "s6",
       "text": "Here is the report he gave the king.",
       "facts": []
      },
      {
-      "id": "s6",
+      "id": "s7",
       "text": "\"There is a certain people scattered among the peoples in all the provinces of your kingdom.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s7",
+      "id": "s8",
       "text": "Their laws are different from other people’s.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s8",
+      "id": "s9",
       "text": "They don’t keep the king’s laws.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s9",
+      "id": "s10",
       "text": "Therefore it is not for the king’s profit to allow them to remain.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s10",
+      "id": "s11",
       "text": "If it pleases the king, let it be written that they be destroyed.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s11",
+      "id": "s12",
       "text": "I will pay ten thousand talents of silver into the king’s treasuries.\"",
       "facts": [
        "F5"
       ]
      },
      {
-      "id": "s12",
+      "id": "s13",
       "text": "Then he waited for the king’s answer.",
       "facts": []
      }
     ],
     [
      {
-      "id": "s13",
+      "id": "s14",
       "text": "The king took the ring from his hand and gave it to Haman.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s14",
+      "id": "s15",
       "text": "\"Do with them as it seems good to you,\" he said.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s15",
+      "id": "s16",
       "text": "Soon letters sealed with that ring were racing to every province.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "The king and Haman sat down to drink, but the city of Susa was confused.",
       "facts": []
      }
     ]
@@ -251,55 +261,65 @@
      },
      {
       "id": "s3",
+      "text": "Day after day the king’s servants asked Mordecai why he ignored the king’s command, and in the end they told Haman, to see whether Mordecai’s reason would be allowed to stand.",
+      "facts": []
+     },
+     {
+      "id": "s4",
       "text": "Wrath filled Haman, yet he scorned the idea of striking at one man alone, and resolved instead to destroy Mordecai’s entire people.",
       "facts": [
        "F3"
       ]
+     },
+     {
+      "id": "s5",
+      "text": "Before the king was told anything, Haman had lots cast, month by month, to settle the day for his plan.",
+      "facts": []
      }
     ],
     [
      {
-      "id": "s4",
+      "id": "s6",
       "text": "Observe how smoothly he put the matter to the king.",
       "facts": []
      },
      {
-      "id": "s5",
+      "id": "s7",
       "text": "\"There is a certain people scattered abroad and dispersed among the peoples in all the provinces of your kingdom,",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s6",
+      "id": "s8",
       "text": "and their laws are different from other people’s.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s7",
+      "id": "s9",
       "text": "They don’t keep the king’s laws.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s8",
+      "id": "s10",
       "text": "Therefore it is not for the king’s profit to allow them to remain.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s9",
+      "id": "s11",
       "text": "If it pleases the king, let it be written that they be destroyed;",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s10",
+      "id": "s12",
       "text": "and I will pay ten thousand talents of silver into the king’s treasuries.\"",
       "facts": [
        "F5"
@@ -308,15 +328,25 @@
     ],
     [
      {
-      "id": "s11",
+      "id": "s13",
       "text": "Without, so far as we are told, a single question, the king drew the ring from his hand and gave it to Haman, to do with that people as seemed good to him.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s12",
+      "id": "s14",
       "text": "Scribes were summoned, letters were sealed with the royal ring, and couriers hurried them to every province, while the king and Haman sat down to drink.",
+      "facts": []
+     },
+     {
+      "id": "s15",
+      "text": "The city of Susa, however, was left bewildered.",
+      "facts": []
+     },
+     {
+      "id": "s16",
+      "text": "Notice what Haman’s report leaves out: it gives no name, not Mordecai’s and not even that of the Jews, and it says nothing at all about a bow that was never made.",
       "facts": []
      }
     ]
@@ -398,7 +428,7 @@
         "to": -1
        },
        {
-        "sentence": "s6",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        }
@@ -417,12 +447,12 @@
         "to": -1
        },
        {
-        "sentence": "s3",
+        "sentence": "s4",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s5",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        }
@@ -487,7 +517,7 @@
      "B": {
       "spans": [
        {
-        "sentence": "s6",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        }
@@ -499,7 +529,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s5",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        }
@@ -562,7 +592,7 @@
      "B": {
       "spans": [
        {
-        "sentence": "s11",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }
@@ -574,7 +604,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s10",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }
@@ -851,23 +881,28 @@
       "id": "s3",
       "text": "By way of a messenger he begged Esther to go to the king on behalf of her people.",
       "facts": []
+     },
+     {
+      "id": "s4",
+      "text": "He even sent her a copy of the decree, so that she would understand exactly what had been ordered.",
+      "facts": []
      }
     ],
     [
      {
-      "id": "s4",
+      "id": "s5",
       "text": "She hesitated, and not without cause.",
       "facts": []
      },
      {
-      "id": "s5",
+      "id": "s6",
       "text": "Whoever walked unsummoned into the inner court, man or woman, faced a single law: death, unless the king extended the golden sceptre.",
       "facts": [
        "F2"
       ]
      },
      {
-      "id": "s6",
+      "id": "s7",
       "text": "And thirty days had passed since he last asked for her.",
       "facts": [
        "F3"
@@ -876,38 +911,38 @@
     ],
     [
      {
-      "id": "s7",
+      "id": "s8",
       "text": "Mordecai’s answer was unflinching.",
       "facts": []
      },
      {
-      "id": "s8",
+      "id": "s9",
       "text": "If she kept silent, help would come from elsewhere, but she herself would not escape; and who could tell whether she had not been made queen for just such a time as this?",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s9",
+      "id": "s10",
       "text": "It was a hard thing to hear, and it left her no hiding place.",
       "facts": []
      }
     ],
     [
      {
-      "id": "s10",
+      "id": "s11",
       "text": "Something in Esther settled.",
       "facts": []
      },
      {
-      "id": "s11",
+      "id": "s12",
       "text": "Let all the Jews in Susa fast for her three days and nights, she said, as she and her maidens would also.",
       "facts": [
        "F5"
       ]
      },
      {
-      "id": "s12",
+      "id": "s13",
       "text": "After that she would go, law or no law: \"and if I perish, I perish.\"",
       "facts": [
        "F6"
@@ -916,40 +951,45 @@
     ],
     [
      {
-      "id": "s13",
+      "id": "s14",
       "text": "On the third day she clothed herself royally and stood in the court, where the king could see her from his throne.",
       "facts": [
        "F7"
       ]
      },
      {
-      "id": "s14",
+      "id": "s15",
       "text": "Picture the silence while she waited.",
       "facts": []
      },
      {
-      "id": "s15",
+      "id": "s16",
       "text": "Then out came the golden sceptre.",
       "facts": [
        "F7"
       ]
      },
      {
-      "id": "s16",
+      "id": "s17",
       "text": "\"What is your request?\" said the king, offering up to half of his kingdom.",
       "facts": []
      },
      {
-      "id": "s17",
+      "id": "s18",
       "text": "Remarkably, she did not yet name it.",
       "facts": []
      },
      {
-      "id": "s18",
+      "id": "s19",
       "text": "She merely asked that he and Haman would come to a banquet.",
       "facts": [
        "F8"
       ]
+     },
+     {
+      "id": "s20",
+      "text": "It was a quiet first step in a desperate matter, and a patient one.",
+      "facts": []
      }
     ]
    ]
@@ -1058,22 +1098,22 @@
      "C": {
       "spans": [
        {
-        "sentence": "s5",
-        "from": 0,
-        "to": -1
-       },
-       {
         "sentence": "s6",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s12",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        },
        {
         "sentence": "s13",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s14",
         "from": 0,
         "to": -1
        }
@@ -1161,12 +1201,12 @@
      "C": {
       "spans": [
        {
-        "sentence": "s5",
+        "sentence": "s6",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s12",
+        "sentence": "s13",
         "from": 0,
         "to": -1
        }

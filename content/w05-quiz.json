@@ -13,12 +13,11 @@
    "F1": "Saul was threatening the Lord’s followers and got letters from the high priest so he could bring them bound to Jerusalem",
    "F2": "Near Damascus a light from the sky shone around him and he fell to the ground",
    "F3": "A voice asked why Saul was persecuting him, and said, I am Jesus",
-   "F4": "Saul was told to go into the city, where he would be told what to do",
-   "F5": "The men with him stood speechless, hearing the sound but seeing no one",
-   "F6": "Saul could not see; he was led by the hand and for three days did not eat or drink",
-   "F7": "The Lord told a disciple named Ananias to go to Saul on Straight Street",
-   "F8": "Ananias was wary because of the harm Saul had done, but the Lord said he had chosen Saul",
-   "F9": "Ananias laid hands on Saul and called him brother; Saul saw again, was baptized and ate"
+   "F4": "Saul was told to go into the city, where he would be told what to do; The men with him stood speechless, hearing the sound but seeing no one",
+   "F5": "Saul could not see; he was led by the hand and for three days did not eat or drink",
+   "F6": "The Lord told a disciple named Ananias to go to Saul on Straight Street",
+   "F7": "Ananias was wary because of the harm Saul had done, but the Lord said he had chosen Saul",
+   "F8": "Ananias laid hands on Saul and called him brother; Saul saw again, was baptized and ate"
   },
   "levels": {
    "A": [
@@ -89,14 +88,14 @@
       "id": "s9",
       "text": "The men with Saul could not speak.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s10",
       "text": "They heard a sound but saw no one.",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -105,21 +104,21 @@
       "id": "s11",
       "text": "Saul could not see.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s12",
       "text": "The men led him by the hand.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s13",
       "text": "For three days he did not eat or drink.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -128,14 +127,14 @@
       "id": "s14",
       "text": "The Lord spoke to Ananias.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s15",
       "text": "\"Go to Straight Street and find Saul,\" he said.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -144,21 +143,21 @@
       "id": "s16",
       "text": "Ananias did not want to go at first.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s17",
       "text": "\"Lord, this man has hurt your people,\" he said.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s18",
       "text": "But the Lord said, \"Go. I have chosen him.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -167,14 +166,14 @@
       "id": "s19",
       "text": "Ananias put his hands on Saul and called him \"Brother\".",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s20",
       "text": "At once Saul could see. He was baptized, and then he ate.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -233,7 +232,7 @@
       "id": "s7",
       "text": "The men travelling with him stood speechless, for they heard the sound but could see nobody.",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -242,14 +241,14 @@
       "id": "s8",
       "text": "When Saul got up and opened his eyes, he could see nothing at all.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s9",
       "text": "The proud hunter had to be led by the hand into Damascus, where for three days he neither ate nor drank.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -258,7 +257,7 @@
       "id": "s10",
       "text": "In the same city lived a disciple named Ananias. The Lord told him in a vision to go to Straight Street and ask for Saul.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -267,14 +266,14 @@
       "id": "s11",
       "text": "Ananias hesitated. \"Lord, I have heard how much harm this man has done to your people,\" he said.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s12",
       "text": "But the Lord replied, \"Go, for I have chosen him to carry my name to nations and kings.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -283,14 +282,14 @@
       "id": "s13",
       "text": "So Ananias went, laid his hands on Saul and called him \"Brother Saul.\"",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s14",
       "text": "Something like scales fell from Saul’s eyes. He could see again, and he was baptized and took some food.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -354,7 +353,7 @@
       "id": "s8",
       "text": "His companions stood rooted and dumb, hearing the sound yet seeing no one.",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -363,7 +362,7 @@
       "id": "s9",
       "text": "Saul rose, opened his eyes and found only darkness.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
@@ -375,7 +374,7 @@
       "id": "s11",
       "text": "The man who had meant to march prisoners out of Damascus was himself led into it by the hand, and for three days he took neither food nor water.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -384,7 +383,7 @@
       "id": "s12",
       "text": "Meanwhile the Lord spoke in a vision to a disciple called Ananias, sending him to the street named Straight, where Saul of Tarsus was praying.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -393,21 +392,21 @@
       "id": "s13",
       "text": "Ananias was not eager.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s14",
       "text": "He had heard from many people about the evil this man had done in Jerusalem, and he said so.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s15",
       "text": "The Lord’s answer was firm: \"Go your way, for he is my chosen vessel to carry my name before nations, kings and the children of Israel.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -416,14 +415,14 @@
       "id": "s16",
       "text": "Ananias went. Laying his hands on the man he had feared, he began with two words: \"Brother Saul.\"",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s17",
       "text": "At once something like scales dropped from Saul’s eyes; he saw, he rose, he was baptized, and he ate and grew strong again.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

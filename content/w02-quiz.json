@@ -496,7 +496,7 @@
     "stem": "Why did David feel troubled after he cut the robe?",
     "options": [
      {
-      "text": "He was afraid Saul had seen him",
+      "text": "He was afraid that Saul had seen him do it",
       "trap": "opposite",
       "key": "A"
      },
@@ -616,7 +616,7 @@
       "key": "A"
      },
      {
-      "text": "To prove he was a good tailor",
+      "text": "To prove that he was skilled at making robes",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -810,7 +810,7 @@
       "key": "A"
      },
      {
-      "text": "He was sad that the cave was cold",
+      "text": "He was sad because the cave was so cold and dark for them",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -1367,7 +1367,7 @@
       "key": "A"
      },
      {
-      "text": "He pulled Jacob across the river",
+      "text": "He pulled Jacob by the leg across the river",
       "trap": "true-but-irrelevant",
       "key": "B"
      },
@@ -1546,7 +1546,7 @@
       "key": "B"
      },
      {
-      "text": "Because the man did not like his old name",
+      "text": "Because the man did not like the sound of the name he had before",
       "trap": "not-in-text",
       "key": "C"
      },
@@ -1740,7 +1740,7 @@
       "key": "C"
      },
      {
-      "text": "He wanted to cross the river alone",
+      "text": "He wanted to cross the river all by himself",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -2340,7 +2340,7 @@
       "key": "C"
      },
      {
-      "text": "A borrowed boat",
+      "text": "A boat that had been borrowed",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -2588,7 +2588,7 @@
     "stem": "What does it tell us that the man put out his hand and took the axe head?",
     "options": [
      {
-      "text": "Elisha had thrown it back",
+      "text": "Elisha had thrown it back up to him",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -2720,7 +2720,7 @@
       "key": "A"
      },
      {
-      "text": "Elisha was angry that the axe was borrowed",
+      "text": "Elisha was angry that the man had borrowed the axe",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -3496,7 +3496,7 @@
     "stem": "Why was Naaman angry at Elisha’s message?",
     "options": [
      {
-      "text": "He thought the Jordan was too far away",
+      "text": "He thought that the River Jordan was much too far away to travel to",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -3603,7 +3603,7 @@
       "key": "C"
      },
      {
-      "text": "Naaman should wait for a better prophet",
+      "text": "Naaman should wait until a better prophet came along",
       "trap": "opposite",
       "key": "D"
      }
@@ -3685,7 +3685,7 @@
       "key": "B"
      },
      {
-      "text": "Elisha coming out to him",
+      "text": "Elisha coming out of his house to speak to him",
       "trap": "opposite",
       "key": "C"
      },

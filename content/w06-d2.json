@@ -13,12 +13,11 @@
    "F1": "Joseph was taken to Egypt as a slave and served Potiphar, an officer of Pharaoh",
    "F2": "The Lord was with Joseph, and Potiphar trusted him with everything",
    "F3": "Joseph refused to do wrong, saying it would be a sin against God and a betrayal of his master",
-   "F4": "He was put in prison although he had not done the wrong he was accused of",
-   "F5": "In prison the keeper put Joseph in charge of the other prisoners",
-   "F6": "Joseph noticed that two prisoners looked sad and said that interpretations belong to God",
-   "F7": "He told Pharaoh that the answer was not in him, but that God would answer",
-   "F8": "He was thirty years old when he stood before Pharaoh and became ruler over Egypt",
-   "F9": "He gathered grain in the years of plenty and opened the storehouses when famine came"
+   "F4": "He was put in prison although he had not done the wrong he was accused of; In prison the keeper put Joseph in charge of the other prisoners",
+   "F5": "Joseph noticed that two prisoners looked sad and said that interpretations belong to God",
+   "F6": "He told Pharaoh that the answer was not in him, but that God would answer",
+   "F7": "He was thirty years old when he stood before Pharaoh and became ruler over Egypt",
+   "F8": "He gathered grain in the years of plenty and opened the storehouses when famine came"
   },
   "levels": {
    "A": [
@@ -99,28 +98,28 @@
       "id": "s11",
       "text": "The man who ran the prison put him in charge of the others.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s12",
       "text": "One day Joseph saw that two men looked sad.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s13",
       "text": "He asked them why.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s14",
       "text": "He said the meaning of dreams belongs to God.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -129,14 +128,14 @@
       "id": "s15",
       "text": "Later the king asked Joseph about a dream.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s16",
       "text": "\"It is not in me,\" said Joseph. \"God will answer.\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -145,21 +144,21 @@
       "id": "s17",
       "text": "Joseph was thirty years old when he became a ruler in Egypt.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s18",
       "text": "In the good years he saved grain.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s19",
       "text": "When hunger came, he opened the storehouses.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -219,21 +218,21 @@
       "id": "s8",
       "text": "Instead, the keeper of the prison soon put him in charge of all the other prisoners.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s9",
       "text": "One morning Joseph noticed that two of them looked troubled, and he asked what was wrong.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s10",
       "text": "\"Don’t interpretations belong to God?\" he said, and invited them to tell him their dreams.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -247,7 +246,7 @@
       "id": "s12",
       "text": "\"It isn’t in me,\" Joseph told the king. \"God will give Pharaoh an answer of peace.\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -256,14 +255,14 @@
       "id": "s13",
       "text": "He was thirty years old when he became ruler over the land of Egypt.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s14",
       "text": "During seven years of plenty he gathered grain, and when famine came he opened the storehouses so that people could buy food.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -321,14 +320,14 @@
       "id": "s8",
       "text": "Before long the keeper had handed him charge of the other prisoners.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s9",
       "text": "He still noticed other people’s troubles: seeing two officials looking downcast one morning, he asked why, and reminded them that the interpretation of dreams belongs to God.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -342,7 +341,7 @@
       "id": "s11",
       "text": "When the most powerful man in the land said he had heard that Joseph could explain dreams, he answered, \"It isn’t in me. God will give Pharaoh an answer of peace.\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -351,14 +350,14 @@
       "id": "s12",
       "text": "At thirty years of age the former slave stood as ruler over all Egypt.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s13",
       "text": "He did not squander the seven good years, but piled up grain like the sand of the sea, so that when famine gripped the lands he could open the storehouses.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

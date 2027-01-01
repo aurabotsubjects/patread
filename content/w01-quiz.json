@@ -621,7 +621,7 @@
     "stem": "Why could Rahab let the spies down through her window?",
     "options": [
      {
-      "text": "The wall had already fallen",
+      "text": "The city wall had already fallen down flat",
       "trap": "opposite",
       "key": "A"
      },
@@ -725,7 +725,7 @@
       "key": "C"
      },
      {
-      "text": "The king had told her to ask",
+      "text": "The king of Jericho had ordered her to ask them",
       "trap": "opposite",
       "key": "D"
      }
@@ -1328,7 +1328,7 @@
       "key": "C"
      },
      {
-      "text": "A boat with a sail",
+      "text": "A small boat with a cloth sail",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -1411,7 +1411,7 @@
       "key": "C"
      },
      {
-      "text": "She did not care about the baby",
+      "text": "She did not care what happened to the baby at all",
       "trap": "opposite",
       "key": "D"
      }
@@ -1585,7 +1585,7 @@
     "stem": "What is the main idea of this passage?",
     "options": [
      {
-      "text": "A princess went to the river to wash",
+      "text": "A princess went down to the river to wash one day",
       "trap": "one-fact",
       "key": "A"
      },
@@ -2374,7 +2374,7 @@
     "stem": "Why did Abram take his trained men with him?",
     "options": [
      {
-      "text": "To visit the place called Dan",
+      "text": "To go and visit the far-off place called Dan",
       "trap": "true-but-irrelevant",
       "key": "A"
      },
@@ -2549,7 +2549,7 @@
       "key": "B"
      },
      {
-      "text": "They shared out the goods",
+      "text": "They shared out all the goods among the men",
       "trap": "word-match",
       "key": "C"
      },
@@ -2618,7 +2618,7 @@
     "stem": "What is the main idea of this report?",
     "options": [
      {
-      "text": "Four kings fought five kings",
+      "text": "Four kings went to war against five other kings",
       "trap": "one-fact",
       "key": "A"
      },
@@ -3436,7 +3436,7 @@
     "stem": "Why did Aaron and Hur hold up Moses’s hands?",
     "options": [
      {
-      "text": "They wanted to stop the battle",
+      "text": "They wanted to bring the battle to a stop",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -3635,7 +3635,7 @@
       "key": "C"
      },
      {
-      "text": "Amalek ran away at once",
+      "text": "Amalek’s army ran away as soon as it began",
       "trap": "not-in-text",
       "key": "D"
      }

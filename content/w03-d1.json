@@ -597,7 +597,7 @@
       "key": "A"
      },
      {
-      "text": "They were very hungry",
+      "text": "They were very hungry and tired",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -703,7 +703,7 @@
     "stem": "What was a staff?",
     "options": [
      {
-      "text": "A flag that Israel followed",
+      "text": "A bright flag that the people of Israel followed",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -811,7 +811,7 @@
       "key": "C"
      },
      {
-      "text": "Be quiet and go to sleep",
+      "text": "Be quiet, lie down and go to sleep",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -883,7 +883,7 @@
     "stem": "How did the cloud help Israel?",
     "options": [
      {
-      "text": "It carried the people over the sea",
+      "text": "It lifted the people up and carried them over to the other side of the sea",
       "trap": "not-in-text",
       "key": "A"
      },

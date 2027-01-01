@@ -427,7 +427,7 @@
       "key": "C"
      },
      {
-      "text": "Pools of water",
+      "text": "Deep pools of fresh water",
       "trap": "true-but-irrelevant",
       "key": "D"
      }
@@ -583,7 +583,7 @@
       "key": "C"
      },
      {
-      "text": "Because the flakes melted faster",
+      "text": "Because the thin flakes melted faster that day",
       "trap": "opposite",
       "key": "D"
      }
@@ -660,7 +660,7 @@
       "key": "A"
      },
      {
-      "text": "It grew too heavy to carry",
+      "text": "It grew too heavy to carry home later",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -755,7 +755,7 @@
       "key": "A"
      },
      {
-      "text": "Those who gathered most were rich",
+      "text": "Those who gathered the most became rich and sold it",
       "trap": "not-in-text",
       "key": "B"
      },

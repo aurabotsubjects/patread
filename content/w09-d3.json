@@ -105,27 +105,32 @@
      },
      {
       "id": "s14",
+      "text": "The other prisoners listened.",
+      "facts": []
+     },
+     {
+      "id": "s15",
       "text": "An earthquake shook the doors open.",
       "facts": [
        "F5"
       ]
      },
      {
-      "id": "s15",
+      "id": "s16",
       "text": "Their chains came loose.",
       "facts": [
        "F5"
       ]
      },
      {
-      "id": "s16",
+      "id": "s17",
       "text": "But they did not run away.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s17",
+      "id": "s18",
       "text": "They stayed, and the jailer came to believe in Jesus.",
       "facts": [
        "F6"
@@ -172,49 +177,59 @@
       "id": "s6",
       "text": "Once inside, he told his friends what had happened and then left for another place.",
       "facts": []
+     },
+     {
+      "id": "s7",
+      "text": "Herod had meant to bring him out to the people after the Passover.",
+      "facts": []
      }
     ],
     [
      {
-      "id": "s7",
+      "id": "s8",
       "text": "Paul and Silas, by contrast, were wide awake at midnight, praying and singing hymns.",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s8",
-      "text": "No angel is mentioned.",
-      "facts": []
-     },
-     {
       "id": "s9",
-      "text": "Nor do the two men seem to be waiting for one.",
+      "text": "The other prisoners could hear every word.",
       "facts": []
      },
      {
       "id": "s10",
+      "text": "No angel is mentioned.",
+      "facts": []
+     },
+     {
+      "id": "s11",
+      "text": "Nor do the two men seem to be waiting for one.",
+      "facts": []
+     },
+     {
+      "id": "s12",
       "text": "Instead, an earthquake threw open every door and loosened every chain.",
       "facts": [
        "F5"
       ]
      },
      {
-      "id": "s11",
+      "id": "s13",
       "text": "Yet the two men stayed exactly where they could be found.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s12",
+      "id": "s14",
       "text": "Because they stayed, their jailer heard their message and believed.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s13",
+      "id": "s15",
       "text": "That same night he washed their wounds and fed them at his own table.",
       "facts": []
      }
@@ -285,44 +300,54 @@
      },
      {
       "id": "s10",
-      "text": "Their backs had been beaten with rods and their feet had been fast in the stocks.",
+      "text": "Even the other prisoners, we are told, were listening to them.",
       "facts": []
      },
      {
       "id": "s11",
+      "text": "Their backs had been beaten with rods and their feet had been fast in the stocks.",
+      "facts": []
+     },
+     {
+      "id": "s12",
       "text": "Their deliverance, if that is the word for it, comes as noise and upheaval: the earth quakes, the doors swing wide and the chains fall.",
       "facts": [
        "F5"
       ]
      },
      {
-      "id": "s12",
+      "id": "s13",
       "text": "Here is the curious part.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s13",
+      "id": "s14",
       "text": "With the way open before them, they do not take it.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s14",
+      "id": "s15",
       "text": "They remain, and the man set to guard them ends the night as a believer.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s15",
+      "id": "s16",
+      "text": "When the trembling jailer asked what he must do to be saved, they told him to believe in the Lord Jesus.",
+      "facts": []
+     },
+     {
+      "id": "s17",
       "text": "He washes their wounds, sets food before them and rejoices with all his household.",
       "facts": []
      },
      {
-      "id": "s16",
+      "id": "s18",
       "text": "One story is about getting out; the other, it might be said, is about staying.",
       "facts": [
        "F3",
@@ -394,7 +419,7 @@
         "to": -1
        },
        {
-        "sentence": "s16",
+        "sentence": "s17",
         "from": 0,
         "to": -1
        }
@@ -423,12 +448,12 @@
         "to": -1
        },
        {
-        "sentence": "s7",
+        "sentence": "s8",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s11",
+        "sentence": "s13",
         "from": 0,
         "to": -1
        }
@@ -462,7 +487,7 @@
         "to": -1
        },
        {
-        "sentence": "s14",
+        "sentence": "s15",
         "from": 0,
         "to": -1
        }
@@ -530,7 +555,7 @@
         "to": -1
        },
        {
-        "sentence": "s14",
+        "sentence": "s15",
         "from": 0,
         "to": -1
        }
@@ -554,12 +579,12 @@
         "to": -1
        },
        {
-        "sentence": "s7",
+        "sentence": "s8",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s10",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }
@@ -588,7 +613,7 @@
         "to": -1
        },
        {
-        "sentence": "s11",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }
@@ -664,7 +689,7 @@
         "to": -1
        },
        {
-        "sentence": "s7",
+        "sentence": "s8",
         "from": 0,
         "to": -1
        }
@@ -681,7 +706,7 @@
         "to": -1
        },
        {
-        "sentence": "s16",
+        "sentence": "s18",
         "from": 0,
         "to": -1
        }
@@ -732,12 +757,12 @@
      "A": {
       "spans": [
        {
-        "sentence": "s16",
+        "sentence": "s17",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s17",
+        "sentence": "s18",
         "from": 0,
         "to": -1
        }
@@ -750,12 +775,12 @@
      "B": {
       "spans": [
        {
-        "sentence": "s11",
+        "sentence": "s13",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s12",
+        "sentence": "s14",
         "from": 0,
         "to": -1
        }
@@ -768,12 +793,12 @@
      "C": {
       "spans": [
        {
-        "sentence": "s13",
+        "sentence": "s14",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s14",
+        "sentence": "s15",
         "from": 0,
         "to": -1
        }
@@ -825,7 +850,7 @@
      "A": {
       "spans": [
        {
-        "sentence": "s14",
+        "sentence": "s15",
         "from": 0,
         "to": -1
        }
@@ -838,7 +863,7 @@
      "B": {
       "spans": [
        {
-        "sentence": "s10",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }
@@ -851,7 +876,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s11",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }

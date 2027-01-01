@@ -1728,13 +1728,12 @@
   "anchorFacts": {
    "F1": "Joshua gathered all the tribes of Israel at Shechem",
    "F2": "He reminded them that God had given them land they had not worked for, cities they had not built and fruit they had not planted",
-   "F3": "He told them to serve the Lord sincerely and put away other gods",
-   "F4": "He told them to choose that day whom they would serve",
-   "F5": "He said, “As for me and my house, we will serve the Lord”",
-   "F6": "The people said they would serve the Lord, who had brought them out of Egypt",
-   "F7": "Joshua warned them that this was not an easy promise to keep",
-   "F8": "They said they were witnesses to their own choice",
-   "F9": "Joshua set up a large stone under an oak as a witness"
+   "F3": "He told them to serve the Lord sincerely and put away other gods; He told them to choose that day whom they would serve",
+   "F4": "He said, “As for me and my house, we will serve the Lord”",
+   "F5": "The people said they would serve the Lord, who had brought them out of Egypt",
+   "F6": "Joshua warned them that this was not an easy promise to keep",
+   "F7": "They said they were witnesses to their own choice",
+   "F8": "Joshua set up a large stone under an oak as a witness"
   },
   "levels": {
    "A": [
@@ -1790,14 +1789,14 @@
       "id": "s8",
       "text": "Choose today who you will serve.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s9",
       "text": "But as for me and my house, we will serve the Lord.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -1811,7 +1810,7 @@
       "id": "s11",
       "text": "He brought us out of Egypt.\"",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -1825,7 +1824,7 @@
       "id": "s13",
       "text": "\"It will not be easy,\" he warned them.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -1846,7 +1845,7 @@
       "id": "s16",
       "text": "\"We are witnesses,\" they said.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -1860,7 +1859,7 @@
       "id": "s18",
       "text": "It would help them remember their promise.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -1908,14 +1907,14 @@
       "id": "s6",
       "text": "Choose today whom you will serve.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s7",
       "text": "But as for me and my house, we will serve the Lord.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -1934,7 +1933,7 @@
       "id": "s10",
       "text": "They would never forsake the Lord, they said, for it was he who had brought them out of slavery in Egypt.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -1948,7 +1947,7 @@
       "id": "s12",
       "text": "Instead he warned them, \"You can't serve the Lord lightly, for he is a holy God.\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -1964,7 +1963,7 @@
       "id": "s14",
       "text": "\"You are witnesses against yourselves,\" said Joshua, and they agreed: \"We are witnesses.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -1973,7 +1972,7 @@
       "id": "s15",
       "text": "Then he took a great stone and set it up under an oak, so that no one could later pretend that the promise had never been made.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -2031,14 +2030,14 @@
       "id": "s8",
       "text": "Choose today whom you will serve,\"",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s9",
       "text": "and, without waiting to see which way the crowd would lean, he declared, \"but as for me and my house, we will serve the Lord.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -2047,7 +2046,7 @@
       "id": "s10",
       "text": "The response was swift. Far be it from us, said the people, to forsake the one who brought us up out of Egypt, out of the house of bondage.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -2061,7 +2060,7 @@
       "id": "s12",
       "text": "Joshua did the opposite, telling them bluntly that they were not able to do it, for the Lord was a holy God.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
@@ -2075,7 +2074,7 @@
       "id": "s14",
       "text": "Stung, perhaps, they would not be put off, and they consented to stand as witnesses against themselves.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -2084,7 +2083,7 @@
       "id": "s15",
       "text": "Last of all, under an oak, he raised a great stone, a silent hearer of all that had been promised, which would still be standing when the excitement had worn away.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {

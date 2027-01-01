@@ -14,11 +14,10 @@
    "F2": "Julius treated Paul kindly and let him visit his friends at Sidon",
    "F3": "The winds were against them and sailing was slow and difficult",
    "F4": "At Fair Havens, late in the season, Paul warned that sailing on would bring damage and loss",
-   "F5": "Julius listened to the ship’s master and owner rather than Paul, and most wanted to sail on to Phoenix",
-   "F6": "A gentle south wind began to blow, so they thought they had what they wanted and set out",
-   "F7": "A violent wind struck and the ship was driven along",
-   "F8": "The crew secured the small boat, strengthened the ship with cables, and threw cargo and then tackle overboard",
-   "F9": "Neither sun nor stars appeared for many days, and all hope of being saved was lost"
+   "F5": "Julius listened to the ship’s master and owner rather than Paul, and most wanted to sail on to Phoenix; A gentle south wind began to blow, so they thought they had what they wanted and set out",
+   "F6": "A violent wind struck and the ship was driven along",
+   "F7": "The crew secured the small boat, strengthened the ship with cables, and threw cargo and then tackle overboard",
+   "F8": "Neither sun nor stars appeared for many days, and all hope of being saved was lost"
   },
   "levels": {
    "A": [
@@ -107,21 +106,21 @@
       "id": "s11",
       "text": "Then a soft south wind began to blow.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s12",
       "text": "\"This is just what we need!\" they thought.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s13",
       "text": "So they set out.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -130,14 +129,14 @@
       "id": "s14",
       "text": "Before long, a wild wind roared down.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s15",
       "text": "It pushed the ship along.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -146,21 +145,21 @@
       "id": "s16",
       "text": "The men pulled up the small boat.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s17",
       "text": "They tied strong ropes around the ship.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s18",
       "text": "They threw the cargo and gear into the sea.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -169,14 +168,14 @@
       "id": "s19",
       "text": "For many days there was no sun and no stars.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s20",
       "text": "No one hoped to be saved any more.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -267,14 +266,14 @@
       "id": "s11",
       "text": "Soon a gentle south wind began to blow.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s12",
       "text": "Thinking they had exactly what they wanted, they pulled up the anchor and sailed close along the shore.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -283,14 +282,14 @@
       "id": "s13",
       "text": "Then, without much warning, a violent wind swept down from the island.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s14",
       "text": "The ship could not face it, so the sailors gave way and let it be driven along.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -299,14 +298,14 @@
       "id": "s15",
       "text": "They hauled up the small boat, passed cables round the ship to hold it together, and began to throw the cargo overboard.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s16",
       "text": "On the third day they threw out the ship’s own gear with their hands.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -315,14 +314,14 @@
       "id": "s17",
       "text": "For many days neither sun nor stars appeared.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s18",
       "text": "At last, all hope of being saved was gone.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -411,14 +410,14 @@
       "id": "s11",
       "text": "And then, as if to prove them right, a soft wind began to breathe from the south.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s12",
       "text": "\"Just what we hoped for,\" they must have said, and they weighed anchor and set off, hugging the shore.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -432,7 +431,7 @@
       "id": "s14",
       "text": "A tempest of a wind came hurtling down from the land, seized the ship and would not let her face it, so there was nothing to do but be driven wherever it pleased.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -446,14 +445,14 @@
       "id": "s16",
       "text": "They hoisted the small boat aboard, bound cables about the hull to strengthen it, and flung the cargo into the raging water.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s17",
       "text": "By the third day they were heaving the ship’s own tackle over the side.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -462,7 +461,7 @@
       "id": "s18",
       "text": "No sun by day, no stars by night, and the storm still pressing upon them: so it went on for many days, until every last hope of being saved had been taken away.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

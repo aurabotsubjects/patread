@@ -1033,7 +1033,7 @@
     "stem": "Why does the poet say “the fire licked up the water”?",
     "options": [
      {
-      "text": "To explain how animals drink",
+      "text": "To explain how wild animals drink water",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -1296,7 +1296,7 @@
     "stem": "How does the poem show that the Lord’s answer was unmistakable?",
     "options": [
      {
-      "text": "The wood caught fire from a spark",
+      "text": "The dry wood caught alight from one small spark",
       "trap": "opposite",
       "key": "A"
      },

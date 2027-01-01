@@ -775,7 +775,7 @@
       "key": "C"
      },
      {
-      "text": "The sea was full of traffic",
+      "text": "The sea was crowded with carts and busy traffic",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -1039,7 +1039,7 @@
       "key": "C"
      },
      {
-      "text": "To show the people were swimming",
+      "text": "To show that the people were swimming under the water",
       "trap": "opposite",
       "key": "D"
      }
@@ -1275,7 +1275,7 @@
     "stem": "How does the poem show that the people’s feelings changed?",
     "options": [
      {
-      "text": "They were calm at first and fearful at the end",
+      "text": "They were calm at first and grew more fearful by the very end",
       "trap": "opposite",
       "key": "A"
      },

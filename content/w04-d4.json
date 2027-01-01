@@ -474,7 +474,7 @@
       "key": "C"
      },
      {
-      "text": "They are the names of people in the story",
+      "text": "They are the names of the important people who are in the story",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -637,7 +637,7 @@
       "key": "B"
      },
      {
-      "text": "What kind of tree the wood came from",
+      "text": "What kind of tree the wood for the ark came from and how old it was",
       "trap": "not-in-text",
       "key": "C"
      },

@@ -510,7 +510,7 @@
       "key": "B"
      },
      {
-      "text": "To agree with both sides",
+      "text": "To agree with both of the sides",
       "trap": "opposite",
       "key": "C"
      },
@@ -627,7 +627,7 @@
       "key": "C"
      },
      {
-      "text": "Four hundred",
+      "text": "Four hundred altogether",
       "trap": "word-match",
       "key": "D"
      }
@@ -906,7 +906,7 @@
       "key": "A"
      },
      {
-      "text": "They stopped when Elijah spoke",
+      "text": "They stopped calling as soon as Elijah began to speak",
       "trap": "opposite",
       "key": "B"
      },

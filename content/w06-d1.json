@@ -15,15 +15,14 @@
   "week": 6,
   "reviewed": null,
   "anchorFacts": {
-   "F1": "Jacob loved Joseph more than his other sons and gave him a special coat, so his brothers hated him",
-   "F2": "Joseph told dreams in which his family bowed to him, and his brothers hated him even more",
-   "F3": "His brothers threw him into a pit and then sold him for twenty pieces of silver, and he was taken to Egypt",
-   "F4": "In Potiphar’s house the Lord was with Joseph, and Potiphar put him in charge of everything",
-   "F5": "Potiphar’s wife told a lie about Joseph, and Potiphar put him in prison",
-   "F6": "In prison Joseph explained the cupbearer’s dream, and it came true, but the cupbearer forgot him",
-   "F7": "Two years later Pharaoh had dreams nobody could explain, and the cupbearer remembered Joseph",
-   "F8": "Joseph said God would give the answer, explained the dreams and advised storing grain",
-   "F9": "Pharaoh put Joseph in charge of all Egypt"
+   "F1": "Jacob loved Joseph more than his other sons and gave him a special coat, so his brothers hated him; Joseph told dreams in which his family bowed to him, and his brothers hated him even more",
+   "F2": "His brothers threw him into a pit and then sold him for twenty pieces of silver, and he was taken to Egypt",
+   "F3": "In Potiphar’s house the Lord was with Joseph, and Potiphar put him in charge of everything",
+   "F4": "Potiphar’s wife told a lie about Joseph, and Potiphar put him in prison",
+   "F5": "In prison Joseph explained the cupbearer’s dream, and it came true, but the cupbearer forgot him",
+   "F6": "Two years later Pharaoh had dreams nobody could explain, and the cupbearer remembered Joseph",
+   "F7": "Joseph said God would give the answer, explained the dreams and advised storing grain",
+   "F8": "Pharaoh put Joseph in charge of all Egypt"
   },
   "levels": {
    "A": [
@@ -53,28 +52,28 @@
       "id": "s4",
       "text": "Then Joseph told them his dreams, where his family bowed down to him.",
       "facts": [
-       "F2"
+       "F1"
       ]
      },
      {
       "id": "s5",
       "text": "The brothers hated him even more.",
       "facts": [
-       "F2"
+       "F1"
       ]
      },
      {
       "id": "s6",
       "text": "They threw him into a pit.",
       "facts": [
-       "F3"
+       "F2"
       ]
      },
      {
       "id": "s7",
       "text": "Then they sold him for twenty pieces of silver, and he was taken to Egypt.",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -88,42 +87,42 @@
       "id": "s9",
       "text": "The Lord was with Joseph, so his work went well.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s10",
       "text": "Potiphar put him in charge of everything.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s11",
       "text": "But Potiphar’s wife told a lie about him.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s12",
       "text": "Potiphar was angry and put Joseph in prison.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s13",
       "text": "There Joseph explained a dream for the king’s cupbearer.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s14",
       "text": "The dream came true, but the cupbearer forgot Joseph.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -132,42 +131,42 @@
       "id": "s15",
       "text": "Two years later, the king of Egypt had strange dreams.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s16",
       "text": "No one could explain them.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s17",
       "text": "Then the cupbearer remembered Joseph.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s18",
       "text": "\"God will give the answer,\" said Joseph.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s19",
       "text": "He said a great hunger was coming, so grain must be saved.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s20",
       "text": "The king put Joseph in charge of all Egypt.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -190,14 +189,14 @@
       "id": "s3",
       "text": "Joseph then told them dreams in which his family bowed down to him, and they hated him all the more.",
       "facts": [
-       "F2"
+       "F1"
       ]
      },
      {
       "id": "s4",
       "text": "As a result, they threw him into an empty pit and later sold him for twenty pieces of silver, and so he was carried to Egypt.",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -211,28 +210,28 @@
       "id": "s6",
       "text": "Because the Lord was with Joseph, everything he did went well, and Potiphar put him in charge of his whole house.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s7",
       "text": "Then Potiphar’s wife told a lie about him, and her angry husband locked him in prison.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s8",
       "text": "There Joseph explained a dream for Pharaoh’s cupbearer, the servant who brought the king his drink.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s9",
       "text": "It came true exactly, but once the cupbearer was free, he forgot all about Joseph.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -246,7 +245,7 @@
       "id": "s11",
       "text": "Then Pharaoh, the king of Egypt, had two dreams that none of his wise men could explain, and at last the cupbearer remembered.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
@@ -258,14 +257,14 @@
       "id": "s13",
       "text": "He said that the answer would come from God, explained that seven years of famine would follow seven years of plenty, and advised Pharaoh to store grain.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s14",
       "text": "Pharaoh was so impressed that he put Joseph in charge of all Egypt.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -288,14 +287,14 @@
       "id": "s3",
       "text": "His dreams, in which first sheaves of grain and then the sun, moon and stars bowed down to him, fed that hatred until it grew.",
       "facts": [
-       "F2"
+       "F1"
       ]
      },
      {
       "id": "s4",
       "text": "The result was terrible: they stripped him of his coat, threw him into a dry pit and sold him for twenty pieces of silver to traders who carried him off to Egypt.",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -309,21 +308,21 @@
       "id": "s6",
       "text": "Instead, the Lord was with him, and his master Potiphar, noticing how everything prospered in his hands, trusted him with all that he had.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s7",
       "text": "Then came another fall, for Potiphar’s wife accused him falsely, and he was thrown into prison although he had done nothing to deserve it.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s8",
       "text": "Even there a door opened a crack: he explained the dream of the king’s cupbearer, who was soon restored to his post, just as Joseph had said, and promptly forgot him.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -337,21 +336,21 @@
       "id": "s10",
       "text": "But when Pharaoh was troubled by dreams that not one of his magicians could explain, the cupbearer’s memory woke, and Joseph was fetched from the dungeon.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s11",
       "text": "Refusing to take the credit, Joseph said that God would give the answer, explained that seven years of plenty would be swallowed by seven years of famine, and proposed that grain be stored while there was plenty.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s12",
       "text": "Pharaoh, who had heard many clever men and been helped by none, set this prisoner over the whole land of Egypt.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

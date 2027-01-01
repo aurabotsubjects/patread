@@ -612,7 +612,7 @@
       "key": "C"
      },
      {
-      "text": "They wanted to drink at the spring",
+      "text": "They wanted to go and drink water at the spring",
       "trap": "word-match",
       "key": "D"
      }
@@ -706,7 +706,7 @@
       "key": "B"
      },
      {
-      "text": "Gideon wanted to wash the army",
+      "text": "Gideon wanted the whole army to wash themselves",
       "trap": "not-in-text",
       "key": "C"
      },
@@ -846,7 +846,7 @@
       "key": "C"
      },
      {
-      "text": "By fighting without any rest",
+      "text": "By fighting day and night without stopping to rest",
       "trap": "not-in-text",
       "key": "D"
      }

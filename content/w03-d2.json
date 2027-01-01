@@ -414,7 +414,7 @@
     "stem": "What does “disorder” mean in this text?",
     "options": [
      {
-      "text": "A large and shiny army",
+      "text": "A large army with bright and shining armour",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -610,7 +610,7 @@
     "stem": "What happened when the sea “returned” to its place?",
     "options": [
      {
-      "text": "The sea moved to a new place",
+      "text": "The sea moved away to a brand new place",
       "trap": "opposite",
       "key": "A"
      },
@@ -737,7 +737,7 @@
       "key": "C"
      },
      {
-      "text": "They thought Israel’s army was bigger",
+      "text": "They thought Israel’s army was much bigger than theirs",
       "trap": "word-match",
       "key": "D"
      }
@@ -814,7 +814,7 @@
     "stem": "Why did the Israelites trust the Lord and Moses at the end?",
     "options": [
      {
-      "text": "Pharaoh had asked them to come back",
+      "text": "Pharaoh had sent a message asking them to come back to Egypt",
       "trap": "opposite",
       "key": "A"
      },

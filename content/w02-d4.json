@@ -13,12 +13,11 @@
    "F1": "The officials found Daniel praying and asking God for help",
    "F2": "They reminded the king of his law, and he knew it could not be changed",
    "F3": "The king was very upset and tried until sunset to save Daniel",
-   "F4": "The king ordered Daniel put in the den, saying his God would rescue him",
-   "F5": "A stone was put over the den and sealed with the rings of the king and his nobles",
-   "F6": "The king went home and would not eat or sleep",
-   "F7": "At dawn the king hurried to the den and called to Daniel",
-   "F8": "Daniel said God sent an angel to shut the lions’ mouths because he was innocent",
-   "F9": "The king was glad, and Daniel was lifted out without a mark because he trusted his God"
+   "F4": "The king ordered Daniel put in the den, saying his God would rescue him; A stone was put over the den and sealed with the rings of the king and his nobles",
+   "F5": "The king went home and would not eat or sleep",
+   "F6": "At dawn the king hurried to the den and called to Daniel",
+   "F7": "Daniel said God sent an angel to shut the lions’ mouths because he was innocent",
+   "F8": "The king was glad, and Daniel was lifted out without a mark because he trusted his God"
   },
   "levels": {
    "A": [
@@ -119,14 +118,14 @@
       "id": "s13",
       "text": "A stone was rolled over the door.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s14",
       "text": "The king pressed his ring on it to seal it.",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -135,21 +134,21 @@
       "id": "s15",
       "text": "The king went home.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s16",
       "text": "He would not eat.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s17",
       "text": "He could not sleep.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -158,14 +157,14 @@
       "id": "s18",
       "text": "At dawn he ran to the den.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s19",
       "text": "\"Daniel!\" he called. \"Has your God saved you?\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -174,14 +173,14 @@
       "id": "s20",
       "text": "\"Yes!\" said Daniel.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s21",
       "text": "\"God sent his angel. He shut the lions’ mouths. I did nothing wrong.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -190,21 +189,21 @@
       "id": "s22",
       "text": "The king was glad.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s23",
       "text": "Daniel was lifted out.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s24",
       "text": "He was not hurt at all, because he trusted his God.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -279,14 +278,14 @@
       "id": "s9",
       "text": "A stone was brought and laid over the opening of the den.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s10",
       "text": "The king sealed it with his own ring, and with the rings of his nobles.",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -295,14 +294,14 @@
       "id": "s11",
       "text": "Then the king went back to his palace.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s12",
       "text": "He would not eat, he would have no music, and he could not sleep.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -311,14 +310,14 @@
       "id": "s13",
       "text": "At the first light of dawn he got up and hurried to the den.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s14",
       "text": "In a sad voice he called, \"Daniel! Has your God been able to save you?\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -327,14 +326,14 @@
       "id": "s15",
       "text": "\"O king, live for ever!\" Daniel answered.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s16",
       "text": "\"My God sent his angel and shut the lions’ mouths. I was found innocent, and I have done you no wrong.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -343,14 +342,14 @@
       "id": "s17",
       "text": "The king was overjoyed, and Daniel was lifted out of the den.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s18",
       "text": "There was not a mark on him, because he had trusted his God.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -426,7 +425,7 @@
       "id": "s10",
       "text": "A stone was dragged across the mouth of the den, and the king sealed it with his own ring and with the rings of his nobles, so that nothing could be changed.",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -435,7 +434,7 @@
       "id": "s11",
       "text": "Then he went back to his palace and passed the night without food or music, and sleep would not come to him.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -444,14 +443,14 @@
       "id": "s12",
       "text": "At the first light of dawn he got up and hurried to the den.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s13",
       "text": "In a voice full of sorrow he called out, \"Daniel, servant of the living God, has your God been able to save you?\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -465,7 +464,7 @@
       "id": "s15",
       "text": "\"O king, live for ever! My God sent his angel and shut the lions’ mouths, so that they have not hurt me, because I was found innocent before him. And before you, O king, I have done nothing wrong.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -479,7 +478,7 @@
       "id": "s17",
       "text": "He gave orders that Daniel be lifted out of the den, and when he was lifted out there was not a mark on him, because he had trusted his God.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -517,7 +516,7 @@
       "key": "C"
      },
      {
-      "text": "He wanted the officials punished at once",
+      "text": "He wanted to punish the officials for speaking to him",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -985,7 +984,7 @@
       "key": "A"
      },
      {
-      "text": "The stone kept the lions away",
+      "text": "The heavy stone kept the lions far away from him",
       "trap": "true-but-irrelevant",
       "key": "B"
      },

@@ -11,14 +11,13 @@
   "reviewed": null,
   "anchorFacts": {
    "F1": "Pharaoh was angry with his chief cupbearer and chief baker and put them in the prison where Joseph was",
-   "F2": "Both men dreamed in one night, and in the morning Joseph saw they were sad",
-   "F3": "Joseph said that interpretations belong to God and asked to hear the dreams",
-   "F4": "The cupbearer dreamed of a vine with three branches, and he pressed the grapes into Pharaoh’s cup",
-   "F5": "Joseph said that in three days Pharaoh would give the cupbearer his job back",
-   "F6": "Joseph asked the cupbearer to remember him, because he had done nothing to deserve the dungeon",
-   "F7": "The baker dreamed of three baskets on his head, with birds eating from the top one, and Joseph said he would be put to death in three days",
-   "F8": "On the third day, Pharaoh’s birthday, it happened just as Joseph had said",
-   "F9": "The chief cupbearer did not remember Joseph but forgot him"
+   "F2": "Both men dreamed in one night, and in the morning Joseph saw they were sad; Joseph said that interpretations belong to God and asked to hear the dreams",
+   "F3": "The cupbearer dreamed of a vine with three branches, and he pressed the grapes into Pharaoh’s cup",
+   "F4": "Joseph said that in three days Pharaoh would give the cupbearer his job back",
+   "F5": "Joseph asked the cupbearer to remember him, because he had done nothing to deserve the dungeon",
+   "F6": "The baker dreamed of three baskets on his head, with birds eating from the top one, and Joseph said he would be put to death in three days",
+   "F7": "On the third day, Pharaoh’s birthday, it happened just as Joseph had said",
+   "F8": "The chief cupbearer did not remember Joseph but forgot him"
   },
   "levels": {
    "A": [
@@ -64,7 +63,7 @@
       "id": "s6",
       "text": "\"God knows what dreams mean,\" he said. \"Tell me.\"",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -73,14 +72,14 @@
       "id": "s7",
       "text": "The cupbearer said, \"I saw a vine with three branches.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s8",
       "text": "I squeezed its grapes into the king’s cup.\"",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -89,14 +88,14 @@
       "id": "s9",
       "text": "\"In three days you will have your job back,\" said Joseph.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s10",
       "text": "\"Please remember me. I did nothing to deserve this dungeon.\"",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -105,21 +104,21 @@
       "id": "s11",
       "text": "When the baker heard this good news, he spoke too.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s12",
       "text": "\"I had three baskets on my head, and birds ate from the top one.\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s13",
       "text": "Joseph told him sad news: in three days he would be put to death.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -128,14 +127,14 @@
       "id": "s14",
       "text": "Three days later it was the king’s birthday.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s15",
       "text": "Everything happened just as Joseph had said.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -144,14 +143,14 @@
       "id": "s16",
       "text": "But the cupbearer did not remember Joseph.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s17",
       "text": "He forgot him.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -192,7 +191,7 @@
       "id": "s5",
       "text": "\"Don’t interpretations belong to God?\" he said. \"Please tell it to me.\"",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -206,7 +205,7 @@
       "id": "s7",
       "text": "He had seen a vine with three branches that budded, blossomed and grew ripe grapes, which he pressed into Pharaoh’s cup and handed to the king.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -215,14 +214,14 @@
       "id": "s8",
       "text": "Joseph told him that the three branches were three days, and that Pharaoh would soon give him his old job back.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s9",
       "text": "\"But remember me,\" he pleaded, \"for I have done nothing that they should put me into the dungeon.\"",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -231,14 +230,14 @@
       "id": "s10",
       "text": "Encouraged, the baker described three baskets of white bread on his head, with birds eating the food out of the top one.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s11",
       "text": "Joseph did not soften the truth: in three days Pharaoh would have him put to death.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -247,14 +246,14 @@
       "id": "s12",
       "text": "The third day was Pharaoh’s birthday.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s13",
       "text": "He made a feast, and everything happened exactly as Joseph had said.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -263,14 +262,14 @@
       "id": "s14",
       "text": "Yet the chief cupbearer did not remember Joseph.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s15",
       "text": "Back in the bright palace, he forgot him.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -304,7 +303,7 @@
       "id": "s4",
       "text": "\"Don’t interpretations belong to God?\" he said. \"Please tell it to me.\"",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -313,7 +312,7 @@
       "id": "s5",
       "text": "The cupbearer described a vine with three branches, which budded, burst into blossom and hung heavy with ripe clusters; he took the grapes, pressed them into Pharaoh’s cup and placed it in the king’s hand.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -322,14 +321,14 @@
       "id": "s6",
       "text": "Within three days, Joseph told him, Pharaoh would lift up his head and restore him to his office.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s7",
       "text": "Then came the one favour he asked: \"Remember me when it goes well with you, for I was stolen away from my own land, and here too I have done nothing to deserve this dungeon.\"",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -338,14 +337,14 @@
       "id": "s8",
       "text": "The baker, hearing such a hopeful answer, hurried to tell of three baskets of white bread upon his head, and of birds that ate from the uppermost one.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s9",
       "text": "This time there was no comfort to give, and Joseph told him honestly that within three days he would be put to death.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -354,7 +353,7 @@
       "id": "s10",
       "text": "On the third day Pharaoh held a birthday feast, and each man’s fate unfolded precisely as Joseph had foretold.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -368,7 +367,7 @@
       "id": "s12",
       "text": "The cupbearer, however, with his own troubles over and at the king’s elbow, did not remember Joseph; he forgot him completely, and for poor Joseph the dungeon door stayed firmly shut.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

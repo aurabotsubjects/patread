@@ -1212,13 +1212,18 @@
      },
      {
       "id": "s17",
+      "text": "that any other matter could be settled in the regular, lawful assembly,",
+      "facts": []
+     },
+     {
+      "id": "s18",
       "text": "and that the city itself might be charged with rioting, having no good reason to give.",
       "facts": [
        "F7"
       ]
      },
      {
-      "id": "s18",
+      "id": "s19",
       "text": "With that, he dismissed the assembly.",
       "facts": [
        "F7"
@@ -1455,7 +1460,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s18",
+        "sentence": "s19",
         "from": 0,
         "to": -1
        }
@@ -1644,12 +1649,12 @@
      "C": {
       "spans": [
        {
-        "sentence": "s17",
+        "sentence": "s18",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s18",
+        "sentence": "s19",
         "from": 0,
         "to": -1
        }
@@ -1942,41 +1947,46 @@
      },
      {
       "id": "s4",
+      "text": "So they went up and explored the land, from the wilderness of Zin as far as Rehob.",
+      "facts": []
+     },
+     {
+      "id": "s5",
       "text": "After forty days they returned, bearing a cluster of grapes so heavy that it hung from a pole between two men.",
       "facts": [
        "F2"
       ]
      },
      {
-      "id": "s5",
+      "id": "s6",
       "text": "With it they brought pomegranates and figs, and they laid the fruit before Moses, Aaron and the whole congregation.",
       "facts": []
      }
     ],
     [
      {
-      "id": "s6",
+      "id": "s7",
       "text": "At first the report was balanced: the land truly flowed with milk and honey, but its people were strong and its cities large and fortified.",
       "facts": [
        "F3"
       ]
      },
      {
-      "id": "s7",
+      "id": "s8",
       "text": "Then Caleb urged, \"Let’s go up at once, for we are well able to overcome it!\"",
       "facts": [
        "F4"
       ]
      },
      {
-      "id": "s8",
+      "id": "s9",
       "text": "At that the others changed their tune.",
       "facts": [
        "F5"
       ]
      },
      {
-      "id": "s9",
+      "id": "s10",
       "text": "Suddenly the good land was \"a land that eats up its inhabitants\", every person in it was enormous, and the spies themselves had been like grasshoppers.",
       "facts": [
        "F5"
@@ -1985,37 +1995,47 @@
     ],
     [
      {
-      "id": "s10",
+      "id": "s11",
       "text": "Fear travels faster than fruit.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s11",
+      "id": "s12",
       "text": "The whole assembly wept through the night and spoke of returning to Egypt.",
       "facts": [
        "F6"
       ]
      },
      {
-      "id": "s12",
+      "id": "s13",
       "text": "Some even said it would be better to choose a new leader and go back than to fall by the sword.",
       "facts": []
      },
      {
-      "id": "s13",
+      "id": "s14",
       "text": "Joshua and Caleb tore their clothes and pleaded that the land was exceedingly good,",
       "facts": [
        "F7"
       ]
      },
      {
-      "id": "s14",
+      "id": "s15",
       "text": "and that there was no need to fear its people, because the Lord was with Israel.",
       "facts": [
        "F7"
       ]
+     },
+     {
+      "id": "s16",
+      "text": "Still the people talked of stoning them, until the glory of the Lord appeared at the Tent of Meeting.",
+      "facts": []
+     },
+     {
+      "id": "s17",
+      "text": "All had seen the same land; what differed was whether they trusted the Lord to give it to them.",
+      "facts": []
      }
     ]
    ]
@@ -2087,7 +2107,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s4",
+        "sentence": "s5",
         "from": 0,
         "to": -1
        }
@@ -2164,7 +2184,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s6",
+        "sentence": "s7",
         "from": 0,
         "to": -1
        }
@@ -2242,7 +2262,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s9",
+        "sentence": "s10",
         "from": 0,
         "to": -1
        }
@@ -2325,7 +2345,7 @@
      "C": {
       "spans": [
        {
-        "sentence": "s11",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }
@@ -2418,17 +2438,17 @@
      "C": {
       "spans": [
        {
-        "sentence": "s7",
-        "from": 0,
-        "to": -1
-       },
-       {
         "sentence": "s8",
         "from": 0,
         "to": -1
        },
        {
         "sentence": "s9",
+        "from": 0,
+        "to": -1
+       },
+       {
+        "sentence": "s10",
         "from": 0,
         "to": -1
        }
@@ -2772,6 +2792,16 @@
      },
      {
       "id": "s13",
+      "text": "He held, too, the hope that God would raise the dead, both the just and the unjust,",
+      "facts": []
+     },
+     {
+      "id": "s14",
+      "text": "and he took great care always to keep a clear conscience before both God and people.",
+      "facts": []
+     },
+     {
+      "id": "s15",
       "text": "He had come, in fact, bringing gifts for the needy of his nation.",
       "facts": [
        "F6"
@@ -2780,7 +2810,7 @@
     ],
     [
      {
-      "id": "s14",
+      "id": "s16",
       "text": "Felix neither condemned nor released him; he postponed the matter.",
       "facts": [
        "F7"

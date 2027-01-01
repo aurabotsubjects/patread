@@ -413,7 +413,7 @@
     "stem": "What did every man in Gideon’s army carry?",
     "options": [
      {
-      "text": "A jar of water and a torch",
+      "text": "A jar full of water and a burning torch",
       "trap": "word-match",
       "key": "A"
      },
@@ -590,7 +590,7 @@
       "key": "C"
      },
      {
-      "text": "Because he wanted to hide from the guards",
+      "text": "Because he wanted to stay hidden from the camp guards",
       "trap": "not-in-text",
       "key": "D"
      }
@@ -775,7 +775,7 @@
       "key": "C"
      },
      {
-      "text": "Gideon fought the guards alone first",
+      "text": "Gideon went ahead and fought all the camp guards alone",
       "trap": "not-in-text",
       "key": "D"
      }

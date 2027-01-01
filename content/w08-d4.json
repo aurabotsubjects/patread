@@ -11,14 +11,13 @@
   "reviewed": null,
   "anchorFacts": {
    "F1": "News came that a great multitude was coming against Jehoshaphat",
-   "F2": "The king was alarmed, sought the Lord and proclaimed a fast",
-   "F3": "All Judah, with their little ones, stood before the Lord",
-   "F4": "Jehoshaphat prayed that they had no might and did not know what to do, but their eyes were on God",
-   "F5": "Jahaziel said not to be afraid, for the battle was not theirs but God’s",
-   "F6": "The king and the people bowed down and worshipped, and the Levites praised loudly",
-   "F7": "Early next morning the king told them to believe in the Lord",
-   "F8": "He appointed singers to go before the army, giving thanks",
-   "F9": "When they began to sing, the Lord set ambushes and the enemies were struck"
+   "F2": "The king was alarmed, sought the Lord and proclaimed a fast; All Judah, with their little ones, stood before the Lord",
+   "F3": "Jehoshaphat prayed that they had no might and did not know what to do, but their eyes were on God",
+   "F4": "Jahaziel said not to be afraid, for the battle was not theirs but God’s",
+   "F5": "The king and the people bowed down and worshipped, and the Levites praised loudly",
+   "F6": "Early next morning the king told them to believe in the Lord",
+   "F7": "He appointed singers to go before the army, giving thanks",
+   "F8": "When they began to sing, the Lord set ambushes and the enemies were struck"
   },
   "levels": {
    "A": [
@@ -60,7 +59,7 @@
       "id": "s6",
       "text": "The people stood together before the Lord, even the little children.",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -69,14 +68,14 @@
       "id": "s7",
       "text": "The king prayed, \"We are not strong enough.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s8",
       "text": "We do not know what to do, but our eyes are on you.\"",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -90,7 +89,7 @@
       "id": "s10",
       "text": "\"Do not be afraid,\" he said. \"The battle is not yours, but God’s.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -99,14 +98,14 @@
       "id": "s11",
       "text": "The king bowed with his face to the ground.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s12",
       "text": "Some of the Levites stood and praised God very loudly.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -120,7 +119,7 @@
       "id": "s14",
       "text": "\"Believe in the Lord your God,\" said the king.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -129,14 +128,14 @@
       "id": "s15",
       "text": "Then he chose singers to go in front of the army!",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s16",
       "text": "They sang, \"Give thanks to the Lord, for his love lasts for ever.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -145,7 +144,7 @@
       "id": "s17",
       "text": "When they began to sing, the Lord set a trap for the enemy armies, and they were beaten.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -184,7 +183,7 @@
       "id": "s5",
       "text": "Soon the people were standing before the Lord, with their little ones, their wives and their children.",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -193,14 +192,14 @@
       "id": "s6",
       "text": "Before them all the king prayed, \"We have no might against this great company.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s7",
       "text": "We don’t know what to do, but our eyes are on you.\"",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -214,7 +213,7 @@
       "id": "s9",
       "text": "The Spirit of the Lord came upon a Levite named Jahaziel. \"Don’t be afraid,\" he said, \"for the battle is not yours, but God’s.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -223,14 +222,14 @@
       "id": "s10",
       "text": "Jehoshaphat bowed his head to the ground, and the people fell down before the Lord.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s11",
       "text": "Then Levites stood up to praise him with an exceedingly loud voice.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -239,7 +238,7 @@
       "id": "s12",
       "text": "Early the next morning, as they went out, the king called, \"Believe in the Lord your God!\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -253,7 +252,7 @@
       "id": "s14",
       "text": "He appointed singers to march ahead of the army, saying, \"Give thanks to the Lord, for his loving kindness endures for ever.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -262,7 +261,7 @@
       "id": "s15",
       "text": "Just as they began to sing, the Lord set ambushes against the enemy, and the invading armies were struck down.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -306,7 +305,7 @@
       "id": "s6",
       "text": "From city after city the people came, until all Judah stood before the Lord, fathers and mothers with their little ones beside them.",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -315,14 +314,14 @@
       "id": "s7",
       "text": "There, in front of everyone who was depending on him, the king made an astonishing admission: \"We have no might against this great company that comes against us.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s8",
       "text": "We don’t know what to do, but our eyes are on you.\"",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -331,7 +330,7 @@
       "id": "s9",
       "text": "The answer came through Jahaziel, a Levite, upon whom the Spirit of the Lord fell in the middle of the assembly: \"Don’t be afraid, for the battle is not yours, but God’s.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -340,14 +339,14 @@
       "id": "s10",
       "text": "Down went the king with his face to the ground, and down went the people in worship,",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s11",
       "text": "while Levites rose to praise the Lord at the tops of their voices.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -356,7 +355,7 @@
       "id": "s12",
       "text": "At dawn they marched into the wilderness, and Jehoshaphat urged them, \"Believe in the Lord your God.\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -370,7 +369,7 @@
       "id": "s14",
       "text": "At the head of the army, where one might look for the sharpest spears, he placed singers, whose song was simply thanks: \"for his loving kindness endures for ever.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
@@ -384,7 +383,7 @@
       "id": "s16",
       "text": "Not a blow had been struck by Judah when the singing began, and at that very time the Lord set ambushes against the invaders, so that they were overthrown.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

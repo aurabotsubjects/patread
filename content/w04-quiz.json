@@ -450,7 +450,7 @@
       "key": "A"
      },
      {
-      "text": "So the city would have no water",
+      "text": "So the people in the city would have no water",
       "trap": "opposite",
       "key": "B"
      },
@@ -572,7 +572,7 @@
     "stem": "How did Hezekiah make sure the city still had water?",
     "options": [
      {
-      "text": "He asked the enemy to share theirs",
+      "text": "He asked the enemy army to share their water with the city",
       "trap": "opposite",
       "key": "A"
      },
@@ -660,98 +660,83 @@
    {
     "id": "w04-quiz-tunnel-q04",
     "passage": "w04-quiz-tunnel",
-    "type": "C&E",
+    "type": "LI",
     "strands": [
-     "TF5.3"
+     "V5.1"
     ],
-    "stem": "Why does the writer give the people’s words in quotation marks?",
+    "stem": "What does it mean that Hezekiah “channelled” the water?",
     "options": [
      {
-      "text": "To show that the writer is angry",
-      "trap": "wrong-tone",
-      "key": "A"
+      "text": "He stopped the water from flowing at all",
+      "key": "A",
+      "trap": "opposite"
      },
      {
-      "text": "To show what they said and why they did it",
-      "correct": true,
-      "key": "B"
+      "text": "He sent it along a path made for it",
+      "key": "B",
+      "correct": true
      },
      {
-      "text": "To make the report longer",
-      "trap": "not-in-text",
-      "key": "C"
+      "text": "He carried it into the city in large jars",
+      "key": "C",
+      "trap": "not-in-text"
      },
      {
-      "text": "To give the king’s orders",
-      "trap": "not-in-text",
-      "key": "D"
+      "text": "He gave it to the army from Assyria",
+      "key": "D",
+      "trap": "opposite"
      }
     ],
     "evidence": {
      "A": {
       "spans": [
        {
-        "sentence": "s6",
+        "sentence": "s10",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s7",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s8",
+        "sentence": "s11",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "Why should the kings"
+       "channelled"
       ]
      },
      "B": {
       "spans": [
        {
-        "sentence": "s4",
+        "sentence": "s9",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s5",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s6",
+        "sentence": "s10",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "Why should the kings"
+       "channelled"
       ]
      },
      "C": {
       "spans": [
        {
-        "sentence": "s5",
+        "sentence": "s11",
         "from": 0,
         "to": -1
        },
        {
-        "sentence": "s6",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s7",
+        "sentence": "s12",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "Why should the kings"
+       "channelled"
       ]
      }
     },
@@ -771,7 +756,7 @@
     "stem": "What is the main idea of this report?",
     "options": [
      {
-      "text": "Jerusalem was built next to a river",
+      "text": "Jerusalem was first built right next to a wide river",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -1461,7 +1446,7 @@
       "key": "B"
      },
      {
-      "text": "They were going to a feast",
+      "text": "They were about to go out to a great feast with their neighbours",
       "trap": "not-in-text",
       "key": "C"
      },
@@ -1535,7 +1520,7 @@
     "stem": "What had to be done to the lamb before it was eaten that night?",
     "options": [
      {
-      "text": "It was given to the priests",
+      "text": "It was given to the priests, who kept it in the temple for a month",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -1643,141 +1628,68 @@
    {
     "id": "w04-quiz-passover-q05",
     "passage": "w04-quiz-passover",
-    "type": "C&E",
+    "type": "I&I",
     "strands": [
-     "TF5.1"
+     "CS6.2"
     ],
-    "stem": "Why does the writer use words such as “first”, “next” and “then”?",
+    "stem": "What is the main purpose of this passage?",
     "options": [
      {
-      "text": "To show the writer is excited",
-      "trap": "wrong-tone",
-      "key": "A"
+      "text": "To tell a story about one family’s journey",
+      "key": "A",
+      "trap": "not-in-text"
      },
      {
-      "text": "To show the order of the steps",
-      "correct": true,
-      "key": "B"
+      "text": "To show how to raise healthy young lambs",
+      "key": "B",
+      "trap": "one-fact"
      },
      {
-      "text": "To show the steps are not important",
-      "trap": "opposite",
-      "key": "C"
+      "text": "To tell people how to prepare the meal, step by step",
+      "key": "C",
+      "correct": true
      },
      {
-      "text": "To make the passage sound like a poem",
-      "trap": "not-in-text",
-      "key": "D"
+      "text": "To persuade people to travel only at night",
+      "key": "D",
+      "trap": "not-in-text"
      }
     ],
     "evidence": {
      "A": {
       "spans": [
        {
-        "sentence": "s2",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s3",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s4",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s5",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s6",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s7",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s8",
+        "sentence": "s1",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "Step",
-       "Then"
+       "how to prepare"
       ]
      },
      "B": {
       "spans": [
        {
-        "sentence": "s2",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s4",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s5",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s6",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s7",
+        "sentence": "s1",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "First",
-       "Then"
+       "how to prepare"
       ]
      },
      "C": {
       "spans": [
        {
-        "sentence": "s2",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s5",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s6",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s7",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s8",
+        "sentence": "s1",
         "from": 0,
         "to": -1
        }
       ],
       "clues": [
-       "First",
-       "Then"
+       "how to prepare"
       ]
      }
     },
@@ -2370,7 +2282,7 @@
       "key": "A"
      },
      {
-      "text": "To build a fence round her house",
+      "text": "To build a strong fence all the way round her house",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -2462,7 +2374,7 @@
     "stem": "Why did Elijah tell the widow not to be afraid?",
     "options": [
      {
-      "text": "She was afraid of the Lord",
+      "text": "She was very much afraid of what the Lord might do",
       "trap": "opposite",
       "key": "A"
      },
@@ -2604,7 +2516,7 @@
     "stem": "What does the passage show about what happened to the flour and oil?",
     "options": [
      {
-      "text": "They were taken by someone else",
+      "text": "They were taken away by someone else in the night",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -3407,7 +3319,7 @@
       "key": "A"
      },
      {
-      "text": "He wanted to protect Egypt’s fields",
+      "text": "He wanted to guard the fields of Egypt from them",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -3547,31 +3459,31 @@
    {
     "id": "w04-quiz-chariots-q05",
     "passage": "w04-quiz-chariots",
-    "type": "C&E",
+    "type": "CI",
     "strands": [
-     "TF5.3"
+     "CS5.3"
     ],
-    "stem": "Why does the writer list the horses, chariots, horsemen and army one by one?",
+    "stem": "How can a reader tell that Pharaoh meant to use great force?",
     "options": [
      {
-      "text": "To make the report funnier",
-      "trap": "wrong-tone",
-      "key": "A"
+      "text": "He made his own chariot ready and stayed at home",
+      "key": "A",
+      "trap": "opposite"
      },
      {
-      "text": "To show how large and powerful the force was",
-      "correct": true,
-      "key": "B"
+      "text": "He sent one messenger to speak to the Israelites",
+      "key": "B",
+      "trap": "not-in-text"
      },
      {
-      "text": "To hide the number of chariots",
-      "trap": "opposite",
-      "key": "C"
+      "text": "He waited by the sea for the Israelites to return",
+      "key": "C",
+      "trap": "not-in-text"
      },
      {
-      "text": "To show the writer is afraid",
-      "trap": "wrong-tone",
-      "key": "D"
+      "text": "He took his best chariots and all the others too",
+      "key": "D",
+      "correct": true
      }
     ],
     "evidence": {
@@ -3586,27 +3498,11 @@
         "sentence": "s5",
         "from": 0,
         "to": -1
-       },
-       {
-        "sentence": "s6",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s10",
-        "from": 0,
-        "to": -1
-       },
-       {
-        "sentence": "s11",
-        "from": 0,
-        "to": -1
        }
       ],
       "clues": [
-       "horses",
-       "chariots",
-       "horsemen"
+       "six hundred",
+       "all"
       ]
      },
      "B": {
@@ -3615,17 +3511,11 @@
         "sentence": "s3",
         "from": 0,
         "to": -1
-       },
-       {
-        "sentence": "s5",
-        "from": 0,
-        "to": -1
        }
       ],
       "clues": [
-       "horses",
-       "chariots",
-       "horsemen"
+       "six hundred",
+       "all"
       ]
      },
      "C": {
@@ -3634,17 +3524,11 @@
         "sentence": "s5",
         "from": 0,
         "to": -1
-       },
-       {
-        "sentence": "s9",
-        "from": 0,
-        "to": -1
        }
       ],
       "clues": [
-       "horses",
-       "chariots",
-       "horsemen"
+       "six hundred",
+       "all"
       ]
      }
     },

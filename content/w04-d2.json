@@ -513,7 +513,7 @@
     "stem": "Why does the writer begin each paragraph with a short sentence about what it is about?",
     "options": [
      {
-      "text": "To give the writer’s opinion",
+      "text": "So the writer can give an opinion before giving any facts",
       "trap": "not-in-text",
       "key": "A"
      },

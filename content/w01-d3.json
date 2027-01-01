@@ -588,7 +588,7 @@
     "stem": "What was different on the seventh day?",
     "options": [
      {
-      "text": "They marched round once",
+      "text": "They marched round the city only one time",
       "trap": "opposite",
       "key": "A"
      },
@@ -810,7 +810,7 @@
       "key": "C"
      },
      {
-      "text": "It is the name of the whole story",
+      "text": "It is the title given to the whole of the story",
       "trap": "true-but-irrelevant",
       "key": "D"
      }

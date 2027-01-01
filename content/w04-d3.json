@@ -373,7 +373,7 @@
     "stem": "What did the people follow across the river?",
     "options": [
      {
-      "text": "A pillar of fire",
+      "text": "A tall pillar of fire in the sky",
       "trap": "true-but-irrelevant",
       "key": "A"
      },
@@ -480,7 +480,7 @@
     "stem": "Why were the people told to keep a long way behind the ark?",
     "options": [
      {
-      "text": "Because the priests were slow",
+      "text": "Because the priests were walking very slowly",
       "trap": "not-in-text",
       "key": "A"
      },
@@ -693,7 +693,7 @@
       "key": "C"
      },
      {
-      "text": "Joshua told the people to get ready",
+      "text": "Joshua told all the people to get themselves ready for the journey",
       "trap": "true-but-irrelevant",
       "key": "D"
      }
@@ -790,7 +790,7 @@
     "stem": "Why were the people able to cross on dry ground?",
     "options": [
      {
-      "text": "The officers dug a trench",
+      "text": "The officers dug a deep trench to drain the river",
       "trap": "not-in-text",
       "key": "A"
      },

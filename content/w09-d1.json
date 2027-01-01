@@ -15,9 +15,8 @@
    "F4": "An angel woke him, the chains fell off and he was told to follow",
    "F5": "Peter thought he was seeing a vision",
    "F6": "The iron gate opened by itself",
-   "F7": "Rhoda was so glad she ran in without opening the gate",
-   "F8": "The people did not believe her until they saw Peter",
-   "F9": "In the morning the soldiers could not tell where Peter had gone"
+   "F7": "Rhoda was so glad she ran in without opening the gate; The people did not believe her until they saw Peter",
+   "F8": "In the morning the soldiers could not tell where Peter had gone"
   },
   "levels": {
    "A": [
@@ -171,7 +170,7 @@
       "id": "s22",
       "text": "\"You are out of your mind,\" they said.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
@@ -183,7 +182,7 @@
       "id": "s24",
       "text": "At last they opened the door. They were amazed!",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -192,7 +191,7 @@
       "id": "s25",
       "text": "In the morning the soldiers were in a great fuss. Where was Peter?",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -323,7 +322,7 @@
       "id": "s18",
       "text": "\"You’re crazy!\" they told her.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
@@ -335,7 +334,7 @@
       "id": "s20",
       "text": "When at last they opened and saw him, they were astonished.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -344,7 +343,7 @@
       "id": "s21",
       "text": "When day came, there was no small stir among the soldiers. What had become of Peter?",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -458,7 +457,7 @@
       "id": "s15",
       "text": "\"You are out of your mind,\" they said, although this was the very man they had been praying about.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
@@ -472,7 +471,7 @@
       "id": "s17",
       "text": "When they finally opened it, they were amazed.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -481,7 +480,7 @@
       "id": "s18",
       "text": "Morning brought uproar among the soldiers, for not one of them could say what had become of Peter.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

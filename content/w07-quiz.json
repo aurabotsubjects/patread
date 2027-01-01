@@ -1734,13 +1734,12 @@
   "anchorFacts": {
    "F1": "The boy Samuel served the Lord with Eli, at a time when messages from the Lord were rare",
    "F2": "Eli’s eyes were growing weak, and Samuel lay down where the ark of God was",
-   "F3": "The Lord called Samuel, and he ran to Eli",
-   "F4": "It happened again, and Samuel did not yet know the Lord",
-   "F5": "The third time, Eli understood that the Lord was calling the boy",
-   "F6": "Eli told Samuel to answer, “Speak, Lord; for your servant hears”",
-   "F7": "The Lord said he would judge Eli’s family, because Eli had not stopped his sons doing wrong",
-   "F8": "Samuel was afraid to tell Eli, but told him everything",
-   "F9": "Samuel grew, the Lord was with him, and all Israel knew he was a prophet"
+   "F3": "The Lord called Samuel, and he ran to Eli; It happened again, and Samuel did not yet know the Lord",
+   "F4": "The third time, Eli understood that the Lord was calling the boy",
+   "F5": "Eli told Samuel to answer, “Speak, Lord; for your servant hears”",
+   "F6": "The Lord said he would judge Eli’s family, because Eli had not stopped his sons doing wrong",
+   "F7": "Samuel was afraid to tell Eli, but told him everything",
+   "F8": "Samuel grew, the Lord was with him, and all Israel knew he was a prophet"
   },
   "levels": {
    "A": [
@@ -1802,7 +1801,7 @@
       "id": "s8",
       "text": "It happened again. Samuel did not yet know the Lord’s voice.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -1811,14 +1810,14 @@
       "id": "s9",
       "text": "The third time, Eli understood. The Lord was calling the boy!",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s10",
       "text": "\"Go and lie down,\" he said. \"If he calls, say, ‘Speak, Lord. Your servant is listening.’\"",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -1832,7 +1831,7 @@
       "id": "s12",
       "text": "God said that he would judge Eli’s family. Eli’s sons did wrong, and Eli had not stopped them.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -1841,14 +1840,14 @@
       "id": "s13",
       "text": "In the morning Samuel was afraid to tell Eli.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s14",
       "text": "But Eli asked him, and Samuel told him everything.",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -1857,14 +1856,14 @@
       "id": "s15",
       "text": "Samuel grew up, and God was with him.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s16",
       "text": "All Israel knew he was a prophet.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -1919,7 +1918,7 @@
       "id": "s7",
       "text": "The voice came a second time, and again the boy hurried to Eli, for he did not yet know the Lord.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -1928,14 +1927,14 @@
       "id": "s8",
       "text": "When it happened a third time, Eli understood that it was the Lord who was calling the child.",
       "facts": [
-       "F5"
+       "F4"
       ]
      },
      {
       "id": "s9",
       "text": "\"Go and lie down,\" he said, \"and if he calls you, say, ‘Speak, Lord; for your servant hears.’\"",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -1949,7 +1948,7 @@
       "id": "s11",
       "text": "And when the boy answered, he heard hard news: God was going to judge Eli’s family, because Eli’s sons had done evil and he had not stopped them.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -1958,14 +1957,14 @@
       "id": "s12",
       "text": "Samuel lay there until morning, afraid to tell Eli what he had heard.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s13",
       "text": "But Eli insisted, so Samuel told him every bit and hid nothing.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
@@ -1979,7 +1978,7 @@
       "id": "s15",
       "text": "Samuel grew, and the Lord was with him, and all Israel came to know that he was a prophet.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -2032,7 +2031,7 @@
       "id": "s7",
       "text": "Once more the voice came, and once more Samuel went to Eli, for he did not yet know the Lord, and no word of the Lord had ever been revealed to him.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -2041,7 +2040,7 @@
       "id": "s8",
       "text": "At the third call the old priest, dim as his eyes were, saw what was happening before the boy did: it was the Lord who was calling.",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -2050,7 +2049,7 @@
       "id": "s9",
       "text": "So he taught Samuel what to say: \"Speak, Lord; for your servant hears.\"",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -2069,7 +2068,7 @@
       "id": "s12",
       "text": "The Lord would judge the house of Eli, because Eli knew the wickedness of his sons and had not restrained them.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -2083,7 +2082,7 @@
       "id": "s14",
       "text": "Samuel was afraid; yet when Eli pressed him, he told him everything and hid nothing.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
@@ -2097,7 +2096,7 @@
       "id": "s16",
       "text": "As the years went by Samuel grew, the Lord was with him, and from one end of Israel to the other people knew that he was established as a prophet.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -2645,15 +2644,14 @@
   "week": 7,
   "reviewed": null,
   "anchorFacts": {
-   "F1": "Jesus was passing through Jericho",
-   "F2": "Zacchaeus was a chief tax collector and was rich",
-   "F3": "He wanted to see Jesus but could not because he was short and there was a crowd",
-   "F4": "He ran ahead and climbed a sycamore tree",
-   "F5": "Jesus looked up and told him to hurry down, because he must stay at his house",
-   "F6": "Zacchaeus came down quickly and welcomed Jesus with joy",
-   "F7": "The people grumbled that Jesus had gone to stay with a sinner",
-   "F8": "Zacchaeus said he would give half his goods to the poor and pay back four times what he had wrongly taken",
-   "F9": "Jesus said salvation had come to that house, and that he came to seek and save the lost"
+   "F1": "Jesus was passing through Jericho; Zacchaeus was a chief tax collector and was rich",
+   "F2": "He wanted to see Jesus but could not because he was short and there was a crowd",
+   "F3": "He ran ahead and climbed a sycamore tree",
+   "F4": "Jesus looked up and told him to hurry down, because he must stay at his house",
+   "F5": "Zacchaeus came down quickly and welcomed Jesus with joy",
+   "F6": "The people grumbled that Jesus had gone to stay with a sinner",
+   "F7": "Zacchaeus said he would give half his goods to the poor and pay back four times what he had wrongly taken",
+   "F8": "Jesus said salvation had come to that house, and that he came to seek and save the lost"
   },
   "levels": {
    "A": [
@@ -2676,7 +2674,7 @@
       "id": "s3",
       "text": "He was a chief tax collector, and he was rich.",
       "facts": [
-       "F2"
+       "F1"
       ]
      }
     ],
@@ -2690,14 +2688,14 @@
       "id": "s5",
       "text": "But he was short, and there was a big crowd.",
       "facts": [
-       "F3"
+       "F2"
       ]
      },
      {
       "id": "s6",
       "text": "So he ran ahead and climbed up a sycamore tree.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -2711,7 +2709,7 @@
       "id": "s8",
       "text": "\"Zacchaeus, hurry and come down,\" he said. \"I must stay at your house today.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -2720,7 +2718,7 @@
       "id": "s9",
       "text": "Zacchaeus came down fast. He welcomed Jesus with joy.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -2734,7 +2732,7 @@
       "id": "s11",
       "text": "\"He has gone to stay with a sinner!\" they grumbled.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -2743,14 +2741,14 @@
       "id": "s12",
       "text": "Zacchaeus stood up. \"Lord,\" he said, \"I will give half of what I own to the poor.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s13",
       "text": "If I have cheated anyone, I will pay back four times as much.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -2759,14 +2757,14 @@
       "id": "s14",
       "text": "Jesus said, \"Today salvation has come to this house.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s15",
       "text": "I came to look for the lost and save them.\"",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -2791,7 +2789,7 @@
       "id": "s3",
       "text": "He was a chief tax collector, and he had become very rich.",
       "facts": [
-       "F2"
+       "F1"
       ]
      }
     ],
@@ -2800,7 +2798,7 @@
       "id": "s4",
       "text": "He badly wanted to see who Jesus was, but he had a problem: he was short, and he could not see past the crowd.",
       "facts": [
-       "F3"
+       "F2"
       ]
      },
      {
@@ -2812,7 +2810,7 @@
       "id": "s6",
       "text": "He ran on ahead and scrambled up a sycamore tree beside the road.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -2826,7 +2824,7 @@
       "id": "s8",
       "text": "\"Zacchaeus,\" he said, \"hurry and come down, for today I must stay at your house.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -2840,7 +2838,7 @@
       "id": "s10",
       "text": "He hurried down and welcomed Jesus joyfully.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -2854,7 +2852,7 @@
       "id": "s12",
       "text": "\"He has gone to stay with a man who is a sinner,\" they said.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -2868,14 +2866,14 @@
       "id": "s14",
       "text": "\"Look, Lord,\" he said, \"I am giving half of my goods to the poor.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s15",
       "text": "And if I have taken anything from anyone unfairly, I will pay back four times as much.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -2884,14 +2882,14 @@
       "id": "s16",
       "text": "Jesus said to him, \"Today salvation has come to this house, because he also is a son of Abraham.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s17",
       "text": "For the Son of Man came to seek and to save that which was lost.\"",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]
@@ -2921,7 +2919,7 @@
       "id": "s4",
       "text": "He was a chief tax collector and a wealthy one, the sort of man whom people might obey but were not likely to love.",
       "facts": [
-       "F2"
+       "F1"
       ]
      }
     ],
@@ -2935,7 +2933,7 @@
       "id": "s6",
       "text": "He was short, however, and money could not make him any taller, so over the heads of the crowd he could see nothing at all.",
       "facts": [
-       "F3"
+       "F2"
       ]
      }
     ],
@@ -2944,14 +2942,14 @@
       "id": "s7",
       "text": "Caring little, it seems, how it would look, he ran on ahead and climbed into a sycamore tree that stood where Jesus was going to pass.",
       "facts": [
-       "F4"
+       "F3"
       ]
      },
      {
       "id": "s8",
       "text": "A chief tax collector perched among the leaves must have been a curious sight.",
       "facts": [
-       "F4"
+       "F3"
       ]
      }
     ],
@@ -2965,7 +2963,7 @@
       "id": "s10",
       "text": "Instead he found that he was the one being looked at, for Jesus stopped, gazed up and called him by name: \"Zacchaeus, hurry and come down, for today I must stay at your house.\"",
       "facts": [
-       "F5"
+       "F4"
       ]
      }
     ],
@@ -2974,7 +2972,7 @@
       "id": "s11",
       "text": "Down he came in haste, and received him with joy.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -2988,7 +2986,7 @@
       "id": "s13",
       "text": "A murmur ran through the onlookers that Jesus had gone to lodge with a man who was a sinner.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -3002,7 +3000,7 @@
       "id": "s15",
       "text": "He stood and declared, \"Behold, Lord, half of my goods I give to the poor; and if I have wrongfully taken anything from anyone, I restore four times as much.\"",
       "facts": [
-       "F8"
+       "F7"
       ]
      }
     ],
@@ -3011,14 +3009,14 @@
       "id": "s16",
       "text": "Then Jesus answered, \"Today salvation has come to this house, because he also is a son of Abraham.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
       "id": "s17",
       "text": "For the Son of Man came to seek and to save that which was lost.\"",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ]

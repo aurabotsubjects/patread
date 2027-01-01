@@ -15,12 +15,10 @@
    "F2": "The two armies stood on two hills with the Valley of Elah between",
    "F3": "Goliath was a champion from Gath",
    "F4": "He was six cubits and a span tall",
-   "F5": "He wore heavy bronze armour",
-   "F6": "His spear was huge and a shield-bearer went ahead",
-   "F7": "He challenged Israel to send one man",
-   "F8": "The losing side would serve the winners",
-   "F9": "Saul and Israel were dismayed and terrified",
-   "F10": "He came every morning and evening for forty days"
+   "F5": "He wore heavy bronze armour; His spear was huge and a shield-bearer went ahead",
+   "F6": "He challenged Israel to send one man; The losing side would serve the winners",
+   "F7": "Saul and Israel were dismayed and terrified",
+   "F8": "He came every morning and evening for forty days"
   },
   "levels": {
    "A": [
@@ -109,14 +107,14 @@
       "id": "s13",
       "text": "His spear was as thick as a weaver's rod, with a heavy iron point.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s14",
       "text": "A man carried his shield in front of him.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -125,28 +123,28 @@
       "id": "s15",
       "text": "\"Choose a man to fight me!\" he shouted.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s16",
       "text": "\"If he kills me, we will serve you.",
       "facts": [
-       "F8"
+       "F6"
       ]
      },
      {
       "id": "s17",
       "text": "If I kill him, you will serve us.\"",
       "facts": [
-       "F8"
+       "F6"
       ]
      },
      {
       "id": "s18",
       "text": "\"I dare you today!\" he roared.",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -155,14 +153,14 @@
       "id": "s19",
       "text": "King Saul and all his men were very upset and very afraid.",
       "facts": [
-       "F9"
+       "F7"
       ]
      },
      {
       "id": "s20",
       "text": "Every morning and every evening, for forty days, Goliath came back.",
       "facts": [
-       "F10"
+       "F8"
       ]
      }
     ]
@@ -245,7 +243,7 @@
       "id": "s11",
       "text": "The shaft of his spear was like a weaver's rod, its iron point was terribly heavy, and his shield-bearer marched ahead of him.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -254,35 +252,35 @@
       "id": "s12",
       "text": "\"Why do you line up for battle?\" he bellowed.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s13",
       "text": "\"Choose one man and send him down to me!",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s14",
       "text": "If he can kill me, we will be your servants.",
       "facts": [
-       "F8"
+       "F6"
       ]
      },
      {
       "id": "s15",
       "text": "But if I kill him, you will serve us.",
       "facts": [
-       "F8"
+       "F6"
       ]
      },
      {
       "id": "s16",
       "text": "This day I defy the armies of Israel!\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -291,7 +289,7 @@
       "id": "s17",
       "text": "When Saul and all Israel heard it, they were dismayed and terrified.",
       "facts": [
-       "F9"
+       "F7"
       ]
      },
      {
@@ -303,7 +301,7 @@
       "id": "s19",
       "text": "Every morning and every evening, for forty long days, the giant came out and took his stand.",
       "facts": [
-       "F10"
+       "F8"
       ]
      }
     ]
@@ -370,7 +368,7 @@
       "id": "s9",
       "text": "His spear shaft was like a weaver's rod, its iron point alone weighed about seven kilograms, and ahead of him went a man whose whole business was to carry his shield.",
       "facts": [
-       "F6"
+       "F5"
       ]
      }
     ],
@@ -384,7 +382,7 @@
       "id": "s11",
       "text": "\"Why do you come out and line up for battle?\" he cried.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
@@ -396,28 +394,28 @@
       "id": "s13",
       "text": "Choose a man and let him come down to me.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s14",
       "text": "If he is able to fight me and strike me dead, we will be your subjects; but if I overcome him and kill him, you shall be ours and serve us.",
       "facts": [
-       "F8"
+       "F6"
       ]
      },
      {
       "id": "s15",
       "text": "I defy the armies of Israel this very day!",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s16",
       "text": "Give me a man, and let us fight each other!\"",
       "facts": [
-       "F7"
+       "F6"
       ]
      }
     ],
@@ -431,7 +429,7 @@
       "id": "s18",
       "text": "When Saul and all the Israelites heard those words, they were dismayed and terrified.",
       "facts": [
-       "F9"
+       "F7"
       ]
      },
      {
@@ -443,7 +441,7 @@
       "id": "s20",
       "text": "Morning and evening, for forty days, the Philistine came forward and took his stand, and there he waited.",
       "facts": [
-       "F10"
+       "F8"
       ]
      }
     ]
@@ -714,7 +712,7 @@
       "key": "A"
      },
      {
-      "text": "He wanted to meet King Saul",
+      "text": "He wanted to sit and talk with King Saul",
       "trap": "not-in-text",
       "key": "B"
      },
@@ -818,7 +816,7 @@
       "key": "A"
      },
      {
-      "text": "Two armies camped on hills",
+      "text": "Two armies set up camp on two hills to rest",
       "trap": "one-fact",
       "key": "B"
      },
@@ -963,13 +961,12 @@
   "anchorFacts": {
    "F1": "Goliath was a Philistine champion from Gath",
    "F2": "He was about three metres tall",
-   "F3": "His helmet was bronze",
+   "F3": "His helmet was bronze; Bronze guards protected his legs",
    "F4": "His scale armour weighed about 58 kg",
-   "F5": "Bronze guards protected his legs",
-   "F6": "He carried a bronze javelin on his back",
-   "F7": "His spear shaft was like a weaver’s rod",
-   "F8": "The iron spear point weighed about 7 kg",
-   "F9": "A shield-bearer went ahead of him"
+   "F5": "He carried a bronze javelin on his back",
+   "F6": "His spear shaft was like a weaver’s rod",
+   "F7": "The iron spear point weighed about 7 kg",
+   "F8": "A shield-bearer went ahead of him"
   },
   "levels": {
    "A": [
@@ -1032,7 +1029,7 @@
       "id": "s9",
       "text": "He had bronze guards on his legs.",
       "facts": [
-       "F5"
+       "F3"
       ]
      }
     ],
@@ -1041,7 +1038,7 @@
       "id": "s10",
       "text": "He carried a bronze javelin on his back.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
@@ -1053,21 +1050,21 @@
       "id": "s12",
       "text": "His big spear had a shaft like a weaver's rod.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s13",
       "text": "Its iron point weighed about seven kilograms.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s14",
       "text": "Another man walked in front, carrying his shield.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
@@ -1137,7 +1134,7 @@
       "id": "s8",
       "text": "Guards of bronze, called greaves, protected his legs.",
       "facts": [
-       "F5"
+       "F3"
       ]
      }
     ],
@@ -1151,28 +1148,28 @@
       "id": "s10",
       "text": "A bronze javelin was slung on his back.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s11",
       "text": "His spear had a shaft like a weaver's rod, the long wooden beam on a loom.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s12",
       "text": "The point of the spear was made of iron and weighed six hundred shekels, or about seven kilograms.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s13",
       "text": "Finally, a shield-bearer went ahead of him.",
       "facts": [
-       "F9"
+       "F8"
       ]
      },
      {
@@ -1245,7 +1242,7 @@
       "id": "s8",
       "text": "Bronze greaves shielded his legs.",
       "facts": [
-       "F5"
+       "F3"
       ]
      }
     ],
@@ -1259,28 +1256,28 @@
       "id": "s10",
       "text": "Slung across his back was a bronze javelin, a lighter spear designed for throwing.",
       "facts": [
-       "F6"
+       "F5"
       ]
      },
      {
       "id": "s11",
       "text": "In addition, he had a great spear whose shaft resembled a weaver's rod, the stout beam of a loom.",
       "facts": [
-       "F7"
+       "F6"
       ]
      },
      {
       "id": "s12",
       "text": "Its point was not bronze but iron, and that point by itself weighed six hundred shekels, about seven kilograms.",
       "facts": [
-       "F8"
+       "F7"
       ]
      },
      {
       "id": "s13",
       "text": "Last of all, a shield-bearer walked in front of him, so that any attacker would have to get past a shield before even reaching the man.",
       "facts": [
-       "F9"
+       "F8"
       ]
      }
     ],
@@ -1290,7 +1287,7 @@
       "text": "Taken together, these details show why the soldiers of Israel saw no ordinary opponent.",
       "facts": [
        "F4",
-       "F7"
+       "F6"
       ]
      },
      {
@@ -1472,7 +1469,7 @@
     "stem": "What does the word \"champion\" mean in this text?",
     "options": [
      {
-      "text": "A man who carries a shield",
+      "text": "A man who carries the shield in front",
       "trap": "word-match",
       "key": "A"
      },
@@ -1660,7 +1657,7 @@
       "key": "B"
      },
      {
-      "text": "He stayed hidden inside his camp",
+      "text": "He stayed hidden deep inside his own camp",
       "trap": "not-in-text",
       "key": "C"
      },
