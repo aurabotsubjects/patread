@@ -1,5 +1,7 @@
 // Lesson plans and teacher guides. Text, questions, answers and proof sentences are read from the same JSON the slides use.
 // Laid out for showing to ERO (Education Review Office). The layout is not approved or endorsed by ERO.
+import * as store from './store.js';
+import { pad } from './weeks.js';
 import { loadTexts } from './content.js';
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const TYPES = { R: 'Retrieval', LI: 'Local inference', CI: 'Complex inference', 'I&I': 'Interpret and integrate' , 'C&E': 'Critique and evaluate' };
@@ -749,6 +751,7 @@ export async function planPage(root, d = 'd1', w = 1) {
     ['Differentiation', `${COMMON.levels} ${COMMON.ell} Support: ${p.support} Early finishers and extension: ${p.extension}`],
     ['Assessment for learning', p.afl], ['Evidence of progress', p.evidence], ['Whānau and culture', p.whanau], ['Reflection', '<br><br><br>']];
   root.innerHTML = `<div class="paper"><p class="noprint"><a href="#/week/${w}">Back to Week ${w}</a> · Lesson ${nav} · Use your browser’s Print command.</p>
+  <div id="mynotes" class="noprint"></div>
   <section><h2>Lesson plan: Week ${w}, ${['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'][+day[1] - 1]}. ${esc(p.title)}</h2><p>Date: ______ Class: ______</p>
   <table>${rows.map(r => `<tr><th>${r[0]}</th><td>${r[0] === 'Sequence' || r[0] === 'Reflection' ? r[1] : esc(r[1]).replace(/&lt;br&gt;/g, '<br>')}</td></tr>`).join('')}</table>
   <p><small>Layout designed around what ERO looks for. Not approved or endorsed by ERO.</small></p></section>
@@ -761,4 +764,28 @@ export async function planPage(root, d = 'd1', w = 1) {
   <h3>6. Scripture background</h3><p>${esc(p.scripture)}</p>${texts.map(t => `<p><b>${esc(t.title)}, beyond the text:</b> ${t.ledger.map(esc).join(' ')}</p>`).join('')}
   <h3>7. Quick check before moving on</h3><ul>${p.quick.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
   <h3>8. Tick-off guide</h3><p>${esc(p.tick)}</p><p><small>Check the curriculum wording against the official Te Mātaiaho page. Evidence here is from a practice programme, not an official judgement.</small></p></section></div>`;
+  return myNotes(root.querySelector('#mynotes'), `${pad(w)}-${day}`);
+}
+
+// The teacher's own notes for this lesson. Saves as you type; never shown on the slides.
+async function myNotes(box, key) {
+  await store.init();
+  const v = { taughtAt: '', notes: '', adjustments: '', ...store.data.lessons[key] };
+  box.innerHTML = `<h3>My notes for this lesson</h3><p><label>Date taught <input type="date" name="taughtAt"></label> <button type="button" data-today>Today</button></p>
+    <p><label>Notes<br><textarea name="notes" rows="4" style="width:100%"></textarea></label></p><p><label>Change next time<br><textarea name="adjustments" rows="3" style="width:100%"></textarea></label></p>
+    <p><small role="status"></small> <button type="button" data-connect hidden>Connect folder</button></p>`;
+  for (const k of ['taughtAt', 'notes', 'adjustments']) box.querySelector(`[name=${k}]`).value = v[k];
+  const status = box.querySelector('[role=status]'), connect = box.querySelector('[data-connect]');
+  const show = where => { status.textContent = where === 'folder' ? 'Saved to your data folder.' : where === 'browser' ? 'Saved in this browser.' : where === 'failed' ? 'Not saved. ' + store.problem : ''; connect.hidden = !store.canPickFolder || !!store.dir; };
+  show();
+  let timer, waiting = false;
+  const flush = async () => { clearTimeout(timer); if (!waiting) return; waiting = false; show(await store.saveLesson(key, { taughtAt: v.taughtAt, notes: v.notes, adjustments: v.adjustments })); };
+  const changed = () => { waiting = true; status.textContent = 'Saving…'; clearTimeout(timer); timer = setTimeout(flush, 600); };
+  box.oninput = e => { v[e.target.name] = e.target.value; changed(); };
+  box.onclick = async e => {
+    if (e.target.matches('[data-today]')) { const d = new Date(); v.taughtAt = box.querySelector('[name=taughtAt]').value = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; changed(); }
+    if (e.target === connect) { try { await store.connect(); for (const k of ['taughtAt', 'notes', 'adjustments']) { Object.assign(v, { [k]: store.data.lessons[key]?.[k] ?? v[k] }); box.querySelector(`[name=${k}]`).value = v[k]; } show(store.data.lessons[key] ? 'folder' : undefined); } catch (err) { if (err.name !== 'AbortError') alert(err.message); } }
+  };
+  addEventListener('pagehide', flush);
+  return () => { removeEventListener('pagehide', flush); flush(); };
 }

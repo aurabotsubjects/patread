@@ -1,7 +1,7 @@
 import { art, weeks, pics, scenes } from './config.js';
 import { lesson, printPack } from './lesson.js';
 import { planPage } from './plans.js';
-import { host, join } from './quiz.js';
+import { host, join, paper } from './quiz.js';
 import { classPage } from './class.js';
 import { results, map } from './results.js';
 import { settings } from './settings.js';
@@ -46,7 +46,7 @@ function startHero() {
 function home() {
   const frames = Array.from({ length: HERO_FRAMES }, (_, i) => `<img src="art/hero-${String(i + 1).padStart(2, '0')}.webp" width="1400" height="711" alt=""${i ? '' : ' class="on" fetchpriority="high"'}>`).join('');
   return `<h1 class="sr-only">Ten lanterns to light</h1>
-  <section class="hero-anim" role="img" aria-label="10 Lanterns to Light. Bible adventure for Years 5 to 6. A young traveller in a red scarf and white headband looks up and smiles. Choose a lit lantern to continue.">${frames}</section>
+  <div class="hero-anim" role="img" aria-label="10 Lanterns to Light. Bible adventure for Years 5 to 6. A young traveller in a red scarf and white headband looks up and smiles. Choose a lit lantern to continue.">${frames}</div>
   <ol class="lanterns">${weeks.map((name, n) => {
     const style = `--c:${colours[n % 5]};--d:${n}`;
     const top = art.weeks[n] ? `<span class="poster"><img src="${art.weeks[n]}" alt="" width="800" height="1200" loading="lazy"><b>${n + 1}</b></span>` : `<span class="lamp"><b>${n + 1}</b></span>`;
@@ -70,6 +70,7 @@ function week(n) {
 }
 
 let leave;
+let routed;   // no wipe on the first load
 async function route() {
   leave?.(); leave = null;
   let matched = false;
@@ -84,6 +85,7 @@ async function route() {
     [/^#\/quiz(?:\/(\d+(?:p\d)?))?$/, m => host(app, qid(m[1]))],
     [/^#\/results(?:\/(\d+(?:p\d)?))?$/, m => results(app, qid(m[1]))],
     [/^#\/join\/(?:(\d+(?:p\d)?)\/)?(\w+)$/, m => join(app, m[2], qid(m[1]))],
+    [/^#\/paper\/(\d+(?:p\d)?)$/, m => paper(app, qid(m[1]))],
     [/^#\/class$/, () => classPage(app)], [/^#\/settings$/, () => settings(app)], [/^#\/map$/, () => map(app)],
   ];
   for (const [re, fn] of routes) { const m = hash.match(re); if (m) { const out = await fn(m); if (typeof out === 'function') leave = out; matched = true; break; } }
@@ -92,11 +94,33 @@ async function route() {
   scrollTo(0, 0);
   const h = app.querySelector('h1,h2');
   document.title = (h?.getAttribute('aria-label') || h?.textContent || 'Lantern Readers') + ' · Lantern Readers';
+  if (routed && !still() && !location.hash.startsWith('#/join')) inkWipe();
+  routed = true;
   if (!still()) app.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'ease-out' });
 }
 addEventListener('hashchange', async () => { await route(); app.focus({ preventScroll: true }); });
 route();
 
+// A band of ink crosses the screen as the page changes. It never blocks clicks.
+function inkWipe() {
+  const d = document.createElement('div');
+  d.className = 'wipe'; d.setAttribute('aria-hidden', 'true'); document.body.append(d);
+  setTimeout(() => d.remove(), 500);
+}
+// Week and lesson title cards: the art, lanterns and backdrop move at different speeds with the pointer.
+app.addEventListener('pointermove', e => {
+  const hero = e.target.closest?.('.hero2,.titlecard');
+  if (!hero || still() || e.pointerType === 'touch') return;
+  const r = hero.getBoundingClientRect();
+  hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - .5).toFixed(3)); hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - .5).toFixed(3));
+});
+// Buttons tilt up to 6 degrees, like the cards.
+app.addEventListener('pointermove', e => {
+  const b = e.target.closest?.('button,.go');
+  if (!b || still() || e.pointerType === 'touch') return;
+  const r = b.getBoundingClientRect();
+  b.style.setProperty('--tilt', (((e.clientX - r.left) / r.width - .5) * 12).toFixed(1) + 'deg');
+});
 // Cards tilt toward the pointer, up to 6 degrees.
 app.addEventListener('pointermove', e => {
   const card = e.target.closest('a.card');

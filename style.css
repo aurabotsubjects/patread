@@ -158,3 +158,65 @@ body.tint .paper,body.tint .reading,body.tint .question,body.tint .note{backgrou
 .hero-anim{position:relative;aspect-ratio:1400/711;margin:1rem 0 1.5rem;border-radius:1rem;overflow:hidden;background:#120b0a;box-shadow:0 0 2.5rem #ff5a1f55}
 .hero-anim img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
 .hero-anim img.on{opacity:1}
+
+fieldset.gap{outline:3px solid #d62839}.stars{list-style:none;padding:0}.starrow span{display:inline-block;color:#8a5f00;font-size:1.4em;animation:pop .4s calc(var(--i)*.18s) cubic-bezier(.2,1.6,.4,1) both}
+.markgrid button{min-width:3rem}.markgrid button[aria-pressed=true]{background:#14101f;color:#fff}.timer{font-weight:700;min-width:3rem}
+body.calm .starrow span{animation:none}@media (prefers-reduced-motion:reduce){.starrow span{animation:none}}
+@media screen{.paper .set.skip{display:none}}@media print{.paper .set.skip{display:none}}
+.big.review h2{font-size:clamp(1.1rem,2.4vw,1.8rem);margin:.2em 0}.big.review p{font-size:clamp(.9rem,1.5vw,1.25rem);line-height:1.35;margin:.45em 0}
+
+/* sentence numbers in the margin */
+.gut{position:relative;padding-left:3.2em}.sn{visibility:hidden;display:inline-block;width:0;margin:0;overflow:hidden;vertical-align:baseline;white-space:nowrap}
+.gl{position:absolute;left:0;width:2.6em;text-align:right;font-size:.65em;line-height:2.1;color:#6b514a;white-space:nowrap;pointer-events:none}
+.gut.poem .gl{text-align:right}
+/* print pack: one fixed page width on screen and paper, so line breaks match */
+.pack .set section{box-sizing:border-box;width:178mm;max-width:none;margin-inline:auto;padding:5mm;border:1px solid #777;font-size:12pt;line-height:1.7;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.pack .set{overflow-x:auto}.pack section h4{border-bottom:3px solid #222;padding-bottom:.3rem}
+.pack.colour *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pack.colour [data-lv=A]{--band:#0b6e6e;--tint:#d9f3f3}.pack.colour [data-lv=B]{--band:#8a5a00;--tint:#fdeec2}.pack.colour [data-lv=C]{--band:#8c1d5c;--tint:#f8dcec}
+.pack.colour [data-lv] section{border:2px solid var(--band)}.pack.colour [data-lv] h4{background:var(--tint);border-bottom-color:var(--band);padding:.3rem .6rem}.pack.colour [data-lv] h2{color:var(--band)}
+@media print{@page{margin:12mm}.pack .set{overflow:visible}.pack .set section{overflow:visible}}
+/* same spacing on screen as on paper, so pictures sit beside the same lines */
+.pack .set section h4{margin:0 0 .3rem}.pack .set section h2{margin:.2rem 0}.pack .set section h3{margin:.5rem 0 0}.pack .set section p{margin:.55em 0}
+
+/* motion from spec 7.4 */
+.word span{transition:color .2s calc(var(--i)*30ms)}h1:hover .word span{color:#ffd166}
+.hero2{background-position:calc(50% + var(--px,0)*-14px) calc(50% + var(--py,0)*-10px)}
+.hero2 .heroart,.titlecard .heroart,.titlecard .cover{translate:calc(var(--px,0)*18px) calc(var(--py,0)*12px)}
+.hero2 .fl,.titlecard .fl{translate:calc(var(--px,0)*46px) calc(var(--py,0)*30px)}
+.hero2,.titlecard{animation:shake .25s .35s linear}
+.hero2 .txt h1,.titlecard .txt h1{animation:slam .4s cubic-bezier(.2,1.4,.4,1) both}
+.hero2 .txt,.titlecard .txt{isolation:isolate}
+.hero2 .txt::before,.titlecard .txt::before{content:"";position:absolute;inset:0;z-index:-1;background:url(art/splat-1.webp) left center/contain no-repeat;opacity:.35;animation:splat .45s .25s ease-out both}
+@keyframes shake{20%{transform:translate(-5px,3px)}40%{transform:translate(5px,-3px)}60%{transform:translate(-4px,-2px)}80%{transform:translate(4px,2px)}}
+@keyframes splat{from{opacity:0;transform:scale(.3)}}
+button:hover,.go:hover{transform:perspective(400px) translateY(-4px) rotateY(var(--tilt,0deg))}
+button,.go{position:relative}
+button::after,.go::after,a.card::after,.days a::after{content:"";position:absolute;inset:-4px;border:3px solid var(--ink);border-radius:inherit;opacity:0;transform:scale(.85,.6);transition:transform .25s,opacity .2s;pointer-events:none}
+.days a{position:relative}
+button:hover::after,.go:hover::after,a.card:hover::after,.days a:hover::after,button:focus-visible::after{opacity:1;transform:none}
+.go::after{border-radius:.6rem}
+.clue{animation:teal .7s .5s ease-in-out 1 both}@keyframes teal{50%{opacity:.35}}
+.trap{display:inline-block;animation:wobble .5s ease-in-out 3}@keyframes wobble{25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+.question li.wrong .opt{opacity:.4}
+.question li.right{position:relative}
+.question li.right::after{content:"✦ ✧ ✦ ✧ ✦";position:absolute;inset:0;display:grid;place-items:center;color:var(--ink);font-size:1.6em;letter-spacing:1.5em;white-space:nowrap;pointer-events:none;opacity:0;animation:burst .6s ease-out}
+@keyframes burst{from{opacity:1;transform:scale(.2) rotate(-20deg)}to{opacity:0;transform:scale(1.5) rotate(10deg)}}
+.stmt:has(.stamp){animation:shake .18s .3s linear}
+.qrframe{max-width:14rem;margin:1rem auto 1rem 3.5rem;padding:1rem;position:relative;background:#fff;border:6px solid var(--ochre);border-radius:1.2rem;box-shadow:0 0 2rem #ff9a3f}
+.qrframe::before,.qrframe::after{content:"";position:absolute;top:10%;width:2.6rem;height:4rem;background:url(art/lantern.webp) center/contain no-repeat;animation:sway 4s ease-in-out infinite alternate}
+.qrframe::before{left:-3.4rem}.qrframe::after{right:-3.4rem}
+.boat{height:1.8rem;width:auto;vertical-align:middle;margin-right:.4rem}li.pop .boat{animation:rise .8s ease-out}@keyframes rise{from{opacity:0;transform:translateY(2.5rem)}}
+.wipe{position:fixed;inset:0;z-index:30;pointer-events:none;background:linear-gradient(100deg,#0000 5%,#14101f 25%,#14101f 70%,#0000 95%);animation:wipe .45s ease-in-out both}
+@keyframes wipe{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.pill{position:fixed;z-index:15;pointer-events:none;border-radius:2rem;background:var(--orange);opacity:.55}
+body.calm .hero2,body.calm .titlecard,body.calm .trap{animation:none!important}
+@media (prefers-reduced-motion:reduce){
+  .hero2,.titlecard,.trap,.clue,.stmt:has(.stamp),.qrframe::before,.qrframe::after{animation:none!important}
+  .hero2 .txt h1,.titlecard .txt h1,.hero2 .txt::before,.titlecard .txt::before,li.pop .boat,.question li.right::after{animation:fade .6s both!important}
+  .question li.right::after{display:none}
+  .wipe,.pill{display:none}
+  .hero2,.hero2 .heroart,.titlecard .heroart,.titlecard .cover,.fl{translate:none!important}
+  button:hover,.go:hover{transform:none}
+}
+.go{background:linear-gradient(#ff8a2f,#ff8a2f) center/100% 50% no-repeat padding-box}
